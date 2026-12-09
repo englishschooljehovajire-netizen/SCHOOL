@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Parents Enquiry Form - Jehova Jire School</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Arial,sans-serif}
+  body{min-height:100vh;background:#cdeef5;display:flex;align-items:center;justify-content:center;padding:20px;position:relative;overflow:hidden}
+  body::before{content:'';position:absolute;width:55%;height:75%;background:#c5b8f0;border-radius:50%;top:-25%;right:-10%;z-index:0}
+  body::after{content:'';position:absolute;width:45%;height:60%;background:#c5b8f0;border-radius:50%;bottom:-25%;left:-10%;z-index:0}
+  .card{position:relative;z-index:1;background:#fff;width:100%;max-width:920px;border-radius:12px;padding:40px 45px;box-shadow:0 10px 40px rgba(0,0,0,0.08)}
+  h1{text-align:center;font-size:24px;font-weight:700;color:#111}
+  .line{width:32px;height:3px;background:#f07a4a;margin:10px auto 12px;border-radius:10px}
+  .subtitle{text-align:center;color:#9a9a9a;font-size:12px;line-height:1.6;max-width:540px;margin:0 auto 30px}
+  .wrap{display:flex;gap:25px;align-items:flex-start}
+  .left{flex:1.2}
+  .right{flex:1;background:#fafafa;padding:22px;border-radius:4px}
+  .faq{border-bottom:1px solid #f0f0f0;margin-bottom:10px}
+  .faq-btn{width:100%;background:#fff;border:none;display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 10px;cursor:pointer;font-size:12.5px;font-weight:600;text-align:left;color:#222}
+  .faq-btn.active{color:#f07a4a}
+  .faq-btn span{font-size:14px;color:#999}
+  .faq-body{display:none;padding:0 10px 14px;font-size:11.5px;line-height:1.7;color:#777}
+  .faq-body.show{display:block}
+  .right h3{font-size:15px;margin-bottom:4px;color:#222}
+  .right p{font-size:11px;color:#999;line-height:1.6;margin-bottom:14px}
+  .right label{font-size:11px;font-weight:600;color:#555;display:block;margin-bottom:4px}
+  .right input,.right select,.right textarea{width:100%;border:none;background:#f1f1f1;padding:11px 12px;margin-bottom:10px;font-size:12px;outline:none;border-radius:3px}
+  .right textarea{height:65px;resize:none}
+  .row{display:flex;gap:10px}
+  .row > div{flex:1}
+  .send-btn{background:#ff6b35;color:#fff;border:none;padding:12px 18px;font-size:11px;font-weight:700;cursor:pointer;border-radius:2px;letter-spacing:.5px;width:100%}
+  .send-btn:hover{background:#e85a28}
+  @media(max-width:650px){.wrap{flex-direction:column}.card{padding:25px 20px}.right{width:100%}}
+</style>
+</head>
+<body>
+
+<div class="card">
+  <h1>Parents Enquiry Form</h1>
+  <div class="line"></div>
+  <p class="subtitle">Jehova Jire English School, Co-Educational Institute, Pangbalkawn Vil.<br>Dear Parents, Please fill this form for any enquiry. Our office will contact you within 2 working days.</p>
+
+  <div class="wrap">
+    <!-- LEFT : FAQ -->
+    <div class="left">
+      <div class="faq">
+        <button class="faq-btn" type="button">When does admission open? <span>⌄</span></button>
+        <div class="faq-body">Admission for the new academic session 2027-28 usually opens in November and continues till seats are filled. Parents are requested to apply early as seats are limited in each class and section.</div>
+      </div>
+      <div class="faq">
+        <button class="faq-btn" type="button">What documents are required for admission? <span>⌄</span></button>
+        <div class="faq-body">Birth Certificate, Family Ration card, Aadhaar Card of the student, 1 Passport Size Photo and Previous Class Report Card.</div>
+      </div>
+      <div class="faq">
+        <button class="faq-btn" type="button">What are the school timings? <span>⌄</span></button>
+        <div class="faq-body">Monday to Friday: 9:00 AM to 2:00 PM. Saturday: 10:00 AM to 12:00 Noon. School Office: 9:00 AM to 4:00 PM. (Monday-Friday).</div>
+      </div>
+      <div class="faq">
+        <button class="faq-btn" type="button">How do I know my child's progress? <span>⌄</span></button>
+        <div class="faq-body">Parents will get Progress Report after every Evaluation. Parent-Teacher Meeting (PTM) is held on the last Saturday of every month from 10:00 AM to 12:00 Noon.</div>
+      </div>
+      <div class="faq">
+        <button class="faq-btn" type="button">How to pay fees? <span>⌄</span></button>
+        <div class="faq-body">Fees can be paid in cash at the school office or through UPI / Bank Transfer before the 10th of every month. Please keep the receipt for future reference.</div>
+      </div>
+      <div class="faq">
+        <button class="faq-btn" type="button">Whom should I contact for my child's problem? <span>⌄</span></button>
+        <div class="faq-body">For academic matters, please contact the Class Teacher. For fees and admission, please contact the School Office.</div>
+      </div>
+    </div>
+
+    <!-- RIGHT : PARENTS ENQUIRY FORM - SENDS TO GMAIL -->
+    <div class="right">
+      <h3>Parents Enquiry Form</h3>
+      <p>Please fill all required fields (*) correctly so we can contact you.</p>
+
+      <!-- FORM SUBMIT TO GMAIL -->
+      <form action="https://formsubmit.co/englishschooljehovajire@gmail.com" method="POST">
+        <!-- FormSubmit Settings - DO NOT DELETE -->
+        <input type="hidden" name="_subject" value="New Parents Enquiry - Jehova Jire School">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="_next" value="https://www.google.com">
+        <input type="text" name="_honey" style="display:none">
+
+        <label>Parent / Guardian Name *</label>
+        <input type="text" name="Parent Name" placeholder="Father / Mother / Guardian Name" required>
+
+        <label>Student Name *</label>
+        <input type="text" name="Student Name" placeholder="Full Name of Student" required>
+
+        <div class="row">
+          <div>
+            <label>Class *</label>
+            <select name="Class" required>
+              <option value="">Select Class</option>
+              <option>Nursery / KG</option>
+              <option>Class I</option>
+              <option>Class II</option>
+              <option>Class III</option>
+              <option>Class IV</option>
+              <option>Class V</option>
+              <option>Class VI</option>
+              <option>Class VII</option>
+              <option>Class VIII</option>
+            </select>
+          </div>
+          <div>
+            <label>Section *</label>
+            <select name="Section" required>
+              <option value="">Section</option>
+              <option>Section A</option>
+              <option>Section B</option>
+              <option>Section C</option>
+              <option>Section D</option>
+            </select>
+          </div>
+        </div>
+
+        <label>Type of Enquiry *</label>
+        <select name="Enquiry Type" required>
+          <option value="">Select Enquiry Type</option>
+          <option>New Admission</option>
+          <option>Fee Details</option>
+          <option>Academic / Study Progress</option>
+          <option>Cultural Activities</option>
+          <option>Scout & Guides</option>
+          <option>Sports Activities</option>
+          <option>School Trip / Tour</option>
+          <option>Attendance / Leave</option>
+          <option>Discipline / Behaviour</option>
+          <option>Other</option>
+        </select>
+
+        <label>Phone Number *</label>
+        <input type="tel" name="Phone Number" placeholder="10-digit Mobile Number" required>
+
+        <label>Email (Optional)</label>
+        <input type="email" name="Email" placeholder="Email Address">
+
+        <label>Your Message / Enquiry *</label>
+        <textarea name="Message" placeholder="Write your enquiry in detail..." required></textarea>
+
+        <button class="send-btn" type="submit">SUBMIT ENQUIRY</button>
+      </form>
+      <p style="margin-top:10px;">Enquiry will be sent to: <b>englishschooljehovajire@gmail.com</b></p>
+    </div>
+  </div>
+</div>
+
+<script>
+  document.querySelectorAll('.faq-btn').forEach(btn=>{
+    btn.addEventListener('click', ()=>{
+      let body = btn.nextElementSibling;
+      let isOpen = body.classList.contains('show');
+      document.querySelectorAll('.faq-body').forEach(b=>b.classList.remove('show'));
+      document.querySelectorAll('.faq-btn').forEach(b=>b.classList.remove('active'));
+      if(!isOpen){ body.classList.add('show'); btn.classList.add('active'); }
+    });
+  });
+  document.querySelectorAll('.faq-btn')[0].click();
+</script>
+
+</body>
+</html>
