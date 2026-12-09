@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Book a Campus Visit - Jehova Jire School, Mazbat</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Arial,sans-serif}
+  body{min-height:100vh;background:#a9cbe4;display:flex;align-items:center;justify-content:center;padding:20px}
+  .card{display:flex;width:100%;max-width:950px;background:#fff;border-radius:6px;box-shadow:0 15px 40px rgba(0,0,0,.15);overflow:hidden;position:relative}
+  .main{flex:1;padding:32px 35px 28px}
+  .main h2{font-size:16px;font-weight:600;color:#222;margin-bottom:20px}
+  .main h2 span{color:#2b6cb0}
+  .grid{display:flex;gap:28px}
+  .col-left{flex:1.1}
+  .col-mid{flex:1}
+  .col-mid h3{font-size:13px;font-weight:600;color:#333;margin-bottom:14px}
+  input,select,textarea{width:100%;border:1px solid #e2e2e2;padding:10px 11px;font-size:12.5px;outline:none;border-radius:3px;margin-bottom:12px;color:#333;background:#fff}
+  input:focus,select:focus,textarea:focus{border-color:#2b6cb0}
+  input::placeholder,textarea::placeholder{color:#aaa}
+  textarea{height:65px;resize:vertical}
+  .check{display:flex;align-items:flex-start;gap:8px;font-size:12.5px;color:#444;margin-bottom:10px;line-height:1.4;cursor:pointer}
+  .check input{width:15px;height:15px;margin:0;margin-top:1px;accent-color:#2b6cb0;cursor:pointer}
+  .check input:disabled{cursor:not-allowed}
+  .check input:disabled + span{opacity:.45}
+  .check small{display:block;color:#888;font-size:11px}
+  .note{font-size:11px;color:#e74c3c;margin:18px 0 14px}
+  .submit-btn{background:#2a5d9f;color:#fff;border:none;padding:10px 28px;font-size:12px;font-weight:600;cursor:pointer;border-radius:3px;letter-spacing:.3px}
+  .submit-btn:hover{background:#1e4a82}
+  .success{font-size:12px;color:green;margin-top:12px;display:none}
+
+  /* RIGHT BLUE PANEL */
+  .side{width:220px;background:linear-gradient(180deg,#3a8fd9,#2a6cb8);color:#fff;padding:28px 22px;display:flex;flex-direction:column}
+  .side .illustration{text-align:center;margin-bottom:18px}
+  .side .illustration img{width:100%;max-width:150px;border-radius:6px}
+  .side h4{font-size:11px;letter-spacing:1.5px;margin-bottom:6px;opacity:.9}
+  .side h3{font-size:15px;margin-bottom:18px}
+  .side p{font-size:11.5px;line-height:1.8;opacity:.95}
+  .side b{font-size:12px}
+  .side .email{word-break:break-all}
+  .side .badge{margin-top:auto;background:rgba(255,255,255,.18);padding:10px;border-radius:5px;font-size:11px;line-height:1.6}
+
+  @media(max-width:750px){
+    .card{flex-direction:column}
+    .grid{flex-direction:column;gap:5px}
+    .side{width:100%}
+  }
+</style>
+</head>
+<body>
+
+<div class="card">
+  <!-- MAIN -->
+  <div class="main">
+    <h2>Book a <span>Campus Visit</span> - Jehova Jire English School | Co-Educational Institute</h2>
+    <p style="font-size:12px;color:#777;line-height:1.6;margin:-10px 0 20px;">Pangbalkawn, Kolasib, Mizoram 796081</p>
+
+    <form action="https://formsubmit.co/englishschooljehovajire@gmail.com" method="POST">
+      <input type="hidden" name="_subject" value="New Campus Visit Booking - Jehova Jire School">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_next" value="https://www.google.com">
+      <input type="text" name="_honey" style="display:none">
+
+      <div class="grid">
+        <!-- LEFT : CONTACT DETAILS -->
+        <div class="col-left">
+          <h3 style="font-size:13px;margin-bottom:12px;color:#333;">Please fill your contact details</h3>
+          <input type="text" name="Name" placeholder="Name *" required>
+          <input type="tel" name="Phone Number" placeholder="Phone Number *" required>
+          <input type="email" name="Email" placeholder="Email (Optional)">
+
+        <label>Your Message / Enquiry *</label>
+        <textarea name="Message" placeholder="Write your enquiry in detail..." required></textarea>
+
+          <label style="font-size:11px;color:#666;display:block;margin-bottom:4px;">Preferred Visit Date *</label>
+          <input type="date" name="Visit Date" required>
+          <label style="font-size:11px;color:#666;display:block;margin-bottom:4px;">Preferred Time Slot *</label>
+          <select name="Time Slot" required>
+            <option value="">Select Time Slot</option>
+            <option>Morning - 9:00 AM to 10:00 AM</option>
+            <option>Morning - 10:00 AM to 11:00 AM</option>
+            <option>Midday - 11:00 AM to 12:30 PM</option>
+            <option>Afternoon - 1:00 PM to 2:00 PM</option>
+          </select>
+        </div>
+
+        <!-- MIDDLE : WHAT TO SEE -->
+        <div class="col-mid">
+          <h3>What would you like to see during your visit?</h3>
+          <label class="check"><input type="checkbox" name="Interest" value="Classrooms"> <span>Classrooms <small>See how classes are conducted</small></span></label>
+          <label class="check"><input type="checkbox" name="Interest" value="Meet Teachers" checked> <span>Meet Teachers <small>Talk with Class Teacher & Headmaster</small></span></label>
+          <label class="check"><input type="checkbox" name="Interest" value="Admission Process"> <span>Admission Process <small>Fees, documents & admission steps</small></span></label>
+          <label class="check"><input type="checkbox" name="Interest" value="Library & Computer"> <span>Library & Computer Learning <small>Reading & computer facilities</small></span></label>
+          <label class="check"><input type="checkbox" name="Interest" value="Playground & Activities"> <span>Playground & Activities <small>Sports, games & co-curricular</small></span></label>
+          <label class="check"><input type="checkbox" name="Interest" value="School Discipline & Safety"> <span>School Discipline & Safety <small>Child safety & school rules</small></span></label>
+          <label class="check"><input type="checkbox" id="allAbove" name="Interest" value="All"> <span><b>All of the above</b></span></label>
+
+          <label style="font-size:11px;color:#666;display:block;margin:14px 0 4px;">How did you hear about us?</label>
+          <select name="How did you hear about us?">
+            <option>From a Parent / Friend</option>
+            <option>From Church / Village</option>
+            <option>Facebook / WhatsApp</option>
+            <option>Passed by the School</option>
+            <option>Other</option>
+          </select>
+        </div>
+      </div>
+
+      <p class="note">All fields with * are mandatory. Please check before sending.</p>
+      <button class="submit-btn" type="submit">BOOK MY VISIT</button>
+      <p style="font-size:11px;color:#888;margin-top:10px;">We will call you to confirm your visit date & time.</p>
+    </form>
+  </div>
+
+  <!-- RIGHT : CONTACT -->
+  <div class="side">
+    <div class="illustration">
+      <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=400&q=80" alt="School Visit">
+      <p style="font-size:11px;margin-top:8px;opacity:.9;">Please Visit Us / Thank You<br><b>JJES School Staff</b></p>
+    </div>
+    <h4>NEED HELP?</h4>
+    <h3>CONTACT US</h3>
+    <p><b>School Office</b><br>
+    Pangbalkawn, Kolasib,<br>
+    Mizoram - 796081<br><br>
+    <b>School Timing</b><br>
+    Mon - Fri: 9:00 AM - 2:00 PM<br>
+    Sat: 10:00 AM - 12:00 Noon<br><br></p>
+
+    <div class="badge">
+      💡 <b>Tip for Parents:</b><br>
+      Bring your child's Birth Certificate, Family Ration Card, Aadhar Card & Previous Report Card for on-the-spot admission guidance.
+    </div>
+  </div>
+</div>
+
+<script>
+  const allBox = document.getElementById('allAbove');
+  const otherBoxes = document.querySelectorAll('input[name="Interest"]:not(#allAbove)');
+  allBox.addEventListener('change', function(){
+    if(this.checked){
+      otherBoxes.forEach(b => { b.checked = false; b.disabled = true; });
+    } else {
+      otherBoxes.forEach(b => { b.disabled = false; });
+    }
+  });
+</script>
+
+</body>
+</html>
