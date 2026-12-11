@@ -9,57 +9,64 @@
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
-body{background:#0a7bd6;color:#222;overflow-x:hidden}
+body{background:#eaf4ff;color:#222;overflow-x:hidden}
 a{text-decoration:none;color:inherit}
 img{display:block;max-width:100%}
-/* ===== BLUE INANG VEK - #0A7BD6 ===== */
-.bg-theme{position:relative;overflow:hidden;background:#0a7bd6}
-.bg-theme::before{content:'';position:absolute;inset:0;background:url('campus-toon.jpg') center / cover no-repeat;opacity:.25;filter:blur(1.5px);pointer-events:none}
-.bg-theme::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,123,214,.55) 0%,rgba(10,123,214,.30) 45%,rgba(255,255,255,.35) 100%);pointer-events:none}
+
+/* ===== BACKGROUND THEME - LOGO BACKGROUND ===== */
+.bg-theme{position:relative;overflow:hidden;background:linear-gradient(100deg,#7db9f2 0%,#a8d0f5 30%,#c8e2fa 55%,#e6f2ff 100%)}
+.bg-theme::before{content:'';position:absolute;inset:0;background:url('campus-toon.jpg') center / cover no-repeat;opacity:.28;filter:blur(1.5px);pointer-events:none}
+.bg-theme::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(80,150,235,.55) 0%,rgba(110,170,245,.30) 45%,rgba(255,255,255,.45) 100%);pointer-events:none}
 .bg-theme > *{position:relative;z-index:2}
 .bokeh{position:absolute;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.85) 0%,rgba(255,255,255,.25) 60%,transparent 70%);filter:blur(2px);z-index:1;pointer-events:none;animation:float 6s ease-in-out infinite}
 @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
 .bokeh.b1{width:70px;height:70px;left:1%;top:10%}.bokeh.b2{width:110px;height:110px;left:0;top:60%;opacity:.7}.bokeh.b3{width:46px;height:46px;left:45%;top:6%;animation-delay:1s}.bokeh.b4{width:90px;height:90px;right:15%;top:10%;animation-delay:2s}.bokeh.b5{width:120px;height:120px;right:-20px;bottom:8%;opacity:.6}
+
+/* SCHOOL LOGO BACKGROUND - HEI HI A THAR */
 .logo-bg{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:560px;height:560px;background:url('logo.jpg') center/contain no-repeat;opacity:.20;z-index:1;pointer-events:none}
 .hero .logo-bg{width:520px;height:520px;opacity:.18;left:auto;right:2%;transform:translateY(-50%)}
-/* TOPBAR - BLUE INANG */
-.topbar{background:#0a7bd6;color:#fff;display:flex;justify-content:space-between;align-items:center;padding:7px 3.5%;font-size:12px;flex-wrap:wrap;gap:8px;position:relative;z-index:20}
+
+/* TOPBAR */
+.topbar{background:#071f38;color:#fff;display:flex;justify-content:space-between;align-items:center;padding:7px 3.5%;font-size:12px;flex-wrap:wrap;gap:8px;position:relative;z-index:20}
 .topbar a{color:#fff}
 .topbar-left{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
-.live-time{background:#071f38;border:1px solid #fff;padding:4px 10px;border-radius:20px;font-weight:600;color:#7dd3fc;white-space:nowrap;font-size:11.5px}
+.live-time{background:#0a2a4a;border:1px solid #00AEEF;padding:4px 10px;border-radius:20px;font-weight:600;color:#7dd3fc;white-space:nowrap;font-size:11.5px}
 .live-time i{color:#FFD700;margin-right:5px;animation:blink 1s infinite}
 @keyframes blink{0%,100%{opacity:1}50%{opacity:.3}}
-.visitor{background:#071f38;color:#fff;font-weight:800;padding:4px 10px;border-radius:20px;font-size:11.5px}
+.visitor{background:#00AEEF;color:#fff;font-weight:800;padding:4px 10px;border-radius:20px;font-size:11.5px}
 .topbar-right{display:flex;gap:7px;align-items:center}
-.topbar-right a{width:28px;height:28px;border:1px solid rgba(255,255,255,.45);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:12px}
+.topbar-right a{width:28px;height:28px;border:1px solid rgba(255,255,255,.35);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:12px}
 .login-btn{background:#FFD700!important;color:#071f38!important;width:auto!important;border-radius:20px!important;padding:5px 14px!important;font-size:11.5px!important;font-weight:800!important;border:none!important}
 /* NAV */
-.nav{position:absolute;top:34px;left:0;right:0;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:14px 3.5%;background:transparent}
+.nav{position:absolute;top:34px;left:0;right:0;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:14px 3.5%}
 .logo{display:flex;align-items:center;gap:9px}
 .logo img{width:44px;height:44px;border-radius:50%;object-fit:cover;background:#fff;border:2px solid #fff}
 .logo b{font-size:15px;color:#fff;line-height:1.1;display:block}
 .logo span{font-size:9.5px;color:#fff;opacity:.9;display:block}
 .menu{display:flex;gap:4px;align-items:center;flex-wrap:wrap}
 .menu a{font-size:12.5px;font-weight:500;color:#fff;padding:7px 12px;border-radius:20px}
-.menu a.on{background:#071f38;color:#fff}
-.menu a:hover{background:rgba(255,255,255,.25)}
-.adm{background:#071f38;color:#fff;font-size:12px;font-weight:600;padding:8px 18px;border-radius:20px}
-/* HERO - BLUE INANG */
-.hero{position:relative;width:100%;min-height:540px;overflow:hidden;background:#0a7bd6}
-.hero::before{content:'';position:absolute;inset:0;background:url('campus-toon.jpg') center right / cover no-repeat;opacity:.25;filter:blur(1.5px)}
-.hero::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,123,214,.95) 0%,rgba(10,123,214,.70) 45%,rgba(10,123,214,.30) 100%)}
+.menu a.on{background:#0a7bd6;color:#fff}
+.menu a:hover{background:rgba(255,255,255,.2)}
+.adm{background:#0a7bd6;color:#fff;font-size:12px;font-weight:600;padding:8px 18px;border-radius:20px}
+/* HERO */
+.hero{position:relative;width:100%;min-height:540px;overflow:hidden;background:linear-gradient(100deg,#7db9f2 0%,#a8d0f5 30%,#c8e2fa 55%,#e6f2ff 100%)}
+.hero::before{content:'';position:absolute;inset:0;background:url('campus-toon.jpg') center right / cover no-repeat;opacity:.55;filter:blur(1.5px)}
+.hero::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(80,150,235,.92) 0%,rgba(110,170,245,.65) 38%,rgba(150,200,250,.25) 65%,rgba(150,200,250,.05) 100%)}
 .hero-content{position:relative;z-index:3;max-width:1280px;margin:0 auto;padding:96px 3.5% 0;display:grid;grid-template-columns:1.05fr 1fr;gap:20px}
 .badge{display:inline-flex;gap:6px;background:rgba(255,255,255,.35);color:#fff;font-size:10.5px;font-weight:600;padding:5px 11px;border-radius:20px}
 .hero h1{font-size:44px;line-height:1.08;font-weight:800;color:#fff;margin:12px 0 10px;text-shadow:0 2px 12px rgba(0,0,0,.18)}
 .hero p{font-size:12px;line-height:1.7;color:#fff;max-width:440px;opacity:.95}
 .hero-btns{display:flex;gap:10px;margin-top:16px}
 .hero-btns a{font-size:12px;font-weight:600;padding:10px 18px;border-radius:20px}
-.hero-btns a:first-child{background:#071f38;color:#fff}
+.hero-btns a:first-child{background:#0a7bd6;color:#fff}
 .hero-btns a:last-child{background:rgba(0,0,0,.35);color:#fff;display:flex;align-items:center;gap:7px}
 .hero-btns a:last-child i{width:20px;height:20px;background:#fff;color:#000;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:9px}
-.hero-students{position:relative;width:100%;height:360px;border-radius:16px;overflow:hidden;box-shadow:0 12px 30px rgba(0,0,0,.14);z-index:3;background:#eaf4ff}
-.hero-students img{width:100%;height:100%;object-fit:cover;object-position:center}
-.hero-students .float-card{position:absolute;left:12px;top:14px;background:#fff;padding:9px 12px;border-radius:10px;display:flex;gap:10px;align-items:center;box-shadow:0 4px 12px rgba(0,0,0,.12)}
+.hero-students{position:relative;width:100%;height:360px;border-radius:16px;overflow:hidden;box-shadow:0 12px 30px rgba(0,0,0,.14);z-index:3}
+.hero-students img{width:100%;height:100%;object-fit:cover;object-position:center top}
+.hero-students .script{position:absolute;right:12px;bottom:12px;background:rgba(255,255,255,.95);padding:8px 14px;border-radius:10px;text-align:right}
+.hero-students .script b{font-size:13px;font-style:italic;display:block;color:#0a2a4a}
+.hero-students .script span{font-size:11px;color:#0a7bd6;font-weight:700;font-style:italic}
+.hero-students .float-card{position:absolute;left:12px;top:14px;background:#fff;padding:9px 12px;border-radius:10px;display:flex;gap:10px;align-items:center}
 .hero-students .float-card i{width:34px;height:34px;background:#e8f5e9;color:#2e9e4a;border-radius:50%;display:flex;align-items:center;justify-content:center}
 .hero-students .float-card b{font-size:12px;display:block}
 .hero-students .float-card span{font-size:10px;color:#888}
@@ -70,27 +77,29 @@ img{display:block;max-width:100%}
 .hcard b{font-size:12px;color:#111;display:block;line-height:1.25}
 .hcard span{font-size:10.5px;color:#777;line-height:1.4;display:block}
 .hcard .arr{margin-left:auto;color:#999;align-self:center}
+
+/* SECTIONS */
 .wrap{max-width:1280px;margin:0 auto;padding:0 3.5%}
 .card-w{background:rgba(255,255,255,.92);border-radius:12px;box-shadow:0 6px 20px rgba(0,0,0,.08);backdrop-filter:blur(4px)}
 .about{display:grid;grid-template-columns:1fr 1.1fr 0.85fr;gap:22px;align-items:start;padding:28px 3.5%}
 .about-img{position:relative}
 .about-img img{width:100%;height:190px;object-fit:cover;border-radius:10px}
 .about-img .loc{position:absolute;left:10px;bottom:10px;background:#fff;padding:5px 9px;border-radius:6px;font-size:10px;font-weight:600}
-.about-txt small{font-size:9px;letter-spacing:2px;color:#fff;font-weight:700}
-.about-txt h2{font-size:26px;font-weight:800;color:#fff;line-height:1.15;margin:5px 0 8px}
-.about-txt p{font-size:11.5px;line-height:1.65;color:#fff;text-align:justify}
-.learn{display:inline-block;background:#071f38;color:#fff;font-size:11px;font-weight:600;padding:8px 18px;border-radius:20px;margin-top:12px}
+.about-txt small{font-size:9px;letter-spacing:2px;color:#0a7bd6;font-weight:700}
+.about-txt h2{font-size:26px;font-weight:800;color:#0a2a4a;line-height:1.15;margin:5px 0 8px}
+.about-txt p{font-size:11.5px;line-height:1.65;color:#444;text-align:justify}
+.learn{display:inline-block;background:#0a7bd6;color:#fff;font-size:11px;font-weight:600;padding:8px 18px;border-radius:20px;margin-top:12px}
 .stats{display:flex;flex-direction:column;gap:10px}
-.stat{background:rgba(255,255,255,.95);border-radius:10px;padding:0 12px;display:flex;gap:11px;align-items:center;height:64px;cursor:pointer}
+.stat{background:rgba(255,255,255,.92);border-radius:10px;padding:0 12px;display:flex;gap:11px;align-items:center;height:64px;cursor:pointer}
 .stat i{width:36px;height:36px;border-radius:8px;display:flex;align-items:center;justify-content:center;color:#fff;font-size:14px;flex-shrink:0}
 .stat:nth-child(1) i{background:#4a90e2}.stat:nth-child(2) i{background:#2ec4a6}.stat:nth-child(3) i{background:#f5a623}.stat:nth-child(4) i{background:#9b59b6}
 .stat b{font-size:13px;color:#111;display:block}
 .stat span{font-size:10px;color:#888}
 .prog-notice{display:grid;grid-template-columns:1.35fr 1fr;gap:26px;align-items:start;padding:14px 3.5% 22px}
-.prog-notice h2{font-size:19px;font-weight:800;color:#fff}
-.prog-notice .sub{font-size:9px;letter-spacing:2px;color:#fff;font-weight:700}
+.prog-notice h2{font-size:19px;font-weight:800;color:#0a2a4a}
+.prog-notice .sub{font-size:9px;letter-spacing:2px;color:#0a7bd6;font-weight:700}
 .prog-head{display:flex;justify-content:space-between;align-items:center;margin:4px 0 12px}
-.prog-head a{font-size:10.5px;color:#fff;font-weight:600}
+.prog-head a{font-size:10.5px;color:#0a7bd6;font-weight:600}
 .prog-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
 .prog{background:rgba(255,255,255,.95);border-radius:10px;padding:12px;display:flex;gap:10px;align-items:center;height:62px;cursor:pointer}
 .prog i{width:36px;height:36px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:14px;flex-shrink:0}
@@ -129,13 +138,13 @@ img{display:block;max-width:100%}
 .latest-slide p{font-size:11.5px;font-weight:600;margin-top:7px;line-height:1.4}
 .virtual{padding:20px 3.5%}
 .virtual-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
-.virtual-head h3{font-size:17px;color:#fff}
-.virtual-head a{background:#071f38;color:#fff;font-size:11px;padding:7px 14px;border-radius:20px}
+.virtual-head h3{font-size:17px;color:#0a2a4a}
+.virtual-head a{background:#0a2a4a;color:#fff;font-size:11px;padding:7px 14px;border-radius:20px}
 .virtual-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
 .virtual-item{position:relative;border-radius:10px;overflow:hidden;cursor:pointer;height:170px}
 .virtual-item img{width:100%;height:170px;object-fit:cover}
 .virtual-item span{position:absolute;left:0;right:0;bottom:0;background:linear-gradient(transparent,rgba(10,42,74,.9));color:#fff;font-size:11.5px;font-weight:600;padding:20px 10px 9px}
-.principal{background:rgba(255,255,255,.95);margin:0 3.5%;padding:18px;border-radius:12px}
+.principal{background:rgba(232,245,233,.92);margin:0 3.5%;padding:18px;border-radius:12px}
 .principal h3{font-size:12px;color:#1a6b2e;text-transform:uppercase}.principal p{font-size:12px;line-height:1.75;margin-top:8px;text-align:justify}
 .proverbs{background:rgba(255,255,255,.95);margin:14px 3.5%;padding:18px;border-radius:12px;box-shadow:0 4px 14px rgba(0,0,0,.05)}
 .proverbs h3{font-size:13px;color:#0a2a4a;margin-bottom:10px}
@@ -144,7 +153,7 @@ img{display:block;max-width:100%}
 .proverbs .verse p{font-size:12px;line-height:1.7;margin-top:4px;text-align:justify}
 .enquiry{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;padding:24px 3.5%}
 .enquiry h2{color:#fff;font-size:20px;max-width:640px;text-shadow:0 2px 8px rgba(0,0,0,.3)}
-.enquiry a{background:#071f38;color:#fff;font-size:12px;font-weight:600;padding:10px 20px;border-radius:20px}
+.enquiry a{background:#00AEEF;color:#fff;font-size:12px;font-weight:600;padding:10px 20px;border-radius:20px}
 .map iframe{width:100%;height:340px;border:0;display:block}
 .map-foot{padding:12px 3.5%;display:flex;justify-content:space-between;gap:10px;align-items:center;background:#071f38;color:#fff;flex-wrap:wrap}
 .map-foot a{background:#00AEEF;color:#fff;padding:9px 16px;border-radius:20px;font-size:11.5px;font-weight:700}
@@ -155,26 +164,30 @@ img{display:block;max-width:100%}
 .footer ul{list-style:none}.footer ul li{margin:6px 0}
 .footer-bottom{padding:12px 3.5%;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;max-width:1280px;margin:0 auto;font-size:11.5px;color:#b7c5d6;background:rgba(0,0,0,.25);position:relative;z-index:2}
 .wa{position:fixed;right:14px;bottom:60px;width:50px;height:50px;background:#25D366;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;font-size:26px;z-index:1000;text-decoration:none}
-@media(max-width:900px){.menu{display:none}.nav{position:relative;background:#0a7bd6;top:0}.hero-content{grid-template-columns:1fr;padding-top:40px}.hero h1{font-size:32px}.hero-cards{grid-template-columns:1fr 1fr}.about{grid-template-columns:1fr}.prog-notice{grid-template-columns:1fr}.prog-grid{grid-template-columns:1fr}.boxes{grid-template-columns:1fr 1fr}.leaders-grid{grid-template-columns:1fr}.latest-track{grid-template-columns:1fr 1fr}.virtual-grid{grid-template-columns:1fr}.footer-top{grid-template-columns:1fr 1fr}.logo-bg{width:360px;height:360px}}
+@media(max-width:900px){.menu{display:none}.nav{position:relative;background:#0a2a4a;top:0}.hero-content{grid-template-columns:1fr;padding-top:40px}.hero h1{font-size:32px}.hero-cards{grid-template-columns:1fr 1fr}.about{grid-template-columns:1fr}.prog-notice{grid-template-columns:1fr}.prog-grid{grid-template-columns:1fr}.boxes{grid-template-columns:1fr 1fr}.leaders-grid{grid-template-columns:1fr}.latest-track{grid-template-columns:1fr 1fr}.virtual-grid{grid-template-columns:1fr}.footer-top{grid-template-columns:1fr 1fr}.logo-bg{width:360px;height:360px}}
 @media(max-width:480px){.hero-cards{grid-template-columns:1fr}.boxes{grid-template-columns:1fr}.latest-track{grid-template-columns:1fr}.footer-top{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
+
 <div class="topbar">
   <div class="topbar-left"><a href="mailto:info@pbkjjes.online">✉️ info@pbkjjes.online</a><a href="tel:+919612356076">📞 +91 96123 56076</a><span class="live-time"><i class="fa-solid fa-circle"></i><span id="liveTime">Loading...</span></span><span class="visitor">👁️ Visitors: <span id="visitCount">001285</span> • LIVE</span></div>
   <div class="topbar-right"><a href="https://facebook.com/@pbkjjes"><i class="fab fa-facebook-f"></i></a><a href="https://instagram.com/pbkjjes"><i class="fab fa-instagram"></i></a><a href="https://youtube.com/@pbkjjes"><i class="fab fa-youtube"></i></a><a href="https://wa.me/9612356076"><i class="fab fa-whatsapp"></i></a><a class="login-btn" href="admin-login.html" target="_blank">🔐 School LOGIN</a></div>
 </div>
+
 <div class="nav">
   <div class="logo"><img src="logo.jpg"><div><b>JEHOVA JIRE</b><span>ENGLISH SCHOOL • Learn • Grow • Succeed</span></div></div>
   <div class="menu"><a class="on" href="index.html">Home</a><a href="about.html">About</a><a href="our-academics.html">Academics ▾</a><a href="our-academics.html">Teachers</a><a href="notification.html">Notice</a><a href="curricular.html">Events</a><a href="photo-gallery.html">Gallery</a><a href="contact.html">Contact</a></div>
   <div><a class="adm" href="admission-form.html">Admission →</a></div>
 </div>
+
+<!-- HERO -->
 <div class="hero">
   <div class="bokeh b1"></div><div class="bokeh b2"></div><div class="bokeh b3"></div><div class="bokeh b4"></div><div class="bokeh b5"></div>
   <div class="logo-bg"></div>
   <div class="hero-content">
     <div><span class="badge">✦ Welcome to Jehova Jire English School</span><h1>Better Education<br>for a Brighter Future</h1><p>At Jehova Jire English School, we believe in nurturing young minds with quality education, moral values and modern learning opportunities. We aim to build a brighter tomorrow for every student.</p><div class="hero-btns"><a href="about.html">Explore Our School →</a><a href="photo-gallery.html"><i>▶</i> Watch Video</a></div></div>
-    <div class="hero-students"><img src="students-2.jpg" alt="JJES Students"><div class="float-card"><i class="fa-solid fa-check"></i><div><b>Admissions Open 2027</b><span>Class 1 to 8 • Join Today</span></div></div></div>
+    <div class="hero-students"><img src="students-2.jpg" alt="JJES Students"><div class="float-card"><i class="fa-solid fa-check"></i><div><b>Admissions Open 2027</b><span>Class 1 to 8 • Join Today</span></div></div><div class="script"><b>Small Steps</b><span>Big Dreams</span></div></div>
   </div>
   <div class="hero-cards">
     <div class="hcard" onclick="go('our-academics.html')"><i class="fa-solid fa-book-open"></i><div><b>Academic Excellence</b><span>Quality education for a brighter future.</span></div><span class="arr">→</span></div>
@@ -183,8 +196,11 @@ img{display:block;max-width:100%}
     <div class="hcard" onclick="go('infrastructure.html')"><i class="fa-solid fa-building-columns"></i><div><b>Modern Facilities</b><span>A complete learning ecosystem for all.</span></div><span class="arr">→</span></div>
   </div>
 </div>
+
+<!-- A HNUAILAM - BACKGROUND THEME VEK -->
 <div class="bg-theme">
   <div class="bokeh b1"></div><div class="bokeh b4"></div><div class="logo-bg"></div>
+  <!-- ABOUT -->
   <div class="about">
     <div class="about-img"><img src="flag-hoist.jpeg"><span class="loc">📍 Pangbalkawn, Kolasib</span></div>
     <div class="about-txt"><small>ABOUT OUR SCHOOL</small><h2>Building Character<br>Through Education</h2><p>Jehova Jire English School is situated at Pangbalkawn village, 100 metres from Community Hall, Bilkhawthlir Block, Kolasib, Mizoram - 796081. Foundation laid on 10th January 2011, with the motto "Brighten Up Your Future." Govt. Recognised, Co-educational English Medium School.</p><p>All subjects are taught in English, Mizo and Hindi. We also teach Music, Public Speaking and Computer Basics.</p><a class="learn" href="about.html">Learn More →</a></div>
@@ -195,27 +211,292 @@ img{display:block;max-width:100%}
       <div class="stat" onclick="go('our-academics.html')"><i class="fa-solid fa-chart-line"></i><div><b>100%</b><span>Focus on Student Growth</span></div></div>
     </div>
   </div>
+  <!-- PROGRAMS + NOTICE -->
   <div class="prog-notice">
     <div><small class="sub">OUR ACADEMIC PROGRAMS</small><h2>Explore Our Programs</h2><div class="prog-head"><span></span><a href="our-academics.html">View All Subjects →</a></div><div class="prog-grid"><div class="prog" onclick="go('our-academics.html')"><i class="fa-solid fa-graduation-cap"></i><div><b>Primary</b><span>Class 1 - 5</span></div></div><div class="prog" onclick="go('our-academics.html')"><i class="fa-solid fa-book-open"></i><div><b>Upper Primary</b><span>Class 6 - 8</span></div></div><div class="prog" onclick="go('smart-learning.html')"><i class="fa-solid fa-flask"></i><div><b>Smart Learning</b><span>Computer & Library</span></div></div></div></div>
     <div class="notice"><div class="nh"><h2>🔔 Latest Notice</h2><a href="notification.html">View All →</a></div><div class="notice-item" onclick="go('admission-form.html')"><span class="date">12 Aug<br>2026</span><div><b>School Admission Open for 2027</b><span>Applications are now open for all classes.</span></div></div><div class="notice-item" onclick="go('news1.html')"><span class="date">31 Aug<br>2026</span><div><b>Eco-Club Cleanliness Drive</b><span>31st Aug to 14th Sept 2026.</span></div></div><div class="notice-item" onclick="go('events1.html')"><span class="date">03 Sept<br>2026</span><div><b>65th Teachers Day</b><span>Community Hall, Pangbalkawn.</span></div></div><div class="notice-item" onclick="go('news4.html')"><span class="date">10 Jan<br>2027</span><div><b>Foundation Day - 15 Years</b><span>10th Jan with Alumni.</span></div></div></div>
   </div>
+  <!-- 4 BOXES -->
   <div class="boxes">
     <div class="box green" onclick="go('admission-form.html')"><i class="fa-solid fa-users"></i><h3>Join JJES Family</h3><p>Admissions Open 2027. Class 1 to 8. Join a safe, caring and bright future school.</p><a href="admission-form.html">Join Us →</a></div>
     <div class="box yellow" onclick="go('our-academics.html')"><i class="fa-solid fa-earth-asia"></i><h3>Our Students</h3><p>All subjects in English, Mizo and Hindi - Reading, Writing, Speaking with confidence.</p><a href="our-academics.html">Learn More →</a></div>
     <div class="box orange" onclick="go('curricular.html')"><i class="fa-solid fa-graduation-cap"></i><h3>Programs</h3><p>Eco Club, Scout / Guide, Sports, Cultural, Music & Extra-Curricular Activities.</p><a href="curricular.html">View Programs →</a></div>
     <div class="box red" onclick="go('smart-learning.html')"><i class="fa-solid fa-laptop"></i><h3>Smart Learning</h3><p>Free Library & Computer Lab. Modern teaching with MBSE Books. Scholarship for students.</p><a href="smart-learning.html">Explore →</a></div>
   </div>
+  <!-- LEADERS -->
   <div class="leaders"><h2>Where Education Shapes Future Leaders</h2><div class="leaders-grid"><div class="leader"><h3>Academic Excellence</h3><ul><li><a href="admission-form.html">› Admissions</a></li><li><a href="smc.html">› Result / Exams</a></li><li><a href="terms-conditions.html">› Rules of Payment of Fees</a></li><li><a href="about.html">› Recommendations to Parents</a></li></ul></div><div class="leader"><h3>School Activities</h3><ul><li><a href="curricular.html">› Cultural Activities</a></li><li><a href="curricular.html">› Sports</a></li><li><a href="our-academics.html">› Curriculum</a></li><li><a href="curricular.html">› Eco Club & Scout / Guide</a></li></ul></div><div class="leader"><h3>Student Facilities</h3><ul><li><a href="infrastructure.html">› Class Rooms</a></li><li><a href="smart-learning.html">› Computer Laboratory</a></li><li><a href="smart-learning.html">› Library - FREE Class 1 to 8</a></li><li><a href="infrastructure.html">› Safe Drinking Water</a></li></ul></div></div></div>
+  <!-- LATEST -->
   <div class="latest"><h2>Latest Activities</h2><div class="latest-card"><div class="latest-track"><div class="latest-slide" onclick="go('news1.html')"><img src="eco-club.jpeg"><p>Eco-Club Cleanliness Drive - 31st Aug to 14th Sept 2026</p></div><div class="latest-slide" onclick="go('events1.html')"><img src="teachers-day.jpeg"><p>65th Teachers Day - Community Hall, Pangbalkawn</p></div><div class="latest-slide" onclick="go('news2.html')"><img src="msu-prog.jpeg"><p>MSU Program - JJES invited</p></div><div class="latest-slide" onclick="go('smart-learning.html')"><img src="smart-learning.jpg"><p>New Library & Computer Lab - FREE Class 1 to 8</p></div></div></div></div>
+  <!-- VIRTUAL --><!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JEHOVA JIRE English School - Pangbalkawn, Kolasib</title>
+<link rel="icon" type="image/png" href="favicon.png">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
+body{background:#eaf4ff;color:#222;overflow-x:hidden}
+a{text-decoration:none;color:inherit}
+img{display:block;max-width:100%}
+
+/* ===== BACKGROUND THEME - LOGO BACKGROUND ===== */
+.bg-theme{position:relative;overflow:hidden;background:linear-gradient(100deg,#7db9f2 0%,#a8d0f5 30%,#c8e2fa 55%,#e6f2ff 100%)}
+.bg-theme::before{content:'';position:absolute;inset:0;background:url('campus-toon.jpg') center / cover no-repeat;opacity:.28;filter:blur(1.5px);pointer-events:none}
+.bg-theme::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(80,150,235,.55) 0%,rgba(110,170,245,.30) 45%,rgba(255,255,255,.45) 100%);pointer-events:none}
+.bg-theme > *{position:relative;z-index:2}
+.bokeh{position:absolute;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.85) 0%,rgba(255,255,255,.25) 60%,transparent 70%);filter:blur(2px);z-index:1;pointer-events:none;animation:float 6s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+.bokeh.b1{width:70px;height:70px;left:1%;top:10%}.bokeh.b2{width:110px;height:110px;left:0;top:60%;opacity:.7}.bokeh.b3{width:46px;height:46px;left:45%;top:6%;animation-delay:1s}.bokeh.b4{width:90px;height:90px;right:15%;top:10%;animation-delay:2s}.bokeh.b5{width:120px;height:120px;right:-20px;bottom:8%;opacity:.6}
+
+/* SCHOOL LOGO BACKGROUND - HEI HI A THAR */
+.logo-bg{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:560px;height:560px;background:url('logo.jpg') center/contain no-repeat;opacity:.20;z-index:1;pointer-events:none}
+.hero .logo-bg{width:520px;height:520px;opacity:.18;left:auto;right:2%;transform:translateY(-50%)}
+
+/* TOPBAR */
+.topbar{background:#071f38;color:#fff;display:flex;justify-content:space-between;align-items:center;padding:7px 3.5%;font-size:12px;flex-wrap:wrap;gap:8px;position:relative;z-index:20}
+.topbar a{color:#fff}
+.topbar-left{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.live-time{background:#0a2a4a;border:1px solid #00AEEF;padding:4px 10px;border-radius:20px;font-weight:600;color:#7dd3fc;white-space:nowrap;font-size:11.5px}
+.live-time i{color:#FFD700;margin-right:5px;animation:blink 1s infinite}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.3}}
+.visitor{background:#00AEEF;color:#fff;font-weight:800;padding:4px 10px;border-radius:20px;font-size:11.5px}
+.topbar-right{display:flex;gap:7px;align-items:center}
+.topbar-right a{width:28px;height:28px;border:1px solid rgba(255,255,255,.35);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:12px}
+.login-btn{background:#FFD700!important;color:#071f38!important;width:auto!important;border-radius:20px!important;padding:5px 14px!important;font-size:11.5px!important;font-weight:800!important;border:none!important}
+/* NAV */
+.nav{position:absolute;top:34px;left:0;right:0;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:14px 3.5%}
+.logo{display:flex;align-items:center;gap:9px}
+.logo img{width:44px;height:44px;border-radius:50%;object-fit:cover;background:#fff;border:2px solid #fff}
+.logo b{font-size:15px;color:#fff;line-height:1.1;display:block}
+.logo span{font-size:9.5px;color:#fff;opacity:.9;display:block}
+.menu{display:flex;gap:4px;align-items:center;flex-wrap:wrap}
+.menu a{font-size:12.5px;font-weight:500;color:#fff;padding:7px 12px;border-radius:20px}
+.menu a.on{background:#0a7bd6;color:#fff}
+.menu a:hover{background:rgba(255,255,255,.2)}
+.adm{background:#0a7bd6;color:#fff;font-size:12px;font-weight:600;padding:8px 18px;border-radius:20px}
+/* HERO */
+.hero{position:relative;width:100%;min-height:540px;overflow:hidden;background:linear-gradient(100deg,#7db9f2 0%,#a8d0f5 30%,#c8e2fa 55%,#e6f2ff 100%)}
+.hero::before{content:'';position:absolute;inset:0;background:url('campus-toon.jpg') center right / cover no-repeat;opacity:.55;filter:blur(1.5px)}
+.hero::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(80,150,235,.92) 0%,rgba(110,170,245,.65) 38%,rgba(150,200,250,.25) 65%,rgba(150,200,250,.05) 100%)}
+.hero-content{position:relative;z-index:3;max-width:1280px;margin:0 auto;padding:96px 3.5% 0;display:grid;grid-template-columns:1.05fr 1fr;gap:20px}
+.badge{display:inline-flex;gap:6px;background:rgba(255,255,255,.35);color:#fff;font-size:10.5px;font-weight:600;padding:5px 11px;border-radius:20px}
+.hero h1{font-size:44px;line-height:1.08;font-weight:800;color:#fff;margin:12px 0 10px;text-shadow:0 2px 12px rgba(0,0,0,.18)}
+.hero p{font-size:12px;line-height:1.7;color:#fff;max-width:440px;opacity:.95}
+.hero-btns{display:flex;gap:10px;margin-top:16px}
+.hero-btns a{font-size:12px;font-weight:600;padding:10px 18px;border-radius:20px}
+.hero-btns a:first-child{background:#0a7bd6;color:#fff}
+.hero-btns a:last-child{background:rgba(0,0,0,.35);color:#fff;display:flex;align-items:center;gap:7px}
+.hero-btns a:last-child i{width:20px;height:20px;background:#fff;color:#000;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:9px}
+.hero-students{position:relative;width:100%;height:360px;border-radius:16px;overflow:hidden;box-shadow:0 12px 30px rgba(0,0,0,.14);z-index:3}
+.hero-students img{width:100%;height:100%;object-fit:cover;object-position:center top}
+.hero-students .script{position:absolute;right:12px;bottom:12px;background:rgba(255,255,255,.95);padding:8px 14px;border-radius:10px;text-align:right}
+.hero-students .script b{font-size:13px;font-style:italic;display:block;color:#0a2a4a}
+.hero-students .script span{font-size:11px;color:#0a7bd6;font-weight:700;font-style:italic}
+.hero-students .float-card{position:absolute;left:12px;top:14px;background:#fff;padding:9px 12px;border-radius:10px;display:flex;gap:10px;align-items:center}
+.hero-students .float-card i{width:34px;height:34px;background:#e8f5e9;color:#2e9e4a;border-radius:50%;display:flex;align-items:center;justify-content:center}
+.hero-students .float-card b{font-size:12px;display:block}
+.hero-students .float-card span{font-size:10px;color:#888}
+.hero-cards{position:relative;z-index:4;max-width:1280px;margin:28px auto 0;padding:0 3.5%;display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.hcard{background:rgba(255,255,255,.95);border-radius:12px;padding:14px;display:flex;gap:11px;align-items:flex-start;height:76px;box-shadow:0 6px 20px rgba(0,0,0,.08);cursor:pointer}
+.hcard i{width:38px;height:38px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;font-size:15px;flex-shrink:0}
+.hcard:nth-child(1) i{background:#4a90e2}.hcard:nth-child(2) i{background:#2ec4a6}.hcard:nth-child(3) i{background:#f5a623}.hcard:nth-child(4) i{background:#9b59b6}
+.hcard b{font-size:12px;color:#111;display:block;line-height:1.25}
+.hcard span{font-size:10.5px;color:#777;line-height:1.4;display:block}
+.hcard .arr{margin-left:auto;color:#999;align-self:center}
+
+/* SECTIONS */
+.wrap{max-width:1280px;margin:0 auto;padding:0 3.5%}
+.card-w{background:rgba(255,255,255,.92);border-radius:12px;box-shadow:0 6px 20px rgba(0,0,0,.08);backdrop-filter:blur(4px)}
+.about{display:grid;grid-template-columns:1fr 1.1fr 0.85fr;gap:22px;align-items:start;padding:28px 3.5%}
+.about-img{position:relative}
+.about-img img{width:100%;height:190px;object-fit:cover;border-radius:10px}
+.about-img .loc{position:absolute;left:10px;bottom:10px;background:#fff;padding:5px 9px;border-radius:6px;font-size:10px;font-weight:600}
+.about-txt small{font-size:9px;letter-spacing:2px;color:#0a7bd6;font-weight:700}
+.about-txt h2{font-size:26px;font-weight:800;color:#0a2a4a;line-height:1.15;margin:5px 0 8px}
+.about-txt p{font-size:11.5px;line-height:1.65;color:#444;text-align:justify}
+.learn{display:inline-block;background:#0a7bd6;color:#fff;font-size:11px;font-weight:600;padding:8px 18px;border-radius:20px;margin-top:12px}
+.stats{display:flex;flex-direction:column;gap:10px}
+.stat{background:rgba(255,255,255,.92);border-radius:10px;padding:0 12px;display:flex;gap:11px;align-items:center;height:64px;cursor:pointer}
+.stat i{width:36px;height:36px;border-radius:8px;display:flex;align-items:center;justify-content:center;color:#fff;font-size:14px;flex-shrink:0}
+.stat:nth-child(1) i{background:#4a90e2}.stat:nth-child(2) i{background:#2ec4a6}.stat:nth-child(3) i{background:#f5a623}.stat:nth-child(4) i{background:#9b59b6}
+.stat b{font-size:13px;color:#111;display:block}
+.stat span{font-size:10px;color:#888}
+.prog-notice{display:grid;grid-template-columns:1.35fr 1fr;gap:26px;align-items:start;padding:14px 3.5% 22px}
+.prog-notice h2{font-size:19px;font-weight:800;color:#0a2a4a}
+.prog-notice .sub{font-size:9px;letter-spacing:2px;color:#0a7bd6;font-weight:700}
+.prog-head{display:flex;justify-content:space-between;align-items:center;margin:4px 0 12px}
+.prog-head a{font-size:10.5px;color:#0a7bd6;font-weight:600}
+.prog-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.prog{background:rgba(255,255,255,.95);border-radius:10px;padding:12px;display:flex;gap:10px;align-items:center;height:62px;cursor:pointer}
+.prog i{width:36px;height:36px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:14px;flex-shrink:0}
+.prog:nth-child(1) i{background:#eaf4ff;color:#0a7bd6}.prog:nth-child(2) i{background:#e8f5e9;color:#2e9e4a}.prog:nth-child(3) i{background:#fdeaff;color:#9b59b6}
+.prog b{font-size:12px;display:block}
+.prog span{font-size:10px;color:#888}
+.notice{background:rgba(255,255,255,.95);border-radius:12px;padding:14px;box-shadow:0 4px 14px rgba(0,0,0,.05)}
+.notice .nh{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
+.notice .nh h2{font-size:15px}
+.notice .nh a{font-size:10.5px;color:#0a7bd6;font-weight:600}
+.notice-item{display:flex;gap:10px;padding:9px 0;border-bottom:1px solid #f0f0f0;cursor:pointer}
+.notice-item:last-child{border:0}
+.notice-item .date{background:#fff3cd;color:#b7791f;font-size:9px;font-weight:700;padding:6px 7px;border-radius:6px;text-align:center;min-width:58px;height:fit-content}
+.notice-item b{font-size:11.5px;display:block;line-height:1.4}
+.notice-item span{font-size:10.5px;color:#888}
+.boxes{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;padding:0 3.5% 18px}
+.box{background:rgba(255,255,255,.95);border-radius:12px;padding:14px;height:190px;display:flex;flex-direction:column;cursor:pointer;transition:.25s}
+.box:hover{transform:translateY(-4px)}
+.box i{width:38px;height:38px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;font-size:15px;margin-bottom:10px}
+.box.green i{background:#7a9e2e}.box.yellow i{background:#f2b705}.box.orange i{background:#e67e22}.box.red i{background:#d95d3a}
+.box h3{font-size:12.5px;color:#111}
+.box p{font-size:11px;color:#777;line-height:1.6;margin:6px 0;flex:1}
+.box a{color:#0a7bd6;font-size:11px;font-weight:700}
+.leaders{padding:24px 3.5%;text-align:center}
+.leaders h2{color:#fff;font-size:20px;font-weight:800;margin-bottom:16px;text-shadow:0 2px 8px rgba(0,0,0,.3)}
+.leaders-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;max-width:1280px;margin:0 auto;text-align:left}
+.leader{background:rgba(7,31,56,.85);padding:16px;border-radius:12px;height:180px;backdrop-filter:blur(4px)}
+.leader h3{color:#fff;font-size:13.5px;margin-bottom:10px}
+.leader ul{list-style:none}.leader ul li{margin:6px 0}.leader ul li a{color:#e8eef7;font-size:12px}
+.latest{padding:22px 3.5% 0;text-align:center}
+.latest h2{color:#fff;font-size:20px;font-weight:800;margin-bottom:14px;text-shadow:0 2px 8px rgba(0,0,0,.3)}
+.latest-card{background:rgba(255,255,255,.95);max-width:1280px;margin:0 auto;padding:12px;border-radius:12px}
+.latest-track{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.latest-slide{cursor:pointer;height:225px}
+.latest-slide img{width:100%;height:175px;object-fit:cover;border-radius:8px}
+.latest-slide p{font-size:11.5px;font-weight:600;margin-top:7px;line-height:1.4}
+.virtual{padding:20px 3.5%}
+.virtual-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
+.virtual-head h3{font-size:17px;color:#0a2a4a}
+.virtual-head a{background:#0a2a4a;color:#fff;font-size:11px;padding:7px 14px;border-radius:20px}
+.virtual-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.virtual-item{position:relative;border-radius:10px;overflow:hidden;cursor:pointer;height:170px}
+.virtual-item img{width:100%;height:170px;object-fit:cover}
+.virtual-item span{position:absolute;left:0;right:0;bottom:0;background:linear-gradient(transparent,rgba(10,42,74,.9));color:#fff;font-size:11.5px;font-weight:600;padding:20px 10px 9px}
+.principal{background:rgba(232,245,233,.92);margin:0 3.5%;padding:18px;border-radius:12px}
+.principal h3{font-size:12px;color:#1a6b2e;text-transform:uppercase}.principal p{font-size:12px;line-height:1.75;margin-top:8px;text-align:justify}
+.proverbs{background:rgba(255,255,255,.95);margin:14px 3.5%;padding:18px;border-radius:12px;box-shadow:0 4px 14px rgba(0,0,0,.05)}
+.proverbs h3{font-size:13px;color:#0a2a4a;margin-bottom:10px}
+.proverbs .verse{margin-top:12px}
+.proverbs .verse b{font-size:11.5px}
+.proverbs .verse p{font-size:12px;line-height:1.7;margin-top:4px;text-align:justify}
+.enquiry{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;padding:24px 3.5%}
+.enquiry h2{color:#fff;font-size:20px;max-width:640px;text-shadow:0 2px 8px rgba(0,0,0,.3)}
+.enquiry a{background:#00AEEF;color:#fff;font-size:12px;font-weight:600;padding:10px 20px;border-radius:20px}
+.map iframe{width:100%;height:340px;border:0;display:block}
+.map-foot{padding:12px 3.5%;display:flex;justify-content:space-between;gap:10px;align-items:center;background:#071f38;color:#fff;flex-wrap:wrap}
+.map-foot a{background:#00AEEF;color:#fff;padding:9px 16px;border-radius:20px;font-size:11.5px;font-weight:700}
+.footer{background:#071f38;color:#e8eef7;position:relative;overflow:hidden}
+.footer-top{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:20px;padding:24px 3.5%;max-width:1280px;margin:0 auto;position:relative;z-index:2}
+.footer h3{color:#fff;font-size:13.5px;margin-bottom:12px}
+.footer p,.footer a{font-size:12px;line-height:1.8;color:#d6e0ec}
+.footer ul{list-style:none}.footer ul li{margin:6px 0}
+.footer-bottom{padding:12px 3.5%;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;max-width:1280px;margin:0 auto;font-size:11.5px;color:#b7c5d6;background:rgba(0,0,0,.25);position:relative;z-index:2}
+.wa{position:fixed;right:14px;bottom:60px;width:50px;height:50px;background:#25D366;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;font-size:26px;z-index:1000;text-decoration:none}
+@media(max-width:900px){.menu{display:none}.nav{position:relative;background:#0a2a4a;top:0}.hero-content{grid-template-columns:1fr;padding-top:40px}.hero h1{font-size:32px}.hero-cards{grid-template-columns:1fr 1fr}.about{grid-template-columns:1fr}.prog-notice{grid-template-columns:1fr}.prog-grid{grid-template-columns:1fr}.boxes{grid-template-columns:1fr 1fr}.leaders-grid{grid-template-columns:1fr}.latest-track{grid-template-columns:1fr 1fr}.virtual-grid{grid-template-columns:1fr}.footer-top{grid-template-columns:1fr 1fr}.logo-bg{width:360px;height:360px}}
+@media(max-width:480px){.hero-cards{grid-template-columns:1fr}.boxes{grid-template-columns:1fr}.latest-track{grid-template-columns:1fr}.footer-top{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="topbar-left"><a href="mailto:info@pbkjjes.online">✉️ info@pbkjjes.online</a><a href="tel:+919612356076">📞 +91 96123 56076</a><span class="live-time"><i class="fa-solid fa-circle"></i><span id="liveTime">Loading...</span></span><span class="visitor">👁️ Visitors: <span id="visitCount">001285</span> • LIVE</span></div>
+  <div class="topbar-right"><a href="https://facebook.com/@pbkjjes"><i class="fab fa-facebook-f"></i></a><a href="https://instagram.com/pbkjjes"><i class="fab fa-instagram"></i></a><a href="https://youtube.com/@pbkjjes"><i class="fab fa-youtube"></i></a><a href="https://wa.me/9612356076"><i class="fab fa-whatsapp"></i></a><a class="login-btn" href="admin-login.html" target="_blank">🔐 School LOGIN</a></div>
+</div>
+
+<div class="nav">
+  <div class="logo"><img src="logo.jpg"><div><b>JEHOVA JIRE</b><span>ENGLISH SCHOOL • Learn • Grow • Succeed</span></div></div>
+  <div class="menu"><a class="on" href="index.html">Home</a><a href="about.html">About</a><a href="our-academics.html">Academics ▾</a><a href="our-academics.html">Teachers</a><a href="notification.html">Notice</a><a href="curricular.html">Events</a><a href="photo-gallery.html">Gallery</a><a href="contact.html">Contact</a></div>
+  <div><a class="adm" href="admission-form.html">Admission →</a></div>
+</div>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="bokeh b1"></div><div class="bokeh b2"></div><div class="bokeh b3"></div><div class="bokeh b4"></div><div class="bokeh b5"></div>
+  <div class="logo-bg"></div>
+  <div class="hero-content">
+    <div><span class="badge">✦ Welcome to Jehova Jire English School</span><h1>Better Education<br>for a Brighter Future</h1><p>At Jehova Jire English School, we believe in nurturing young minds with quality education, moral values and modern learning opportunities. We aim to build a brighter tomorrow for every student.</p><div class="hero-btns"><a href="about.html">Explore Our School →</a><a href="photo-gallery.html"><i>▶</i> Watch Video</a></div></div>
+    <div class="hero-students"><img src="students-2.jpg" alt="JJES Students"><div class="float-card"><i class="fa-solid fa-check"></i><div><b>Admissions Open 2027</b><span>Class 1 to 8 • Join Today</span></div></div><div class="script"><b>Small Steps</b><span>Big Dreams</span></div></div>
+  </div>
+  <div class="hero-cards">
+    <div class="hcard" onclick="go('our-academics.html')"><i class="fa-solid fa-book-open"></i><div><b>Academic Excellence</b><span>Quality education for a brighter future.</span></div><span class="arr">→</span></div>
+    <div class="hcard" onclick="go('our-academics.html')"><i class="fa-solid fa-users"></i><div><b>Experienced Teachers</b><span>Learn from the best in a supportive environment.</span></div><span class="arr">→</span></div>
+    <div class="hcard" onclick="go('curricular.html')"><i class="fa-solid fa-trophy"></i><div><b>Our Achievements</b><span>Proud of our students' success and growth.</span></div><span class="arr">→</span></div>
+    <div class="hcard" onclick="go('infrastructure.html')"><i class="fa-solid fa-building-columns"></i><div><b>Modern Facilities</b><span>A complete learning ecosystem for all.</span></div><span class="arr">→</span></div>
+  </div>
+</div>
+
+<!-- A HNUAILAM - BACKGROUND THEME VEK -->
+<div class="bg-theme">
+  <div class="bokeh b1"></div><div class="bokeh b4"></div><div class="logo-bg"></div>
+  <!-- ABOUT -->
+  <div class="about">
+    <div class="about-img"><img src="flag-hoist.jpeg"><span class="loc">📍 Pangbalkawn, Kolasib</span></div>
+    <div class="about-txt"><small>ABOUT OUR SCHOOL</small><h2>Building Character<br>Through Education</h2><p>Jehova Jire English School is situated at Pangbalkawn village, 100 metres from Community Hall, Bilkhawthlir Block, Kolasib, Mizoram - 796081. Foundation laid on 10th January 2011, with the motto "Brighten Up Your Future." Govt. Recognised, Co-educational English Medium School.</p><p>All subjects are taught in English, Mizo and Hindi. We also teach Music, Public Speaking and Computer Basics.</p><a class="learn" href="about.html">Learn More →</a></div>
+    <div class="stats">
+      <div class="stat" onclick="go('about.html')"><i class="fa-solid fa-calendar"></i><div><b>15+ Years</b><span>Years of Excellence</span></div></div>
+      <div class="stat" onclick="go('our-academics.html')"><i class="fa-solid fa-users"></i><div><b>300+ Students</b><span>Happy Students</span></div></div>
+      <div class="stat" onclick="go('about.html')"><i class="fa-solid fa-user-graduate"></i><div><b>20+ Teachers</b><span>Experienced Teachers</span></div></div>
+      <div class="stat" onclick="go('our-academics.html')"><i class="fa-solid fa-chart-line"></i><div><b>100%</b><span>Focus on Student Growth</span></div></div>
+    </div>
+  </div>
+  <!-- PROGRAMS + NOTICE -->
+  <div class="prog-notice">
+    <div><small class="sub">OUR ACADEMIC PROGRAMS</small><h2>Explore Our Programs</h2><div class="prog-head"><span></span><a href="our-academics.html">View All Subjects →</a></div><div class="prog-grid"><div class="prog" onclick="go('our-academics.html')"><i class="fa-solid fa-graduation-cap"></i><div><b>Primary</b><span>Class 1 - 5</span></div></div><div class="prog" onclick="go('our-academics.html')"><i class="fa-solid fa-book-open"></i><div><b>Upper Primary</b><span>Class 6 - 8</span></div></div><div class="prog" onclick="go('smart-learning.html')"><i class="fa-solid fa-flask"></i><div><b>Smart Learning</b><span>Computer & Library</span></div></div></div></div>
+    <div class="notice"><div class="nh"><h2>🔔 Latest Notice</h2><a href="notification.html">View All →</a></div><div class="notice-item" onclick="go('admission-form.html')"><span class="date">12 Aug<br>2026</span><div><b>School Admission Open for 2027</b><span>Applications are now open for all classes.</span></div></div><div class="notice-item" onclick="go('news1.html')"><span class="date">31 Aug<br>2026</span><div><b>Eco-Club Cleanliness Drive</b><span>31st Aug to 14th Sept 2026.</span></div></div><div class="notice-item" onclick="go('events1.html')"><span class="date">03 Sept<br>2026</span><div><b>65th Teachers Day</b><span>Community Hall, Pangbalkawn.</span></div></div><div class="notice-item" onclick="go('news4.html')"><span class="date">10 Jan<br>2027</span><div><b>Foundation Day - 15 Years</b><span>10th Jan with Alumni.</span></div></div></div>
+  </div>
+  <!-- 4 BOXES -->
+  <div class="boxes">
+    <div class="box green" onclick="go('admission-form.html')"><i class="fa-solid fa-users"></i><h3>Join JJES Family</h3><p>Admissions Open 2027. Class 1 to 8. Join a safe, caring and bright future school.</p><a href="admission-form.html">Join Us →</a></div>
+    <div class="box yellow" onclick="go('our-academics.html')"><i class="fa-solid fa-earth-asia"></i><h3>Our Students</h3><p>All subjects in English, Mizo and Hindi - Reading, Writing, Speaking with confidence.</p><a href="our-academics.html">Learn More →</a></div>
+    <div class="box orange" onclick="go('curricular.html')"><i class="fa-solid fa-graduation-cap"></i><h3>Programs</h3><p>Eco Club, Scout / Guide, Sports, Cultural, Music & Extra-Curricular Activities.</p><a href="curricular.html">View Programs →</a></div>
+    <div class="box red" onclick="go('smart-learning.html')"><i class="fa-solid fa-laptop"></i><h3>Smart Learning</h3><p>Free Library & Computer Lab. Modern teaching with MBSE Books. Scholarship for students.</p><a href="smart-learning.html">Explore →</a></div>
+  </div>
+  <!-- LEADERS -->
+  <div class="leaders"><h2>Where Education Shapes Future Leaders</h2><div class="leaders-grid"><div class="leader"><h3>Academic Excellence</h3><ul><li><a href="admission-form.html">› Admissions</a></li><li><a href="smc.html">› Result / Exams</a></li><li><a href="terms-conditions.html">› Rules of Payment of Fees</a></li><li><a href="about.html">› Recommendations to Parents</a></li></ul></div><div class="leader"><h3>School Activities</h3><ul><li><a href="curricular.html">› Cultural Activities</a></li><li><a href="curricular.html">› Sports</a></li><li><a href="our-academics.html">› Curriculum</a></li><li><a href="curricular.html">› Eco Club & Scout / Guide</a></li></ul></div><div class="leader"><h3>Student Facilities</h3><ul><li><a href="infrastructure.html">› Class Rooms</a></li><li><a href="smart-learning.html">› Computer Laboratory</a></li><li><a href="smart-learning.html">› Library - FREE Class 1 to 8</a></li><li><a href="infrastructure.html">› Safe Drinking Water</a></li></ul></div></div></div>
+  <!-- LATEST -->
+  <div class="latest"><h2>Latest Activities</h2><div class="latest-card"><div class="latest-track"><div class="latest-slide" onclick="go('news1.html')"><img src="eco-club.jpeg"><p>Eco-Club Cleanliness Drive - 31st Aug to 14th Sept 2026</p></div><div class="latest-slide" onclick="go('events1.html')"><img src="teachers-day.jpeg"><p>65th Teachers Day - Community Hall, Pangbalkawn</p></div><div class="latest-slide" onclick="go('news2.html')"><img src="msu-prog.jpeg"><p>MSU Program - JJES invited</p></div><div class="latest-slide" onclick="go('smart-learning.html')"><img src="smart-learning.jpg"><p>New Library & Computer Lab - FREE Class 1 to 8</p></div></div></div></div>
+  <!-- VIRTUAL -->
   <div class="virtual"><div class="virtual-head"><h3>Virtual Tour</h3><a href="photo-gallery.html">View all</a></div><div class="virtual-grid"><a class="virtual-item" href="photo-gallery.html"><img src="campus-toon.jpg"><span>🏫 School Campus - Pangbalkawn</span></a><a class="virtual-item" href="smart-learning.html"><img src="smart-learning.jpg"><span>💻 Smart Learning & Computer Lab</span></a><a class="virtual-item" href="curricular.html"><img src="activities-scoutsguides.jpeg"><span>🎭 Activities - Eco Club, Scout & Guide</span></a></div></div>
+  <!-- PRINCIPAL -->
   <div class="principal" onclick="go('principal-message.html')"><h3>✉️ From The Principal's Desk</h3><p>A warm welcome to a new and exciting academic year! At our school, we believe true education goes beyond textbooks to shape well-rounded, compassionate, and capable individuals. We are committed to providing a safe, engaging environment where every student is empowered to think critically, act with integrity, and achieve their full potential.</p></div>
+  <!-- PROVERBS -->
   <div class="proverbs"><h3>📖 The Book of Proverbs</h3><div class="verse"><b>Proverbs 1:7-9 (KJV)</b><p>7. The fear of the LORD is the beginning of knowledge: but fools despise wisdom and instruction. 8. My son, hear the instruction of thy father, and forsake not the law of thy mother: 9. For they shall be an ornament of grace unto thy head, and chains about thy neck.</p></div><div class="verse"><b>Thufingte 1:7-9 (MzOV)</b><p>7. LALPA ṭih hi finna bul a ni a; Nimahsela, mi âte chuan finna leh zirtîrna an hmusit ṭhîn. 8. Ka fapa, i pa zirtîrna che chu ngaithla la, I nu zirtîrna che chu hawisan suh; 9. I lu atân pârṭhi mawi tak a ni ang a, I nghâwng atân ṭhi ang a ni dâwn si a.</p></div><div class="verse"><b>नीतिवचन 1:7-9 (HIN)</b><p>7. यहोवा का भय मानना बुद्धि का मूल है; बुद्धि और शिक्षा को मूढ़ ही लोग तुच्छ जानते हैं॥ 8. हे मेरे पुत्र, अपने पिता की शिक्षा पर कान लगा, और अपनी माता की शिक्षा को न तज; 9. क्योंकि वे मानो तेरे सिर के लिये शोभायमान मुकुट, और तेरे गले के लिये कन्ठ माला होंगी।</p></div></div>
+  <!-- ENQUIRY -->
   <div class="enquiry"><h2>For more enquiries or concerns about Admissions</h2><a href="contact.html">Contact Us</a></div>
 </div>
+
+<!-- MAP + FOOTER -->
 <div class="map"><iframe loading="lazy" src="https://www.google.com/maps?q=JehovaJireEnglishSchool+Pangbalkawn&z=16&output=embed"></iframe></div>
 <div class="map-foot"><div style="font-size:12px"><b>Jehova Jire English School</b><br>Pangbalkawn, Bilkhawthlir Block, Kolasib - 796081</div><a href="https://maps.app.goo.gl/QXnjQvgaNTT5x4NdA" target="_blank">🗺️ Open in Google Maps</a></div>
 <footer class="footer"><div class="footer-top"><div><h3>JJES PANGBALKAWN</h3><p>Near Community Hall, Pangbalkawn,<br>Bilkhawthlir Block, Kolasib - 796081, Mizoram</p><p>📞 +91 96123 56076<br>📞 +91 87319 96242<br>✉️ info@pbkjjes.online<br>✉️ englishschooljehovajire@gmail.com</p></div><div><h3>About Us</h3><ul><li><a href="about-school.html">History</a></li><li><a href="infrastructure.html">Infrastructure</a></li><li><a href="admission-form.html">Admissions</a></li><li><a href="our-academics.html">Academics</a></li></ul></div><div><h3>Important Links</h3><ul><li><a href="our-academics.html">MBSE Corner</a></li><li><a href="curricular.html">Activities</a></li><li><a href="terms-conditions.html">School Regulations</a></li><li><a href="notification.html">News & Announcements</a></li></ul></div><div><h3>Quick Links</h3><ul><li><a href="curricular.html">Sports</a></li><li><a href="photo-gallery.html">Photo Gallery</a></li><li><a href="contact.html">Contact Us</a></li><li><a href="privacy-policy.html">Privacy Policy</a></li></ul></div></div><div class="footer-bottom"><span>© JJES PANGBALKAWN | Visitors: <b id="visitCountFooter" style="color:#fff">001285</b> • <span id="liveTimeFooter"></span></span><span>Designed By <b>JJES</b> | Brighten Up Your Future</span><a href="admin-login.html" target="_blank" style="color:#FFD700;font-weight:800;font-size:11px">🔐 School LOGIN</a></div></footer>
 <a class="wa" href="https://wa.me/9612356076" target="_blank"><i class="fab fa-whatsapp"></i></a>
+
+<script>
+function go(url){window.location.href=url;}
+function updateTime(){const now=new Date();const str=now.toLocaleString('en-IN',{timeZone:'Asia/Kolkata',weekday:'short',day:'2-digit',month:'short',year:'numeric',hour:'2-digit',minute:'2-digit',second:'2-digit',hour12:true});const el=document.getElementById('liveTime');if(el)el.innerText=str+' IST';const f=document.getElementById('liveTimeFooter');if(f)f.innerText=str+' IST';}
+setInterval(updateTime,1000);updateTime();
+let c=localStorage.getItem('jjes_visits');if(!c)c=1285;else c=parseInt(c)+1;localStorage.setItem('jjes_visits',c);
+document.getElementById('visitCount').innerText=String(c).padStart(6,'0');
+document.getElementById('visitCountFooter').innerText=String(c).padStart(6,'0');
+</script>
+</body>
+</html>
+  <div class="virtual"><div class="virtual-head"><h3>Virtual Tour</h3><a href="photo-gallery.html">View all</a></div><div class="virtual-grid"><a class="virtual-item" href="photo-gallery.html"><img src="campus-toon.jpg"><span>🏫 School Campus - Pangbalkawn</span></a><a class="virtual-item" href="smart-learning.html"><img src="smart-learning.jpg"><span>💻 Smart Learning & Computer Lab</span></a><a class="virtual-item" href="curricular.html"><img src="activities-scoutsguides.jpeg"><span>🎭 Activities - Eco Club, Scout & Guide</span></a></div></div>
+  <!-- PRINCIPAL -->
+  <div class="principal" onclick="go('principal-message.html')"><h3>✉️ From The Principal's Desk</h3><p>A warm welcome to a new and exciting academic year! At our school, we believe true education goes beyond textbooks to shape well-rounded, compassionate, and capable individuals. We are committed to providing a safe, engaging environment where every student is empowered to think critically, act with integrity, and achieve their full potential.</p></div>
+  <!-- PROVERBS -->
+  <div class="proverbs"><h3>📖 The Book of Proverbs</h3><div class="verse"><b>Proverbs 1:7-9 (KJV)</b><p>7. The fear of the LORD is the beginning of knowledge: but fools despise wisdom and instruction. 8. My son, hear the instruction of thy father, and forsake not the law of thy mother: 9. For they shall be an ornament of grace unto thy head, and chains about thy neck.</p></div><div class="verse"><b>Thufingte 1:7-9 (MzOV)</b><p>7. LALPA ṭih hi finna bul a ni a; Nimahsela, mi âte chuan finna leh zirtîrna an hmusit ṭhîn. 8. Ka fapa, i pa zirtîrna che chu ngaithla la, I nu zirtîrna che chu hawisan suh; 9. I lu atân pârṭhi mawi tak a ni ang a, I nghâwng atân ṭhi ang a ni dâwn si a.</p></div><div class="verse"><b>नीतिवचन 1:7-9 (HIN)</b><p>7. यहोवा का भय मानना बुद्धि का मूल है; बुद्धि और शिक्षा को मूढ़ ही लोग तुच्छ जानते हैं॥ 8. हे मेरे पुत्र, अपने पिता की शिक्षा पर कान लगा, और अपनी माता की शिक्षा को न तज; 9. क्योंकि वे मानो तेरे सिर के लिये शोभायमान मुकुट, और तेरे गले के लिये कन्ठ माला होंगी।</p></div></div>
+  <!-- ENQUIRY -->
+  <div class="enquiry"><h2>For more enquiries or concerns about Admissions</h2><a href="contact.html">Contact Us</a></div>
+</div>
+
+<!-- MAP + FOOTER -->
+<div class="map"><iframe loading="lazy" src="https://www.google.com/maps?q=JehovaJireEnglishSchool+Pangbalkawn&z=16&output=embed"></iframe></div>
+<div class="map-foot"><div style="font-size:12px"><b>Jehova Jire English School</b><br>Pangbalkawn, Bilkhawthlir Block, Kolasib - 796081</div><a href="https://maps.app.goo.gl/QXnjQvgaNTT5x4NdA" target="_blank">🗺️ Open in Google Maps</a></div>
+<footer class="footer"><div class="footer-top"><div><h3>JJES PANGBALKAWN</h3><p>Near Community Hall, Pangbalkawn,<br>Bilkhawthlir Block, Kolasib - 796081, Mizoram</p><p>📞 +91 96123 56076<br>📞 +91 87319 96242<br>✉️ info@pbkjjes.online<br>✉️ englishschooljehovajire@gmail.com</p></div><div><h3>About Us</h3><ul><li><a href="about-school.html">History</a></li><li><a href="infrastructure.html">Infrastructure</a></li><li><a href="admission-form.html">Admissions</a></li><li><a href="our-academics.html">Academics</a></li></ul></div><div><h3>Important Links</h3><ul><li><a href="our-academics.html">MBSE Corner</a></li><li><a href="curricular.html">Activities</a></li><li><a href="terms-conditions.html">School Regulations</a></li><li><a href="notification.html">News & Announcements</a></li></ul></div><div><h3>Quick Links</h3><ul><li><a href="curricular.html">Sports</a></li><li><a href="photo-gallery.html">Photo Gallery</a></li><li><a href="contact.html">Contact Us</a></li><li><a href="privacy-policy.html">Privacy Policy</a></li></ul></div></div><div class="footer-bottom"><span>© JJES PANGBALKAWN | Visitors: <b id="visitCountFooter" style="color:#fff">001285</b> • <span id="liveTimeFooter"></span></span><span>Designed By <b>JJES</b> | Brighten Up Your Future</span><a href="admin-login.html" target="_blank" style="color:#FFD700;font-weight:800;font-size:11px">🔐 School LOGIN</a></div></footer>
+<a class="wa" href="https://wa.me/9612356076" target="_blank"><i class="fab fa-whatsapp"></i></a>
+
 <script>
 function go(url){window.location.href=url;}
 function updateTime(){const now=new Date();const str=now.toLocaleString('en-IN',{timeZone:'Asia/Kolkata',weekday:'short',day:'2-digit',month:'short',year:'numeric',hour:'2-digit',minute:'2-digit',second:'2-digit',hour12:true});const el=document.getElementById('liveTime');if(el)el.innerText=str+' IST';const f=document.getElementById('liveTimeFooter');if(f)f.innerText=str+' IST';}
