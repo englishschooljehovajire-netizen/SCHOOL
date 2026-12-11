@@ -12,99 +12,108 @@
 body{background:#fff;color:#222;overflow-x:hidden}
 a{text-decoration:none;color:inherit}
 img{display:block;max-width:100%}
-/* ===== TOPBAR - JJES OPTION NGAI RENG ===== */
-.topbar{background:#0a7bd6;color:#fff;display:flex;justify-content:space-between;align-items:center;padding:7px 3.5%;font-size:12px;flex-wrap:wrap;gap:8px}
+/* ===== TOPBAR COLOURFUL ===== */
+.topbar{background:linear-gradient(90deg,#0a7bd6,#00AEEF,#0a7bd6);color:#fff;display:flex;justify-content:space-between;align-items:center;padding:7px 3.5%;font-size:12px;flex-wrap:wrap;gap:8px}
 .topbar a{color:#fff}
 .topbar-left{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
-.live-time{background:#071f38;border:1px solid #fff;padding:4px 10px;border-radius:20px;font-weight:600;color:#7dd3fc;white-space:nowrap;font-size:11.5px}
-.visitor{background:#071f38;color:#fff;font-weight:800;padding:4px 10px;border-radius:20px;font-size:11.5px}
+.live-time{background:#071f38;padding:4px 10px;border-radius:20px;font-weight:600;color:#7dd3fc;white-space:nowrap;font-size:11.5px}
+.visitor{background:#FFD700;color:#071f38;font-weight:800;padding:4px 10px;border-radius:20px;font-size:11.5px}
 .topbar-right{display:flex;gap:7px;align-items:center}
-.topbar-right a{width:28px;height:28px;border:1px solid rgba(255,255,255,.45);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:12px}
+.topbar-right a{width:28px;height:28px;border:1px solid rgba(255,255,255,.5);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:12px;background:rgba(255,255,255,.15)}
 .login-btn{background:#FFD700!important;color:#071f38!important;width:auto!important;border-radius:20px!important;padding:5px 14px!important;font-size:11.5px!important;font-weight:800!important;border:none!important}
-/* ===== NAV - Pabna looks ===== */
-.nav{position:relative;top:0;left:0;right:0;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:14px 3.5%;background:#0a7bd6}
+/* ===== NAV COLOURFUL - Screenshot ang ===== */
+.nav{position:absolute;top:34px;left:0;right:0;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:14px 3.5%}
 .logo{display:flex;align-items:center;gap:9px}
-.logo img{width:44px;height:44px;border-radius:50%;object-fit:cover;background:#fff;border:2px solid #fff}
-.logo b{font-size:15px;color:#fff;line-height:1.1;display:block}
-.logo span{font-size:9.5px;color:#fff;opacity:.9}
+.logo img{width:46px;height:46px;border-radius:50%;object-fit:cover;background:#fff;border:2px solid #fff;box-shadow:0 2px 10px rgba(0,0,0,.2)}
+.logo b{font-size:15px;color:#fff;line-height:1.1;display:block;text-shadow:0 1px 6px rgba(0,0,0,.3)}
+.logo span{font-size:9.5px;color:#fff;opacity:.95}
 .menu{display:flex;gap:4px;align-items:center;flex-wrap:wrap}
 .menu a{font-size:12.5px;font-weight:500;color:#fff;padding:7px 12px;border-radius:20px}
-.menu a.on{background:#fff;color:#0a7bd6}
+.menu a.on{background:#0a7bd6;color:#fff;box-shadow:0 2px 8px rgba(0,0,0,.2)}
 .menu a:hover{background:rgba(255,255,255,.25)}
 .nav-right{display:flex;gap:10px;align-items:center}
-.nav-right .search{width:32px;height:32px;background:rgba(255,255,255,.25);border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;font-size:13px;cursor:pointer}
-.adm{background:#071f38;color:#fff;font-size:12px;font-weight:600;padding:8px 18px;border-radius:20px}
-/* ===== HERO - Pabna looks + JJES thlalak ===== */
-.hero{position:relative;width:100%;min-height:520px;background:#a8d0f0;overflow:hidden}
-.hero-bg{position:absolute;inset:0;background:url('campus-toon.jpg') center/cover no-repeat}
-.hero-bg::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(120,180,240,.88) 0%,rgba(140,190,245,.55) 45%,rgba(140,190,245,.15) 100%)}
-.hero-content{position:relative;z-index:2;max-width:1280px;margin:0 auto;padding:48px 3.5% 0;display:grid;grid-template-columns:1.05fr 1fr;gap:20px;align-items:start}
-.badge{display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,.35);color:#fff;font-size:10.5px;font-weight:600;padding:5px 11px;border-radius:20px}
-.hero h1{font-size:44px;line-height:1.08;font-weight:800;color:#fff;margin:12px 0 10px;text-shadow:0 2px 10px rgba(0,0,0,.15)}
+.nav-right .search{width:32px;height:32px;background:rgba(255,255,255,.3);border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;font-size:13px;cursor:pointer}
+.adm{background:#0a7bd6;color:#fff;font-size:12px;font-weight:600;padding:8px 18px;border-radius:20px;box-shadow:0 3px 10px rgba(0,0,0,.2)}
+/* ===== HERO COLOURFUL - Screenshot ang chiah ===== */
+.hero{position:relative;width:100%;min-height:540px;background:linear-gradient(100deg,#2e9df5 0%,#7db9f2 35%,#a8d0f5 60%,#c8e2fa 100%);overflow:hidden}
+.hero::before{content:'';position:absolute;inset:0;background:url('campus-toon.jpg') center right / cover no-repeat;opacity:.45}
+.hero::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(30,130,240,.92) 0%,rgba(80,160,245,.65) 40%,rgba(150,200,250,.25) 70%,rgba(150,200,250,.05) 100%)}
+.bokeh{position:absolute;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.9) 0%,rgba(255,255,255,.3) 60%,transparent 70%);filter:blur(2px);z-index:1;pointer-events:none;animation:float 6s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+.bokeh.b1{width:90px;height:90px;left:1%;top:8%}.bokeh.b2{width:140px;height:140px;left:-10px;top:55%;opacity:.7}.bokeh.b3{width:55px;height:55px;left:45%;top:5%;animation-delay:1s}.bokeh.b4{width:110px;height:110px;right:12%;top:8%;animation-delay:2s}.bokeh.b5{width:150px;height:150px;right:-20px;bottom:5%;opacity:.6}.bokeh.b6{width:70px;height:70px;right:35%;bottom:15%;animation-delay:.5s}
+.hero-content{position:relative;z-index:3;max-width:1280px;margin:0 auto;padding:96px 3.5% 0;display:grid;grid-template-columns:1.05fr 1fr;gap:20px}
+.badge{display:inline-flex;gap:6px;background:rgba(255,255,255,.35);color:#fff;font-size:10.5px;font-weight:600;padding:5px 11px;border-radius:20px;backdrop-filter:blur(4px)}
+.hero h1{font-size:46px;line-height:1.08;font-weight:800;color:#fff;margin:12px 0 10px;text-shadow:0 2px 12px rgba(0,0,0,.2)}
 .hero p{font-size:12px;line-height:1.7;color:#fff;max-width:440px;opacity:.95}
 .hero-btns{display:flex;gap:10px;margin-top:16px}
 .hero-btns a{font-size:12px;font-weight:600;padding:10px 18px;border-radius:20px}
-.hero-btns a:first-child{background:#0a7bd6;color:#fff}
+.hero-btns a:first-child{background:#0a7bd6;color:#fff;box-shadow:0 4px 12px rgba(0,0,0,.2)}
 .hero-btns a:last-child{background:rgba(0,0,0,.35);color:#fff;display:flex;align-items:center;gap:7px}
 .hero-btns a:last-child i{width:20px;height:20px;background:#fff;color:#000;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:9px}
-.hero-students{position:relative;width:100%;height:360px;border-radius:16px;overflow:hidden;box-shadow:0 12px 30px rgba(0,0,0,.14);z-index:3;background:#eaf4ff}
-.hero-students img{width:100%;height:100%;object-fit:cover;object-position:center}
-.hero-students .float-card{position:absolute;left:12px;top:14px;background:#fff;padding:9px 12px;border-radius:10px;display:flex;gap:10px;align-items:center}
+.hero-students{position:relative;width:100%;height:360px;border-radius:16px;overflow:hidden;box-shadow:0 12px 30px rgba(0,0,0,.18);z-index:3}
+.hero-students img{width:100%;height:100%;object-fit:cover;object-position:center top}
+.hero-students .float-card{position:absolute;left:12px;top:14px;background:#fff;padding:9px 12px;border-radius:10px;display:flex;gap:10px;align-items:center;box-shadow:0 4px 14px rgba(0,0,0,.15)}
 .hero-students .float-card i{width:34px;height:34px;background:#e8f5e9;color:#2e9e4a;border-radius:50%;display:flex;align-items:center;justify-content:center}
 .hero-students .float-card b{font-size:12px;display:block}
 .hero-students .float-card span{font-size:10px;color:#888}
-.hero-cards{position:relative;z-index:3;max-width:1280px;margin:28px auto 0;padding:0 3.5%;display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
-.hcard{background:rgba(255,255,255,.92);border-radius:12px;padding:14px;display:flex;gap:11px;align-items:flex-start;height:76px;box-shadow:0 6px 20px rgba(0,0,0,.08);cursor:pointer}
-.hcard i{width:38px;height:38px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;font-size:15px;flex-shrink:0}
-.hcard:nth-child(1) i{background:#4a90e2}.hcard:nth-child(2) i{background:#2ec4a6}.hcard:nth-child(3) i{background:#f5a623}.hcard:nth-child(4) i{background:#9b59b6}
+.hero-cards{position:relative;z-index:4;max-width:1280px;margin:28px auto 0;padding:0 3.5%;display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.hcard{background:linear-gradient(135deg,#eaf4ff,#fff);border-radius:12px;padding:14px;display:flex;gap:11px;align-items:flex-start;height:76px;box-shadow:0 8px 22px rgba(0,0,0,.10);cursor:pointer;border:1px solid rgba(255,255,255,.8)}
+.hcard i{width:38px;height:38px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;font-size:15px;flex-shrink:0;box-shadow:0 3px 8px rgba(0,0,0,.15)}
+.hcard:nth-child(1){background:linear-gradient(135deg,#e3f0ff,#fff)}.hcard:nth-child(1) i{background:linear-gradient(135deg,#4a90e2,#0a7bd6)}
+.hcard:nth-child(2){background:linear-gradient(135deg,#e0f7f0,#fff)}.hcard:nth-child(2) i{background:linear-gradient(135deg,#2ec4a6,#00b894)}
+.hcard:nth-child(3){background:linear-gradient(135deg,#fef3d7,#fff)}.hcard:nth-child(3) i{background:linear-gradient(135deg,#f5a623,#f39c12)}
+.hcard:nth-child(4){background:linear-gradient(135deg,#f3e8ff,#fff)}.hcard:nth-child(4) i{background:linear-gradient(135deg,#9b59b6,#8e44ad)}
 .hcard b{font-size:12px;color:#111;display:block;line-height:1.25}
 .hcard span{font-size:10.5px;color:#777;line-height:1.4;display:block}
-.hcard .arr{margin-left:auto;color:#999;font-size:13px;align-self:center}
-/* ===== ABOUT - Pabna looks ===== */
+.hcard .arr{margin-left:auto;color:#999;align-self:center}
+/* ===== ABOUT COLOURFUL ===== */
 .about{max-width:1280px;margin:28px auto 0;padding:0 3.5% 22px;display:grid;grid-template-columns:1fr 1.1fr 0.85fr;gap:22px;align-items:start}
 .about-img{position:relative}
-.about-img img{width:100%;height:190px;object-fit:cover;border-radius:10px}
-.about-img .loc{position:absolute;left:10px;bottom:10px;background:#fff;padding:5px 9px;border-radius:6px;font-size:10px;font-weight:600;box-shadow:0 2px 8px rgba(0,0,0,.1)}
+.about-img img{width:100%;height:190px;object-fit:cover;border-radius:12px;box-shadow:0 6px 18px rgba(0,0,0,.12)}
+.about-img .loc{position:absolute;left:10px;bottom:10px;background:#fff;padding:5px 9px;border-radius:6px;font-size:10px;font-weight:600}
 .about-txt small{font-size:9px;letter-spacing:2px;color:#0a7bd6;font-weight:700}
 .about-txt h2{font-size:26px;font-weight:800;color:#0a2a4a;line-height:1.15;margin:5px 0 8px}
+.about-txt h2 span{color:#0a7bd6}
 .about-txt p{font-size:11.5px;line-height:1.65;color:#555;text-align:justify}
-.learn{display:inline-block;background:#0a7bd6;color:#fff;font-size:11px;font-weight:600;padding:8px 18px;border-radius:20px;margin-top:12px}
+.learn{display:inline-block;background:linear-gradient(90deg,#0a7bd6,#00AEEF);color:#fff;font-size:11px;font-weight:600;padding:8px 18px;border-radius:20px;margin-top:12px;box-shadow:0 4px 10px rgba(10,123,214,.3)}
 .stats{display:flex;flex-direction:column;gap:10px}
-.stat{background:#f6f9ff;border-radius:10px;padding:0 12px;display:flex;gap:11px;align-items:center;height:64px;cursor:pointer}
+.stat{background:linear-gradient(135deg,#f6f9ff,#fff);border-radius:10px;padding:0 12px;display:flex;gap:11px;align-items:center;height:64px;box-shadow:0 2px 8px rgba(0,0,0,.05);cursor:pointer}
 .stat i{width:36px;height:36px;border-radius:8px;display:flex;align-items:center;justify-content:center;color:#fff;font-size:14px;flex-shrink:0}
-.stat:nth-child(1) i{background:#4a90e2}.stat:nth-child(2) i{background:#2ec4a6}.stat:nth-child(3) i{background:#f5a623}.stat:nth-child(4) i{background:#9b59b6}
-.stat b{font-size:13px;color:#111;display:block;line-height:1.2}
+.stat:nth-child(1) i{background:linear-gradient(135deg,#4a90e2,#0a7bd6)}.stat:nth-child(2) i{background:linear-gradient(135deg,#2ec4a6,#00b894)}.stat:nth-child(3) i{background:linear-gradient(135deg,#f5a623,#f39c12)}.stat:nth-child(4) i{background:linear-gradient(135deg,#9b59b6,#8e44ad)}
+.stat b{font-size:13px;color:#111;display:block}
 .stat span{font-size:10px;color:#888}
-/* ===== PROGRAMS + NOTICE - Pabna looks ===== */
-.prog-notice{max-width:1280px;margin:0 auto;padding:14px 3.5% 30px;display:grid;grid-template-columns:1.35fr 1fr;gap:26px;align-items:start;background:#f6f9ff}
+/* ===== PROGRAMS + NOTICE COLOURFUL ===== */
+.prog-notice{max-width:1280px;margin:0 auto;padding:14px 3.5% 30px;display:grid;grid-template-columns:1.35fr 1fr;gap:26px;align-items:start;background:linear-gradient(180deg,#f0f7ff,#fff)}
 .prog-notice h2{font-size:19px;font-weight:800;color:#0a2a4a}
 .prog-notice .sub{font-size:9px;letter-spacing:2px;color:#0a7bd6;font-weight:700}
 .prog-head{display:flex;justify-content:space-between;align-items:center;margin:4px 0 12px}
 .prog-head a{font-size:10.5px;color:#0a7bd6;font-weight:600}
 .prog-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
-.prog{background:#fff;border-radius:10px;padding:12px;display:flex;gap:10px;align-items:center;height:62px;box-shadow:0 2px 8px rgba(0,0,0,.04);cursor:pointer}
+.prog{background:#fff;border-radius:12px;padding:12px;display:flex;gap:10px;align-items:center;height:62px;box-shadow:0 4px 12px rgba(0,0,0,.06);cursor:pointer}
 .prog i{width:36px;height:36px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:14px;flex-shrink:0}
-.prog:nth-child(1) i{background:#eaf4ff;color:#0a7bd6}.prog:nth-child(2) i{background:#e8f5e9;color:#2e9e4a}.prog:nth-child(3) i{background:#fdeaff;color:#9b59b6}
+.prog:nth-child(1){background:linear-gradient(135deg,#eaf4ff,#fff)}.prog:nth-child(1) i{background:#eaf4ff;color:#0a7bd6}
+.prog:nth-child(2){background:linear-gradient(135deg,#e8f5e9,#fff)}.prog:nth-child(2) i{background:#e8f5e9;color:#2e9e4a}
+.prog:nth-child(3){background:linear-gradient(135deg,#fdeaff,#fff)}.prog:nth-child(3) i{background:#fdeaff;color:#9b59b6}
 .prog b{font-size:12px;display:block}
 .prog span{font-size:10px;color:#888}
-.notice{background:#fff;border-radius:12px;padding:14px;box-shadow:0 4px 14px rgba(0,0,0,.05)}
+.notice{background:#fff;border-radius:12px;padding:14px;box-shadow:0 4px 14px rgba(0,0,0,.07)}
 .notice .nh{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
 .notice .nh h2{font-size:15px}
 .notice .nh a{font-size:10.5px;color:#0a7bd6;font-weight:600}
 .notice-item{display:flex;gap:10px;padding:10px 0;border-bottom:1px solid #f0f0f0;cursor:pointer}
 .notice-item:last-child{border:0}
-.notice-item .date{background:#fff3cd;color:#b7791f;font-size:9px;font-weight:700;padding:6px 7px;border-radius:6px;text-align:center;min-width:58px;height:fit-content}
+.notice-item .date{background:linear-gradient(135deg,#fff3cd,#ffe89a);color:#b7791f;font-size:9px;font-weight:700;padding:6px 7px;border-radius:6px;text-align:center;min-width:58px;height:fit-content}
 .notice-item b{font-size:11.5px;display:block;line-height:1.4}
 .notice-item span{font-size:10.5px;color:#888}
-/* ===== JJES OPTION NGAI RENG - A HNUAI LAM ===== */
-.boxes{max-width:1280px;margin:0 auto;display:grid;grid-template-columns:repeat(4,1fr);gap:12px;padding:0 3.5% 18px;background:#f6f9ff}
-.box{background:#fff;border-radius:12px;padding:14px;height:190px;display:flex;flex-direction:column;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.04)}
+/* ===== JJES OPTION - A HNUAI LAM COLOURFUL ===== */
+.boxes{max-width:1280px;margin:0 auto;display:grid;grid-template-columns:repeat(4,1fr);gap:12px;padding:0 3.5% 18px;background:linear-gradient(180deg,#fff,#f6f9ff)}
+.box{background:#fff;border-radius:12px;padding:14px;height:190px;display:flex;flex-direction:column;cursor:pointer;box-shadow:0 4px 12px rgba(0,0,0,.06)}
 .box i{width:38px;height:38px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;font-size:15px;margin-bottom:10px}
-.box.green i{background:#7a9e2e}.box.yellow i{background:#f2b705}.box.orange i{background:#e67e22}.box.red i{background:#d95d3a}
+.box.green i{background:linear-gradient(135deg,#7a9e2e,#5a7a1a)}.box.yellow i{background:linear-gradient(135deg,#f2b705,#f39c12)}.box.orange i{background:linear-gradient(135deg,#e67e22,#d35400)}.box.red i{background:linear-gradient(135deg,#d95d3a,#c0392b)}
 .box h3{font-size:12.5px;color:#111}
 .box p{font-size:11px;color:#777;line-height:1.6;margin:6px 0;flex:1}
 .box a{color:#0a7bd6;font-size:11px;font-weight:700}
-.leaders{padding:24px 3.5%;text-align:center;background:#0a7bd6}
+.leaders{padding:24px 3.5%;text-align:center;background:linear-gradient(135deg,#0a7bd6,#00AEEF)}
 .leaders h2{color:#fff;font-size:20px;font-weight:800;margin-bottom:16px}
 .leaders-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;max-width:1280px;margin:0 auto;text-align:left}
 .leader{background:rgba(7,31,56,.85);padding:16px;border-radius:12px}
@@ -125,14 +134,14 @@ img{display:block;max-width:100%}
 .virtual-item{position:relative;border-radius:10px;overflow:hidden;cursor:pointer;height:170px}
 .virtual-item img{width:100%;height:170px;object-fit:cover}
 .virtual-item span{position:absolute;left:0;right:0;bottom:0;background:linear-gradient(transparent,rgba(10,42,74,.9));color:#fff;font-size:11.5px;font-weight:600;padding:20px 10px 9px}
-.principal{background:#e8f5e9;margin:0 3.5%;padding:18px;border-radius:12px}
+.principal{background:linear-gradient(135deg,#e8f5e9,#fff);margin:0 3.5%;padding:18px;border-radius:12px}
 .principal h3{font-size:12px;color:#1a6b2e;text-transform:uppercase}.principal p{font-size:12px;line-height:1.75;margin-top:8px;text-align:justify}
 .proverbs{background:#fff;margin:14px 3.5%;padding:18px;border-radius:12px;box-shadow:0 4px 14px rgba(0,0,0,.05)}
 .proverbs h3{font-size:13px;color:#0a2a4a;margin-bottom:10px}
 .proverbs .verse{margin-top:12px}
 .proverbs .verse b{font-size:11.5px}
 .proverbs .verse p{font-size:12px;line-height:1.7;margin-top:4px;text-align:justify}
-.enquiry{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;padding:24px 3.5%;background:#0a7bd6}
+.enquiry{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;padding:24px 3.5%;background:linear-gradient(90deg,#0a7bd6,#00AEEF)}
 .enquiry h2{color:#fff;font-size:20px;max-width:640px}
 .enquiry a{background:#fff;color:#0a7bd6;font-size:12px;font-weight:600;padding:10px 20px;border-radius:20px}
 .map iframe{width:100%;height:340px;border:0;display:block}
@@ -145,7 +154,7 @@ img{display:block;max-width:100%}
 .footer ul{list-style:none}.footer ul li{margin:6px 0}
 .footer-bottom{padding:12px 3.5%;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;max-width:1280px;margin:0 auto;font-size:11.5px;color:#b7c5d6;background:rgba(0,0,0,.25)}
 .wa{position:fixed;right:14px;bottom:60px;width:50px;height:50px;background:#25D366;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;font-size:26px;z-index:1000;text-decoration:none}
-@media(max-width:900px){.menu{display:none}.hero-content{grid-template-columns:1fr;padding-top:40px}.hero h1{font-size:32px}.hero-cards{grid-template-columns:1fr 1fr}.about{grid-template-columns:1fr}.prog-notice{grid-template-columns:1fr}.prog-grid{grid-template-columns:1fr}.boxes{grid-template-columns:1fr 1fr}.leaders-grid{grid-template-columns:1fr}.latest-track{grid-template-columns:1fr 1fr}.virtual-grid{grid-template-columns:1fr}.footer-top{grid-template-columns:1fr 1fr}}
+@media(max-width:900px){.menu{display:none}.hero-content{grid-template-columns:1fr;padding-top:80px}.hero h1{font-size:32px}.hero-cards{grid-template-columns:1fr 1fr}.about{grid-template-columns:1fr}.prog-notice{grid-template-columns:1fr}.prog-grid{grid-template-columns:1fr}.boxes{grid-template-columns:1fr 1fr}.leaders-grid{grid-template-columns:1fr}.latest-track{grid-template-columns:1fr 1fr}.virtual-grid{grid-template-columns:1fr}.footer-top{grid-template-columns:1fr 1fr}}
 @media(max-width:480px){.hero-cards{grid-template-columns:1fr}.boxes{grid-template-columns:1fr}.latest-track{grid-template-columns:1fr}.footer-top{grid-template-columns:1fr}}
 </style>
 </head>
@@ -160,7 +169,7 @@ img{display:block;max-width:100%}
   <div class="nav-right"><span class="search">🔍</span><a class="adm" href="admission-form.html">Admission →</a></div>
 </div>
 <div class="hero">
-  <div class="hero-bg"></div>
+  <div class="bokeh b1"></div><div class="bokeh b2"></div><div class="bokeh b3"></div><div class="bokeh b4"></div><div class="bokeh b5"></div><div class="bokeh b6"></div>
   <div class="hero-content">
     <div><span class="badge">✦ Welcome to Jehova Jire English School</span><h1>Better Education<br>for a Brighter Future</h1><p>At Jehova Jire English School, we believe in nurturing young minds with quality education, moral values and modern learning opportunities. We aim to build a brighter tomorrow for every student.</p><div class="hero-btns"><a href="about.html">Explore Our School →</a><a href="photo-gallery.html"><i>▶</i> Watch Video</a></div></div>
     <div class="hero-students"><img src="students-2.jpg" alt="JJES Students"><div class="float-card"><i class="fa-solid fa-check"></i><div><b>Admissions Open 2027</b><span>Class 1 to 8 • Join Today</span></div></div></div>
@@ -174,7 +183,7 @@ img{display:block;max-width:100%}
 </div>
 <div class="about">
   <div class="about-img"><img src="flag-hoist.jpeg"><span class="loc">📍 Pangbalkawn, Kolasib</span></div>
-  <div class="about-txt"><small>ABOUT OUR SCHOOL</small><h2>Building Character<br>Through Education</h2><p>Jehova Jire English School is situated at Pangbalkawn village, 100 metres from Community Hall, Bilkhawthlir Block, Kolasib, Mizoram - 796081. Foundation laid on 10th January 2011, with the motto "Brighten Up Your Future." Govt. Recognised, Co-educational English Medium School.</p><p>All subjects are taught in English, Mizo and Hindi. We also teach Music, Public Speaking and Computer Basics.</p><a class="learn" href="about.html">Learn More →</a></div>
+  <div class="about-txt"><small>ABOUT OUR SCHOOL</small><h2>Building Character<br>Through <span>Education</span></h2><p>Jehova Jire English School is situated at Pangbalkawn village, 100 metres from Community Hall, Bilkhawthlir Block, Kolasib, Mizoram - 796081. Foundation laid on 10th January 2011, with the motto "Brighten Up Your Future." Govt. Recognised, Co-educational English Medium School.</p><p>All subjects are taught in English, Mizo and Hindi. We also teach Music, Public Speaking and Computer Basics.</p><a class="learn" href="about.html">Learn More →</a></div>
   <div class="stats">
     <div class="stat" onclick="go('about.html')"><i class="fa-solid fa-calendar"></i><div><b>15+ Years</b><span>Years of Excellence</span></div></div>
     <div class="stat" onclick="go('our-academics.html')"><i class="fa-solid fa-users"></i><div><b>300+ Students</b><span>Happy Students</span></div></div>
