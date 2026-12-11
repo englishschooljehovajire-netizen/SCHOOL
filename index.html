@@ -14,7 +14,6 @@ body{overflow-x:hidden;position:relative;background:linear-gradient(100deg,#2e9d
 img{max-width:100%;height:auto;display:block}
 a{text-decoration:none;color:inherit}
 .logo-wrap img,.topbar-social a,.whatsapp-float,.hero-dots i,.latest-dots i{border-radius:50%!important}
-/* ===== 1. TOPBAR - BACKGROUND INANG ===== */
 .topbar{background:transparent;color:#fff;display:flex;justify-content:space-between;align-items:center;padding:7px 4%;font-size:14px;flex-wrap:wrap;gap:8px}
 .topbar a{color:#fff;transition:.25s;font-size:14px}
 .topbar a:hover{color:#FFD700!important}
@@ -24,10 +23,9 @@ a{text-decoration:none;color:inherit}
 .topbar-social a:hover{border-color:#FFD700;transform:scale(1.15)}
 .live-time{background:#071f38;color:#7dd3fc;padding:4px 10px;border-radius:20px;font-weight:600;font-size:13px;white-space:nowrap}
 .visitor{background:#FFD700;color:#071f38;font-weight:800;padding:4px 10px;border-radius:20px;font-size:13px}
-/* ===== 2. HEADER - BACKGROUND INANG ===== */
 .header{background:transparent;display:flex;justify-content:space-between;align-items:center;padding:14px 4%;gap:16px;flex-wrap:wrap}
 .logo-wrap{display:flex;align-items:center;gap:14px;min-width:0}
-.logo-wrap img{width:72px;height:72px;border:3px solid #00AEEF;object-fit:cover;background:#fff}
+.logo-wrap img{width:72px;height:72px;border:3px solid #00AEEF;object-fit:cover;background:#fff;flex-shrink:0}
 .logo-wrap h1{font-size:clamp(28px,5vw,44px);color:#fff;line-height:1;font-weight:800;text-shadow:0 1px 6px rgba(0,0,0,.3)}
 .logo-wrap h1 span{display:block;font-size:clamp(16px,3vw,20px);font-weight:700;margin-top:4px;color:#fff}
 .gold-line{color:#FFD700!important;font-size:14px;font-weight:700;margin-top:4px;letter-spacing:.3px;text-shadow:0 1px 2px rgba(0,0,0,.4)}
@@ -49,7 +47,6 @@ a{text-decoration:none;color:inherit}
 .search-results{position:absolute;top:38px;right:0;width:320px;background:#fff;box-shadow:0 10px 30px rgba(0,0,0,.3);display:none;z-index:9999;text-align:left;max-height:380px;overflow-y:auto}
 .search-results a{display:block;padding:10px 14px;color:#333;border-bottom:1px solid #eee;font-size:14px}
 .search-results a b{display:block;color:#0067C0}
-/* ===== 3. NAV ===== */
 nav{background:rgba(255,255,255,.95);display:flex;justify-content:center;flex-wrap:wrap;gap:0;padding:0 4%;box-shadow:0 2px 10px rgba(0,0,0,.08);position:sticky;top:0;z-index:1000;border-radius:0 0 12px 12px}
 .nav-item{position:relative}
 .nav-item > a{color:#222;padding:14px 14px;font-size:15.5px;font-weight:500;white-space:nowrap;display:block}
@@ -60,7 +57,6 @@ nav{background:rgba(255,255,255,.95);display:flex;justify-content:center;flex-wr
 .nav-item:hover .nav-drop{display:block}
 .nav-drop a{display:block;padding:11px 16px;color:#333!important;font-size:15px;border-bottom:1px solid #f0f0f0}
 .nav-drop a:hover{background:#00AEEF!important;color:#fff!important;padding-left:22px}
-/* ===== 4. HERO - BACKGROUND INANG ===== */
 .hero{position:relative;width:100%;height:520px;overflow:hidden;background:transparent}
 .hero-slide{position:absolute;inset:0;opacity:0;transition:1s;background-size:cover;background-position:center}
 .hero-slide.active{opacity:1}
@@ -80,11 +76,9 @@ nav{background:rgba(255,255,255,.95);display:flex;justify-content:center;flex-wr
 .hero-students .float-card i{width:34px;height:34px;background:#e8f5e9;color:#2e9e4a;border-radius:50%;display:flex;align-items:center;justify-content:center}
 .hero-students .float-card b{font-size:14px;display:block;color:#111}
 .hero-students .float-card span{font-size:12px;color:#888}
-/* ===== 5. FACTS ===== */
 .facts{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:16px 4% 0}
 .fact{background:rgba(255,255,255,.95);padding:18px 12px;text-align:center;box-shadow:0 3px 12px rgba(0,0,0,.06);border-radius:12px}
 .fact b{display:block;font-size:23px;color:#0a2a4a}.fact span{font-size:14px;color:#666;font-weight:600}
-/* ===== 6. ABOUT ===== */
 .about-jjes{display:flex;gap:32px;align-items:flex-start;padding:36px 4%;background:rgba(255,255,255,.96);max-width:1280px;margin:14px auto 0;border-radius:12px}
 .about-jjes-images{flex:1;display:grid;grid-template-columns:1fr 1fr;gap:10px;min-width:0}
 .about-jjes-images img{width:100%;height:220px;object-fit:cover;border-radius:10px}
@@ -94,12 +88,10 @@ nav{background:rgba(255,255,255,.95);display:flex;justify-content:center;flex-wr
 .about-jjes-text p{font-size:16px;line-height:1.85;color:#444;text-align:justify;margin-bottom:14px}
 .read-more-btn{display:inline-block;background:#0a2a4a;color:#fff;font-weight:600;font-size:15px;padding:13px 34px;margin-top:6px;border-radius:20px}
 .read-more-btn:hover{background:#00AEEF}
-/* ===== 7. 4 BOXES ===== */
 .boxes{display:grid;grid-template-columns:repeat(4,1fr);margin:14px 4% 0;gap:0}
 .box{padding:22px 18px;color:#fff;min-height:175px;cursor:pointer}
 .box i{font-size:32px;margin-bottom:10px;display:block}.box h3{font-size:18px;margin-bottom:8px;text-transform:uppercase}.box p{font-size:14.5px;line-height:1.6}.box a{color:#fff;font-size:14px;font-weight:700}
 .box.green{background:#7a9e2e}.box.yellow{background:#f2b705}.box.orange{background:#e67e22}.box.red{background:#d95d3a}
-/* ===== 8. LEADERS ===== */
 .leaders-sec{background:rgba(10,42,74,.92);padding:36px 4% 44px;text-align:center;margin:14px 4% 0;border-radius:12px}
 .leaders-sec h2{color:#fff;font-size:clamp(24px,4vw,34px);font-weight:800;margin-bottom:24px}
 .leaders-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;max-width:1080px;margin:0 auto;text-align:left}
@@ -109,7 +101,6 @@ nav{background:rgba(255,255,255,.95);display:flex;justify-content:center;flex-wr
 .leader-card ul li{margin:7px 0}
 .leader-card ul li a{color:#e8eef7;font-size:15px}
 .leader-card ul li a::before{content:"› ";color:#00AEEF;font-weight:800}
-/* ===== 9. KNOWLEDGE ===== */
 .knowledge-sec{background:rgba(255,255,255,.96);padding:36px 4% 40px;max-width:1280px;margin:14px auto 0;border-radius:12px}
 .knowledge-sec h2{text-align:center;font-size:clamp(26px,4vw,34px);font-weight:800;color:#0a2a4a;margin-bottom:28px}
 .knowledge-grid{display:grid;grid-template-columns:1fr 1.2fr;gap:36px;align-items:start}
@@ -122,17 +113,14 @@ nav{background:rgba(255,255,255,.95);display:flex;justify-content:center;flex-wr
 .admit-form input,.admit-form textarea{width:100%;background:#f1f1f1;border:0;padding:13px 12px;font-size:15px;outline:none;border-radius:8px}
 .admit-form textarea{grid-column:span 2;min-height:100px;resize:vertical}
 .admit-btn{grid-column:span 2;justify-self:start;background:#0a2a4a;color:#fff;border:0;padding:12px 32px;font-size:15px;font-weight:600;cursor:pointer;border-radius:20px}
-/* ===== 10. PRINCIPAL ===== */
 .principal{background:rgba(232,245,233,.96);margin:14px 4% 0;padding:26px 22px;border-radius:12px}
 .principal h3{font-size:17px;color:#1a6b2e;text-transform:uppercase}.principal p{font-size:15px;color:#2e4a33;line-height:1.9;text-align:justify;margin-top:12px}
 .principal .view-more{text-align:right;margin-top:14px}.principal .view-more a{font-size:14px;font-weight:700;background:#2e9e4a;color:#fff;padding:10px 20px;display:inline-block;border-radius:20px}
-/* ===== PROVERBS ===== */
 .proverbs-simple{background:rgba(255,255,255,.96);padding:22px 4%;margin:14px 4% 0;border-radius:12px}
 .proverbs-simple h3{font-size:15px;color:#0a2a4a;text-transform:uppercase;margin-bottom:12px}
 .proverbs-simple .verse{margin-top:14px}
 .proverbs-simple .verse b{font-size:14px;color:#0a2a4a}
 .proverbs-simple .verse p{font-size:15px;color:#444;line-height:1.8;text-align:justify;margin-top:4px}
-/* ===== 11. LATEST ===== */
 .latest-sec{background:#00AEEF;padding:36px 4% 0;text-align:center;margin:14px 0 0}
 .latest-sec h2{color:#fff;font-size:clamp(24px,4vw,32px);font-weight:800;margin-bottom:22px}
 .latest-card{background:#fff;max-width:1080px;margin:0 auto;padding:18px 18px 14px;box-shadow:0 10px 30px rgba(0,0,0,.12);border-radius:12px}
@@ -144,7 +132,6 @@ nav{background:rgba(255,255,255,.95);display:flex;justify-content:center;flex-wr
 .latest-dots{display:flex;gap:8px;justify-content:center;padding:14px 0 8px}
 .latest-dots i{width:8px;height:8px;background:#ddd;cursor:pointer}
 .latest-dots i.active{background:#00AEEF;transform:scale(1.2)}
-/* ===== 12. VIRTUAL ===== */
 .virtual-sec{padding:30px 4%;max-width:1080px;margin:0 auto;background:transparent}
 .virtual-head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:18px}
 .virtual-head h3{font-size:22px;font-weight:700;color:#fff;padding-left:12px;border-left:4px solid #fff;text-shadow:0 1px 4px rgba(0,0,0,.3)}
@@ -154,17 +141,14 @@ nav{background:rgba(255,255,255,.95);display:flex;justify-content:center;flex-wr
 .virtual-item img{width:100%;height:180px;object-fit:cover;transition:.4s}
 .virtual-item:hover img{transform:scale(1.06)}
 .virtual-item span{position:absolute;left:0;right:0;bottom:0;background:linear-gradient(transparent,rgba(10,42,74,.9));color:#fff;font-size:14.5px;font-weight:600;padding:26px 12px 10px}
-/* ===== 13. ENQUIRY ===== */
 .enquiry-banner{background:rgba(10,42,74,.92);padding:44px 4%;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;border-radius:12px;margin:0 4%}
 .enquiry-banner h2{color:#fff;font-size:clamp(24px,4vw,34px);font-weight:800;line-height:1.25;max-width:680px}
 .contact-us-btn{background:#00AEEF;color:#fff;font-size:15px;font-weight:600;padding:12px 28px;border-radius:20px}
-/* ===== 14. MAP ===== */
 .map-wrap{margin:14px 0 0!important;width:100%!important;background:#fff;overflow:hidden}
 .map-frame{width:100%;height:480px;line-height:0}
 .map-frame iframe{width:100%;height:100%;border:0}
 .map-foot{padding:16px 4%;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;align-items:center;background:#0a2a4a;color:#fff}
 .map-foot a{background:#00AEEF;color:#fff;padding:11px 22px;font-weight:700;font-size:14px;border-radius:20px}
-/* ===== 15. FOOTER ===== */
 .jjes-footer{background:#0a2a4a;color:#e8eef7}
 .jjes-footer-top{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:28px;padding:36px 4% 28px;max-width:1280px;margin:0 auto}
 .jjes-footer h3{color:#fff;font-size:17px;font-weight:700;margin-bottom:16px;padding-left:10px;border-left:4px solid #00AEEF}
@@ -179,33 +163,143 @@ nav{background:rgba(255,255,255,.95);display:flex;justify-content:center;flex-wr
 .jjes-visitor{background:#00AEEF;color:#fff;font-weight:800;padding:3px 8px;font-size:14px}
 .whatsapp-float{position:fixed;right:16px;bottom:66px;width:52px;height:52px;background:#25D366;display:flex;align-items:center;justify-content:center;color:#fff;font-size:28px;z-index:2000;box-shadow:0 4px 14px rgba(0,0,0,.3)}
 .back-top{position:fixed;right:16px;bottom:16px;width:38px;height:38px;background:#00AEEF;color:#fff;display:flex;align-items:center;justify-content:center;font-size:18px;z-index:2000}
+/* ===== LOGO SIGN MIL - ALIGN VEK ===== */
+.logo,.logo-wrap{display:flex;align-items:center;gap:12px}
+.logo img,.logo-wrap img{flex-shrink:0;object-fit:cover}
+.logo b,.logo-wrap h1{display:flex;flex-direction:column;justify-content:center;line-height:1.1}
+.logo span,.logo-wrap h1 span{display:block;text-align:left}
+.logo-wrap h1,.logo b{white-space:nowrap}
+/* Icon / Sign mil - box, stat, prog, leader icon zawng align */
+.box,.stat,.prog,.fact,.hcard{display:flex;align-items:flex-start}
+.box i,.stat i,.prog i,.fact i,.hcard i{flex-shrink:0;display:flex;align-items:center;justify-content:center}
+.stat,.prog,.hcard{align-items:center}
+.notice-item,.leader-card ul li,.jjes-footer ul li{display:flex;align-items:flex-start;gap:8px}
+.notice-item .date{flex-shrink:0}
+/* ===== PC / TABLET / MOBILE - MAWI TAWK ===== */
+/* TABLET - 1024px */
+@media(max-width:1024px){
+  .header{padding:12px 3%}
+  .logo-wrap img{width:64px;height:64px}
+  .logo-wrap h1{font-size:30px}
+  .search-box input{width:220px}
+  nav{padding:0 2%}
+  .nav-item > a{padding:13px 11px;font-size:14.5px}
+  .hero{height:460px}
+  .hero-students{width:360px;height:270px}
+  .about-jjes{gap:20px;padding:28px 3%}
+  .about-jjes-images img{height:190px}
+  .about-jjes-images img:nth-child(2){height:400px}
+  .knowledge-grid{gap:22px}
+  .jjes-footer-top{grid-template-columns:1.3fr 1fr 1fr}
+  .map-frame{height:400px}
+}
+/* TABLET PORTRAIT / MOBILE LIAN - 900px */
 @media(max-width:900px){
   .topbar{flex-wrap:nowrap!important;justify-content:space-between!important;padding:6px 4%!important;gap:6px}
   .topbar-left{flex:1;gap:0;flex-wrap:nowrap;min-width:0}
   .topbar-left a{display:none!important}
   #liveTime{font-size:12px!important;white-space:nowrap}
-  .header{justify-content:space-between;align-items:flex-start;padding:12px 4%}
+  .header{justify-content:space-between;align-items:center;padding:12px 4%}
+  .logo-wrap{flex:1;gap:10px}
   .logo-wrap img{width:58px;height:58px}
+  .logo-wrap h1{font-size:23px;white-space:normal}
+  .logo-wrap h1 span{font-size:13px}
+  .gold-line{font-size:12px}
   .motto-line{display:block!important}
-  .hamburger{display:flex;align-self:center}
+  .hamburger{display:flex;align-self:center;flex-shrink:0}
   .header-btns{display:none!important}
   .header-right{width:100%;align-items:stretch;order:3}
-  .search-box{width:100%}
-  .search-box input{flex:1}
-  nav{display:none;flex-direction:column}
+  .search-box{width:100%;margin-top:8px}
+  .search-box input{flex:1;width:auto}
+  .search-results{width:100%;left:0;right:auto}
+  nav{display:none;flex-direction:column;align-items:stretch;border-radius:0}
   nav.open{display:flex}
-  .hero{height:420px}.hero-students{position:relative;right:auto;bottom:auto;width:100%;height:220px;margin:16px 4% 0}
-  .facts{grid-template-columns:1fr 1fr}.about-jjes{flex-direction:column}.about-jjes-images img{height:180px}.about-jjes-images img:nth-child(2){height:370px}
-  .boxes{grid-template-columns:1fr 1fr}.leaders-grid{grid-template-columns:1fr}.knowledge-grid{grid-template-columns:1fr}.latest-slide{min-width:50%}.virtual-grid{grid-template-columns:1fr 1fr}.jjes-footer-top{grid-template-columns:1fr 1fr}
+  .nav-item > a{padding:13px 16px;font-size:15px;text-align:left}
+  .nav-drop{position:static;box-shadow:none;min-width:100%}
+  .hero{height:auto;min-height:420px;padding-bottom:20px}
+  .hero-text{position:relative;left:auto;bottom:auto;padding:20px 4% 0;max-width:100%}
+  .hero-students{position:relative;right:auto;bottom:auto;width:calc(100% - 8%);height:240px;margin:16px 4% 0}
+  .facts{grid-template-columns:1fr 1fr}
+  .about-jjes{flex-direction:column;padding:24px 4%}
+  .about-jjes-images{width:100%}
+  .about-jjes-images img{height:180px}
+  .about-jjes-images img:nth-child(2){height:370px}
+  .boxes{grid-template-columns:1fr 1fr}
+  .leaders-grid{grid-template-columns:1fr}
+  .knowledge-grid{grid-template-columns:1fr;gap:24px}
+  .latest-slide{min-width:50%}
+  .virtual-grid{grid-template-columns:1fr 1fr}
+  .jjes-footer-top{grid-template-columns:1fr 1fr}
+  .enquiry-banner{flex-direction:column;text-align:center;align-items:center}
+  .map-frame{height:360px}
 }
+/* MOBILE - 600px */
+@media(max-width:600px){
+  body{font-size:15px}
+  .topbar{padding:6px 3%}
+  .live-time,.visitor{font-size:11px;padding:4px 8px}
+  .header{padding:10px 3%;gap:8px}
+  .logo-wrap img{width:52px;height:52px}
+  .logo-wrap h1{font-size:20px}
+  .logo-wrap h1 span{font-size:11.5px}
+  .gold-line{font-size:11px;letter-spacing:0}
+  .hero-text h2{font-size:26px}
+  .hero-text p{font-size:14.5px}
+  .hero-students{height:210px}
+  .facts{grid-template-columns:1fr 1fr;gap:8px;margin:12px 3% 0}
+  .fact{padding:14px 8px}
+  .fact b{font-size:20px}
+  .fact span{font-size:12.5px}
+  .about-jjes{padding:20px 3%;margin:12px 3% 0}
+  .about-jjes-images img{height:160px}
+  .about-jjes-images img:nth-child(2){height:330px}
+  .about-jjes-text h2{font-size:24px}
+  .about-jjes-text p{font-size:14.5px}
+  .boxes{grid-template-columns:1fr 1fr;gap:0;margin:12px 3% 0}
+  .box{padding:18px 14px;min-height:170px}
+  .box h3{font-size:16px}
+  .box p{font-size:13.5px}
+  .leaders-sec{margin:12px 3% 0;padding:24px 3% 28px}
+  .knowledge-sec{margin:12px 3% 0;padding:24px 3% 28px}
+  .knowledge-grid{gap:20px}
+  .admit-form{grid-template-columns:1fr}
+  .admit-form textarea,.admit-btn{grid-column:span 1}
+  .admit-btn{width:100%;text-align:center}
+  .principal{margin:12px 3% 0;padding:20px 14px}
+  .proverbs-simple{margin:12px 3% 0;padding:18px 3%}
+  .latest-sec{padding:24px 3% 0}
+  .latest-slide{min-width:100%}
+  .virtual-sec{padding:20px 3%}
+  .virtual-grid{grid-template-columns:1fr}
+  .enquiry-banner{margin:0 3%;padding:28px 4%;text-align:center}
+  .contact-us-btn{width:100%;text-align:center}
+  .jjes-footer-top{grid-template-columns:1fr;gap:20px;padding:28px 3% 22px}
+  .jjes-footer-bottom{justify-content:center;text-align:center}
+  .map-frame{height:340px}
+  .map-foot{flex-direction:column;text-align:center;justify-content:center}
+  .map-foot a{width:100%;text-align:center}
+  .whatsapp-float{right:12px;bottom:60px;width:48px;height:48px;font-size:26px}
+  .back-top{right:12px;bottom:12px}
+}
+/* MOBILE TE - 480px */
 @media(max-width:480px){
-  .facts{grid-template-columns:1fr 1fr}.boxes{grid-template-columns:1fr}.about-jjes-images img{height:140px}.about-jjes-images img:nth-child(2){height:290px}
-  .admit-form{grid-template-columns:1fr}.admit-form textarea,.admit-btn{grid-column:span 1}.admit-btn{width:100%}.latest-slide{min-width:100%}.virtual-grid{grid-template-columns:1fr}.enquiry-banner{justify-content:center;text-align:center}.contact-us-btn{width:100%;text-align:center}.jjes-footer-top{grid-template-columns:1fr}.jjes-footer-bottom{justify-content:center;text-align:center}.map-frame{height:340px}.map-foot a{width:100%;text-align:center}
+  .facts{grid-template-columns:1fr 1fr}
+  .boxes{grid-template-columns:1fr}
+  .about-jjes-images img{height:140px}
+  .about-jjes-images img:nth-child(2){height:290px}
+  .latest-slide{min-width:100%}
+  .virtual-grid{grid-template-columns:1fr}
+  .jjes-footer-top{grid-template-columns:1fr}
+  .jjes-footer-bottom{justify-content:center;text-align:center}
+  .map-frame{height:320px}
+  .map-foot a{width:100%;text-align:center}
+  .hero-text h2{font-size:24px}
+  .logo-wrap h1{font-size:19px}
 }
-/* ===== A HNUAIA CSS PAWH - FONT CHIAH TILIAN, THILDANG NGAI ===== */
+/* ===== A HNUAIA CSS PAWH - FONT CHIAH, THILDANG NGAI ===== */
 .nav{position:relative;top:0;left:0;right:0;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:14px 3.5%;background:transparent}
 .logo{display:flex;align-items:center;gap:9px}
-.logo img{width:46px;height:46px;border-radius:50%;object-fit:cover;background:#fff;border:2px solid #fff;box-shadow:0 2px 10px rgba(0,0,0,.2)}
+.logo img{width:46px;height:46px;border-radius:50%;object-fit:cover;background:#fff;border:2px solid #fff;box-shadow:0 2px 10px rgba(0,0,0,.2);flex-shrink:0}
 .logo b{font-size:17px;color:#fff;line-height:1.1;display:block;text-shadow:0 1px 6px rgba(0,0,0,.3)}
 .logo span{font-size:11.5px;color:#fff;opacity:.95}
 .menu{display:flex;gap:4px;align-items:center;flex-wrap:wrap}
@@ -235,7 +329,7 @@ nav{background:rgba(255,255,255,.95);display:flex;justify-content:center;flex-wr
 .hero-students .float-card b{font-size:14px;display:block}
 .hero-students .float-card span{font-size:12px;color:#888}
 .hero-cards{position:relative;z-index:4;max-width:1280px;margin:28px auto 0;padding:0 3.5%;display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
-.hcard{background:rgba(255,255,255,.95);border-radius:12px;padding:14px;display:flex;gap:11px;align-items:flex-start;height:76px;box-shadow:0 8px 22px rgba(0,0,0,.10);cursor:pointer}
+.hcard{background:rgba(255,255,255,.95);border-radius:12px;padding:14px;display:flex;gap:11px;align-items:center;height:76px;box-shadow:0 8px 22px rgba(0,0,0,.10);cursor:pointer}
 .hcard i{width:38px;height:38px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;font-size:17px;flex-shrink:0}
 .hcard:nth-child(1) i{background:linear-gradient(135deg,#4a90e2,#0a7bd6)}.hcard:nth-child(2) i{background:linear-gradient(135deg,#2ec4a6,#00b894)}.hcard:nth-child(3) i{background:linear-gradient(135deg,#f5a623,#f39c12)}.hcard:nth-child(4) i{background:linear-gradient(135deg,#9b59b6,#8e44ad)}
 .hcard b{font-size:14px;color:#111;display:block;line-height:1.25}
@@ -270,14 +364,14 @@ nav{background:rgba(255,255,255,.95);display:flex;justify-content:center;flex-wr
 .notice .nh{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
 .notice .nh h2{font-size:17px;color:#111}
 .notice .nh a{font-size:12.5px;color:#0a7bd6;font-weight:600}
-.notice-item{display:flex;gap:10px;padding:10px 0;border-bottom:1px solid #f0f0f0;cursor:pointer}
+.notice-item{display:flex;gap:10px;padding:10px 0;border-bottom:1px solid #f0f0f0;cursor:pointer;align-items:flex-start}
 .notice-item:last-child{border:0}
-.notice-item .date{background:linear-gradient(135deg,#fff3cd,#ffe89a);color:#b7791f;font-size:11px;font-weight:700;padding:6px 7px;border-radius:6px;text-align:center;min-width:58px;height:fit-content}
+.notice-item .date{background:linear-gradient(135deg,#fff3cd,#ffe89a);color:#b7791f;font-size:11px;font-weight:700;padding:6px 7px;border-radius:6px;text-align:center;min-width:58px;height:fit-content;flex-shrink:0}
 .notice-item b{font-size:13.5px;display:block;line-height:1.4}
 .notice-item span{font-size:12.5px;color:#888}
 .boxes{max-width:1280px;margin:0 auto;display:grid;grid-template-columns:repeat(4,1fr);gap:12px;padding:0 3.5% 18px;background:transparent}
 .box{background:rgba(255,255,255,.95);border-radius:12px;padding:14px;height:190px;display:flex;flex-direction:column;cursor:pointer}
-.box i{width:38px;height:38px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;font-size:17px;margin-bottom:10px}
+.box i{width:38px;height:38px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;font-size:17px;margin-bottom:10px;flex-shrink:0}
 .box.green i{background:linear-gradient(135deg,#7a9e2e,#5a7a1a)}.box.yellow i{background:linear-gradient(135deg,#f2b705,#f39c12)}.box.orange i{background:linear-gradient(135deg,#e67e22,#d35400)}.box.red i{background:linear-gradient(135deg,#d95d3a,#c0392b)}
 .box h3{font-size:14.5px;color:#111}
 .box p{font-size:13px;color:#777;line-height:1.6;margin:6px 0;flex:1}
@@ -287,7 +381,7 @@ nav{background:rgba(255,255,255,.95);display:flex;justify-content:center;flex-wr
 .leaders-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;max-width:1280px;margin:0 auto;text-align:left}
 .leader{background:rgba(7,31,56,.85);padding:16px;border-radius:12px}
 .leader h3{font-size:15.5px;margin-bottom:10px;color:#fff}
-.leader ul{list-style:none}.leader ul li{margin:6px 0}.leader ul li a{color:#e8eef7;font-size:14px}
+.leader ul{list-style:none}.leader ul li{margin:6px 0;display:flex;gap:6px;align-items:flex-start}.leader ul li a{color:#e8eef7;font-size:14px}
 .latest{padding:22px 3.5%;text-align:center;background:transparent}
 .latest h2{color:#fff;font-size:23px;font-weight:800;margin-bottom:14px;text-shadow:0 1px 6px rgba(0,0,0,.3)}
 .latest-card{background:rgba(255,255,255,.95);max-width:1280px;margin:0 auto;padding:12px;border-radius:12px}
@@ -341,7 +435,6 @@ nav{background:rgba(255,255,255,.95);display:flex;justify-content:center;flex-wr
   <div class="bokeh b1"></div><div class="bokeh b2"></div><div class="bokeh b3"></div><div class="bokeh b4"></div><div class="bokeh b5"></div><div class="bokeh b6"></div>
   <div class="hero-content">
     <div><span class="badge">✦ Welcome to Jehova Jire English School</span><h1>Better Education<br>for a Brighter Future</h1><p>At Jehova Jire English School, we believe in nurturing young minds with quality education, moral values and modern learning opportunities. We aim to build a brighter tomorrow for every student.</p><div class="hero-btns"><a href="about.html">Explore Our School →</a><a href="photo-gallery.html"><i>▶</i> Watch Video</a></div></div>
-
   </div>
   <div class="hero-cards">
     <div class="hcard" onclick="go('our-academics.html')"><i class="fa-solid fa-book-open"></i><div><b>Academic Excellence</b><span>Quality education for a brighter future.</span></div><span class="arr">→</span></div>
@@ -358,7 +451,6 @@ nav{background:rgba(255,255,255,.95);display:flex;justify-content:center;flex-wr
     <div class="stat" onclick="go('our-academics.html')"><i class="fa-solid fa-chart-line"></i><div><b>100%</b><span>Focus on Student Growth</span></div></div>
     <div class="stat" onclick="go('parents-enquiry.html')"><i class="fa-solid fa-users"></i><div><b>Parent Enquiry</b><span>100% problem solve</span></div></div>
     <div class="stat" onclick="go('campus-visit.html')"><i class="fa-solid fa-user-graduate"></i><div><b>Book a Campus Visit</b><span>Experienced HR</span></div></div>
-    
   </div>
 </div>
 <div class="prog-notice">
