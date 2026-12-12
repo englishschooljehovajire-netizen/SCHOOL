@@ -3,123 +3,140 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JEHOVA JIRE English School - Pangbalkawn, Kolasib</title>
 <link rel="icon" type="image/png" href="favicon.png">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-<title>School History - JEHOVA JIRE English School, Pangbalkawn</title>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
-body{background:#f2f6fb;position:relative}
-.slideshow{position:fixed;top:0;left:0;width:100%;height:100%;z-index:-1}
-.slideshow::after{content:'';position:absolute;inset:0;background:rgba(255,255,255,.15)}
-@keyframes slideshow{
-0%{background:url('learning1.jpg') center/cover no-repeat}
-20%{background:url('learning2.jpg') center/cover no-repeat}
-40%{background:url('learning3.jpg') center/cover no-repeat}
-60%{background:url('learning4.jpg') center/cover no-repeat}
-80%{background:url('learning5.jpg') center/cover no-repeat}
-100%{background:url('learning1.jpg') center/cover no-repeat}
-}
-.slideshow{animation:slideshow 25s infinite}
-header{display:flex;align-items:center;gap:12px;padding:10px 16px;background:#fff;box-shadow:0 2px 8px rgba(0,0,0,.08);position:sticky;top:0;z-index:100}
-.menu{font-size:26px;cursor:pointer;color:#1a5f9e}
-.logo-wrap{display:flex;align-items:center;gap:10px}
-.school-logo{width:44px;height:44px;border-radius:50%;object-fit:cover;border:2px solid #1a5f9e}
-.logo h1{font-size:13px;color:#1a5f9e;font-weight:700;line-height:1.1}
-.logo p{font-size:9px;color:#666}
-.topbar{background:#0e3d6b;color:#fff;display:flex;justify-content:space-between;padding:8px 16px;font-size:11px}
-#drawer{position:fixed;top:0;left:-280px;width:270px;height:100%;background:#fff;z-index:200;transition:.3s}
-#drawer.open{left:0}
-.drawer-head{padding:18px 22px;font-weight:700;color:#1a5f9e;border-bottom:2px solid #1a5f9e;margin:0 12px}
-.menu-list{list-style:none}.menu-list li{border-bottom:1px solid #f0f0f0}.menu-list li a{display:flex;gap:12px;padding:14px 22px;color:#555;text-decoration:none;font-size:14px}
-#overlay{position:fixed;inset:0;background:rgba(0,0,0,.4);display:none;z-index:150}#overlay.show{display:block}
-
-/* HERO */
-.hero{width:100%;height:250px;background:url('.jpg') center 35%/cover no-repeat;position:relative;display:flex;align-items:flex-end}
-.hero::after{content:'';position:absolute;inset:0;background:linear-gradient(to top,rgba(14,61,107,.94),rgba(14,61,107,.30) 60%,transparent)}
-.hero-text{position:relative;z-index:2;padding:22px;color:#fff;width:100%}
-.hero-text span{background:#ffb703;color:#222;font-size:11px;font-weight:800;padding:5px 12px;border-radius:20px;letter-spacing:1px}
-.hero-text h2{font-size:30px;font-weight:800;line-height:1.1;margin:10px 0 4px}
-.hero-text p{font-size:13px;opacity:.92}
-.breadcrumb{width:100%;background:#fff;padding:10px 18px;font-size:12px;color:#666;box-shadow:0 2px 6px rgba(0,0,0,.05)}
-.breadcrumb b{color:#1a5f9e}
-
-/* CARDS */
-.jjes-cards{width:100%;margin:0;padding:16px 0;display:flex;flex-direction:column;gap:16px;background:transparent}
-.jjes-card-row{display:flex;flex-wrap:nowrap;background:#fff;border-radius:16px;box-shadow:0 6px 24px rgba(0,0,0,.07);border:1px solid #e8eef5;margin:0 12px;width:calc(100% - 24px);overflow:hidden}
-.text-side{flex:1 1 55%;padding:28px 24px;display:flex;flex-direction:column;justify-content:center}
-.text-side h3{font-size:15px;color:#1a3a5f;font-weight:800;margin-bottom:14px;text-transform:uppercase;display:flex;align-items:center;gap:10px}
+body{background:#fff;color:#333;overflow-x:hidden}
+a{text-decoration:none;color:inherit}
+img{max-width:100%;height:auto;display:block}
+h1{font-family:'Poppins',sans-serif}
+/* TOPBAR */
+.topbar{background:#E63A1E;color:#fff;display:flex;justify-content:space-between;align-items:center;padding:7px 4%;font-size:12.5px;gap:8px}
+.topbar a{color:#fff}
+.topbar-left{display:flex;gap:20px;align-items:center}
+.topbar-social{display:flex}
+.topbar-social a{width:32px;height:28px;display:flex;align-items:center;justify-content:center;border-left:1px solid rgba(255,255,255,.35);font-size:13px}
+.topbar-social a:last-child{border-right:1px solid rgba(255,255,255,.35)}
+/* HEADER */
+.header{background:#fff;display:flex;justify-content:space-between;align-items:center;padding:0 4%;gap:16px;box-shadow:0 2px 8px rgba(0,0,0,.06);border-bottom:3px solid #E63A1E}
+.logo-wrap{display:flex;align-items:center;gap:12px;padding:12px 16px 12px 0;border-right:1px solid #eee}
+.logo-wrap img{width:56px;height:56px;border-radius:50%;object-fit:cover}
+.logo-wrap h1{font-size:16px;color:#E67E22;line-height:1;font-weight:800}
+.logo-wrap h1 span{color:#0a2a4a}
+.gold-line{color:#666;font-size:11px;font-weight:600;margin-top:3px}
+.header-right{display:flex;flex-direction:column;align-items:flex-end;gap:6px;padding:10px 0}
+.hamburger{display:none;flex-direction:column;gap:5px;background:transparent;border:1px solid #E63A1E;padding:10px 9px;cursor:pointer;flex-shrink:0}
+.hamburger span{display:block;width:24px;height:3px;background:#E63A1E}
+.hamburger.active span:nth-child(1){transform:translateY(8px) rotate(45deg)}
+.hamburger.active span:nth-child(2){opacity:0}
+.hamburger.active span:nth-child(3){transform:translateY(-8px) rotate(-45deg)}
+.header-btns{display:flex;gap:8px}
+.header-btns a{background:#E63A1E;color:#fff;font-size:12px;font-weight:600;padding:8px 14px;border-radius:4px;white-space:nowrap}
+.header-btns a:last-child{background:#0a2a4a}
+.search-box{display:flex;position:relative}
+.search-box input{width:260px;padding:8px 10px;border:1px solid #ddd;outline:none;font-size:13px}
+.search-box button{background:#E63A1E;color:#fff;border:0;padding:8px 12px;cursor:pointer}
+.search-results{position:absolute;top:38px;right:0;width:320px;background:#fff;box-shadow:0 10px 30px rgba(0,0,0,.2);display:none;z-index:9999;max-height:380px;overflow-y:auto}
+.search-results a{display:block;padding:10px 14px;color:#333;border-bottom:1px solid #eee;font-size:12px}
+.search-results a b{display:block;color:#E63A1E}
+/* NAV */
+nav{background:#fff;display:flex;justify-content:center;flex-wrap:wrap;padding:0 4%;position:sticky;top:0;z-index:1000;box-shadow:0 2px 8px rgba(0,0,0,.05)}
+.nav-item{position:relative}
+.nav-item > a{color:#222;padding:14px 13px;font-size:13.5px;font-weight:600;white-space:nowrap;display:block}
+.nav-item > a:hover{color:#E63A1E!important}
+.nav-item > a.active{color:#E63A1E}
+.nav-drop{display:none;position:absolute;top:100%;left:0;min-width:260px;background:#fff;box-shadow:0 10px 30px rgba(0,0,0,.15);z-index:9999}
+.nav-item:hover .nav-drop{display:block}
+.nav-drop a{display:block;padding:11px 16px;color:#333!important;font-size:13px;border-bottom:1px solid #f0f0f0}
+.nav-drop a:hover{background:#E63A1E!important;color:#fff!important}
+/* HISTORY - CARDS PAIH, THUZIAK JUSTIFY CHAUH */
+.jjes-cards{padding:0}
+.jjes-card-row{padding:24px 4%}
+.text-side{max-width:1080px;margin:0 auto}
+.text-side h3{font-size:15px;color:#1a3a5f;font-weight:800;margin-bottom:14px;display:flex;align-items:center;gap:10px;text-transform:uppercase}
 .text-side h3 .icon{width:36px;height:36px;min-width:36px;border-radius:10px;background:#e3f0ff;color:#1a5f9e;display:flex;align-items:center;justify-content:center;font-size:16px}
-.text-side p{font-size:13px;color:#444;line-height:1.9;text-align:justify;margin-bottom:12px}
+.text-side p{font-size:14px;color:#555;line-height:1.9;text-align:justify;margin-bottom:14px}
 .text-side p strong{color:#0e3d6b}
-.quote-box{background:linear-gradient(135deg,#fff8e1,#fff3e0);border-left:5px solid #ffb703;padding:14px 16px;border-radius:10px;margin:4px 0 14px;font-size:13px;line-height:1.8;color:#5d4037;font-style:italic}
+.quote-box{border-left:5px solid #ffb703;padding-left:16px;margin:4px 0 18px;font-size:14px;line-height:1.9;color:#555;font-style:italic;text-align:justify}
 .quote-box b{color:#e65100;font-style:normal}
-.img-side{flex:1 1 45%;min-height:380px;position:relative;overflow:hidden;background:#000}
-.mini-slide{position:absolute;inset:0;opacity:0;transition:opacity.8s ease;background-size:cover;background-position:center}
-.mini-slide.active{opacity:1}
-.mini-slide::after{content:'';position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.55),transparent 50%)}
-.mini-dots{position:absolute;bottom:14px;left:50%;transform:translateX(-50%);display:flex;gap:7px;z-index:2}
-.mini-dot{width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.55);cursor:pointer}
-.mini-dot.active{background:#fff;transform:scale(1.2)}
-.mini-title{position:absolute;bottom:36px;left:16px;color:#fff;font-size:11px;font-weight:700;z-index:2;background:rgba(0,0,0,.55);padding:5px 12px;border-radius:20px}
-
-/* TIMELINE */
-.timeline{width:calc(100% - 24px);margin:0 12px;background:#fff;border-radius:16px;padding:24px;box-shadow:0 6px 22px rgba(0,0,0,.07);border:1px solid #e8eef5}
+.timeline{max-width:1080px;margin:0 auto;padding:10px 4% 28px}
 .timeline h3{font-size:15px;color:#0e3d6b;font-weight:800;text-transform:uppercase;margin-bottom:18px;display:flex;align-items:center;gap:10px}
 .timeline h3 .icon{width:36px;height:36px;border-radius:10px;background:#e3f0ff;color:#1a5f9e;display:flex;align-items:center;justify-content:center}
-.timeline-list{position:relative;padding-left:28px;border-left:3px solid #1a5f9e;display:flex;flex-direction:column;gap:20px}
+.timeline-list{padding-left:28px;border-left:3px solid #1a5f9e;display:flex;flex-direction:column;gap:20px}
 .timeline-item{position:relative}
 .timeline-item::before{content:'';position:absolute;left:-36px;top:2px;width:14px;height:14px;border-radius:50%;background:#ffb703;border:3px solid #fff;box-shadow:0 0 0 3px #1a5f9e}
 .timeline-item b{display:inline-block;background:#1a5f9e;color:#fff;font-size:12px;padding:4px 12px;border-radius:20px;margin-bottom:6px}
 .timeline-item h4{font-size:13.5px;color:#0e3d6b;margin-bottom:4px}
-.timeline-item p{font-size:12.5px;color:#555;line-height:1.7;text-align:justify}
+.timeline-item p{font-size:13px;color:#555;line-height:1.9;text-align:justify}
 .timeline-item.revived b{background:#2e9e4a}
-
-@media(max-width:800px){.jjes-card-row{flex-direction:column;margin:0 10px;width:calc(100% - 20px)}.img-side{order:1;min-height:230px}.text-side{order:2;padding:20px}.hero{height:200px}.hero-text h2{font-size:24px}.timeline{margin:0 10px;width:calc(100% - 20px)}}
-.jjes-footer{background:#2d1b69;color:#d6d0ea;padding:28px 0 12px;margin-top:12px}
-.jjes-footer-top{display:flex;flex-wrap:wrap;gap:20px;justify-content:space-between;padding:0 18px}
-.jjes-footer-about{flex:1 1 300px;background:rgba(255,255,255,.15);border-radius:10px;padding:16px}
-.jjes-footer-about-head{display:flex;gap:10px;align-items:center;margin-bottom:10px}
-.jjes-footer-about-head img{width:44px;height:44px;border-radius:50%;border:2px solid #fff;background:#fff}
-.jjes-footer-about-head h4{font-size:13px;color:#fff;font-weight:800;line-height:1.1}
-.jjes-footer-about p{font-size:11.5px;line-height:1.6;color:#e9e5f5}
-.jjes-footer-social{display:flex;gap:10px;margin-top:12px}
-.jjes-footer-social a{width:30px;height:30px;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,.15);border-radius:50%;color:#fff;text-decoration:none}
-.jjes-footer-links{flex:1 1 400px;display:flex;gap:18px}
-.jjes-footer-col{flex:1}.jjes-footer-col h4{font-size:13px;color:#fff;margin-bottom:10px}
-.jjes-footer-col ul{list-style:none}.jjes-footer-col ul li{margin:5px 0}.jjes-footer-col ul li a{font-size:11.5px;color:#c8c1dd;text-decoration:none}
-.jjes-footer-col ul li a::before{content:"▸ ";font-size:10px}
-.jjes-footer-contact{flex:1 1 240px}.jjes-footer-contact h3{font-size:13px;color:#fff;margin-bottom:8px}.jjes-footer-contact p{font-size:11.5px;color:#c8c1dd;line-height:1.6}
-.jjes-footer-call{display:inline-flex;background:#ff3b2f;color:#fff;padding:8px 14px;border-radius:6px;font-weight:700;font-size:12px;text-decoration:none;margin-top:8px;margin-right:6px}
-.jjes-footer-bottom{border-top:1px solid rgba(255,255,255,.15);margin-top:18px;padding:10px 18px 0;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;font-size:11px;color:#b7b0cd}
-.jjes-footer-bottom b{color:#fff}
+/* MAP */
+.map-wrap{margin:14px 0 0;width:100%;background:#fff;overflow:hidden}
+.map-frame{width:100%;height:480px;line-height:0}.map-frame iframe{width:100%;height:100%;border:0}
+.map-foot{padding:16px 4%;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;align-items:center;background:#0a2a4a;color:#fff}
+.map-foot a{background:#E63A1E;color:#fff;padding:11px 22px;font-weight:700;font-size:13px;border-radius:4px}
+/* FOOTER */
+.jjes-footer{background:#0a2a4a;color:#e8eef7}
+.jjes-footer-top{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:28px;padding:36px 4% 28px;max-width:1280px;margin:0 auto}
+.jjes-footer h3{color:#fff;font-size:15px;font-weight:700;margin-bottom:16px;padding-left:10px;border-left:4px solid #E63A1E}
+.jjes-footer-contact p{font-size:13px;line-height:1.9;color:#d6e0ec}
+.jjes-footer-social{display:flex;gap:8px;margin-top:14px}
+.jjes-footer-social a{width:32px;height:32px;border:1px solid #E63A1E;display:flex;align-items:center;justify-content:center;color:#fff;font-size:14px;border-radius:50%}
+.jjes-footer ul{list-style:none}.jjes-footer ul li{margin:8px 0}.jjes-footer ul li a{color:#d6e0ec;font-size:12px}.jjes-footer ul li a::before{content:"› ";color:#E63A1E;font-weight:800}
+.jjes-footer-bottom{padding:14px 4%;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;max-width:1280px;margin:0 auto;font-size:12.5px;color:#b7c5d6;background:#071f38}
+.jjes-visitor{background:#E63A1E;color:#fff;font-weight:800;padding:3px 8px;font-size:13px}
+.whatsapp-float{position:fixed;right:16px;bottom:66px;width:52px;height:52px;background:#25D366;display:flex;align-items:center;justify-content:center;color:#fff;font-size:28px;z-index:2000;border-radius:50%}
+.back-top{position:fixed;right:16px;bottom:16px;width:38px;height:38px;background:#E63A1E;color:#fff;display:flex;align-items:center;justify-content:center;font-size:18px;z-index:2000;border-radius:50%}
+@media(max-width:900px){
+html,body{font-size:13px}
+.topbar{flex-wrap:nowrap;padding:6px 4%}.topbar-left a{display:none!important}#liveTime{font-size:10px;white-space:nowrap}
+.header{flex-wrap:nowrap;gap:8px;padding:8px 3%;align-items:center}
+.logo-wrap{border:0;padding:0;gap:8px}.logo-wrap img{width:42px;height:42px}.logo-wrap h1{font-size:13px}.gold-line{font-size:9px}
+.hamburger{display:flex;order:3;padding:8px 7px}.hamburger span{width:20px;height:2.5px}
+.header-right{flex:1;order:2;align-items:stretch;padding:0;min-width:0}.header-btns{display:none!important}
+.search-box{width:100%}.search-box input{flex:1;width:auto;font-size:12px;padding:7px 8px}.search-box button{font-size:12px;padding:7px 10px}.search-results{width:100%;left:0;right:auto}
+nav{display:none;flex-direction:column}nav.open{display:flex}
+.nav-item > a{padding:11px 14px;font-size:12.5px}
+.nav-item:hover .nav-drop{display:none!important}
+.nav-item.open .nav-drop{display:block!important;position:static;box-shadow:none}
+.nav-drop a{font-size:12px;padding:10px 16px 10px 28px}
+.text-side p,.quote-box{font-size:12.5px;line-height:1.8}.timeline-item p{font-size:12.5px}
+.jjes-footer-top{grid-template-columns:1fr 1fr}.jjes-footer h3{font-size:13px}.jjes-footer-contact p,.jjes-footer ul li a{font-size:11.5px}
+}
+@media(max-width:480px){
+html,body{font-size:12px}
+.logo-wrap h1{font-size:11.5px}.gold-line{font-size:8.5px}.logo-wrap img{width:38px;height:38px}
+.search-box input{font-size:11px;padding:6px 7px}.search-box button{font-size:11px;padding:6px 8px}.hamburger{padding:7px 6px}.hamburger span{width:18px}
+.jjes-footer-top{grid-template-columns:1fr}.jjes-footer-bottom{justify-content:center;text-align:center}.map-frame{height:340px}.map-foot a{width:100%;text-align:center}
+}
 </style>
 </head>
 <body>
-<div class="slideshow"></div>
-<div id="overlay" onclick="toggleMenu()"></div>
-<div id="drawer">
-<div class="drawer-head">MENU</div>
-<ul class="menu-list">
-<li><a href="index.html">🏠 Home</a></li>
-<li><a href="about.html">🏫 About Us</a></li>
-<li><a href="admission-form.html">🎓 Student Admission</a></li>
-<li><a href="our-academics.html">👧👦 Our Academics</a></li>
-<li><a href="notification.html">🔔 OM / Notifications</a></li>
-<li><a href="terms-conditions.html">📄 Terms & Conditions</a></li>
-<li><a href="privacy-policy.html">📰 Privacy Policy</a></li>
-<li><a href="contact.html">📞 Contact</a></li>
-<li><a><span>Update: <strong>19-10-2026</strong></span>
-<span>© Copyright 2026 Jehova Jire English School | Powered By <b>JJES</b></span></a></li>
-</ul>
+<div class="topbar">
+  <div class="topbar-left"><a href="mailto:info@pbkjjes.online">✉️ info@pbkjjes.online</a><a href="tel:+919612356076">📞 +91 96123 56076</a><span id="liveTime" style="color:#fff;font-weight:600"> Loading...</span></div>
+  <div class="topbar-social"><a href="https://facebook.com/@pbkjjes"><i class="fab fa-facebook-f"></i></a><a href="#"><i class="fab fa-google"></i></a><a href="https://youtube.com/@pbkjjes"><i class="fab fa-twitter"></i></a><a href="https://instagram.com/pbkjjes"><i class="fab fa-instagram"></i></a></div>
 </div>
-
-<div class="topbar"><span id="liveTime">⏰ Loading...</span><span id="visitCount">👁️ Visitors: 0</span></div>
-<header><div class="menu" onclick="toggleMenu()">☰</div><div class="logo-wrap"><img src="logo.jpg" alt="Logo" class="school-logo"><div class="logo"><h1>Jehova Jire English School</h1><p>Govt. Recognised | UDISE No. 15024100019</p><p>Near Community Hall, Pangbalkawn, Kolasib 796081</p><p>Estd. 10th Jan. 2011 | Motto: Brighten up your future</p></div></div></header>
-
-<div class="hero"><div class="hero-text"><span>ESTD. 10TH JANUARY 2011</span><h2>School History</h2><p>From a Small Beginning to a Bright Future • Pangbalkawn</p></div></div>
-<div class="breadcrumb">Home / <b>School History</b></div>
-
+<div class="header">
+  <div class="logo-wrap"><img src="logo.jpg" alt="JJES Logo"><div><h1>JEHOVA JIRE <span>ENGLISH SCHOOL</span></h1><p class="gold-line">Govt. Recognised | Pangbalkawn, Kolasib - 796081</p></div></div>
+  <div class="header-right">
+    <div class="header-btns"><a href="parents-enquiry.html">Parent Enquiry</a><a href="campus-visit.html">Book a Campus Visit</a><a href="admission-form.html">Admission Form</a></div>
+    <div class="search-box"><input id="siteSearch" placeholder="Search..." autocomplete="off"><button onclick="doSearch()">Search</button><div class="search-results" id="searchResults"></div></div>
+  </div>
+  <button class="hamburger" id="hamburgerBtn" onclick="toggleMenu()"><span></span><span></span><span></span></button>
+</div>
+<nav id="mainNav">
+  <div class="nav-item"><a class="active" href="index.html">Home</a></div>
+  <div class="nav-item"><a href="about.html">About us ▾</a><div class="nav-drop"><a href="about-school.html">History</a><a href="principal-message.html">Message from Principal</a><a href="terms-conditions.html">School Regulations</a><a href="our-academics.html">Our Students</a></div></div>
+  <div class="nav-item"><a href="our-academics.html">Academic</a><div class="nav-drop"><a href="our-academics.html">Curriculum - Class 1 to 8</a><a href="our-academics.html">Languages use - English, Mizo & Hindi</a><a href="smart-learning.html">Basic Computer - Systems, Programming, Microsoft Office & Paint</a><a href="our-academics.html">Basic Music - Tonic Sol-fa & Staff Notation with Public Speaking</a><a href="smc.html">Result / Exams</a></div></div>
+  <div class="nav-item"><a href="admission-form.html">Admission</a></div>
+  <div class="nav-item"><a href="teachers.html">Staff ▾</a><div class="nav-drop"><a href="principals.html">Principals</a><a href="secretaries.html">Secretaries</a><a href="head-teachers.html">Head Teachers</a><a href="teachers.html">Teachers</a><a href="others-staff.html">Non-Teaching Staff</a></div></div>
+  <div class="nav-item"><a href="curricular.html">Events</a><div class="nav-drop"><a href="curricular.html">Education Tour & School Trip</a><a href="curricular.html">Cultural Activities</a><a href="curricular.html">Scout / Guide</a><a href="curricular.html">Eco Club</a><a href="curricular.html">Sports</a><a href="curricular.html">Picnic</a><a href="curricular.html">Others</a></div></div>
+  <div class="nav-item"><a href="photo-gallery.html">Gallery</a></div>
+  <div class="nav-item"><a href="career.html">Career</a></div>
+  <div class="nav-item"><a href="contact.html">Contact Us</a></div>
+</nav>
 <div class="jjes-cards">
 <div class="jjes-card-row">
 <div class="text-side">
@@ -135,14 +152,7 @@ header{display:flex;align-items:center;gap:12px;padding:10px 16px;background:#ff
 <p>Despite these challenges, JJES had already gained vast experience and had earned a special place in the hearts of the people. It was always remembered by the community.</p>
 <p>With strong requests and collective support from parents and well-wishers to re-establish the institution, the school has been <strong>reformed and revived since 2025.</strong></p>
 </div>
-<div class="img-side" id="miniSlider1">
-<div class="mini-slide" style="background-image:url('old-files.jpg')"><div class="mini-title">Spot Verification</div></div>
-<div class="mini-slide active" style="background-image:url('history-iday.jpg')"><div class="mini-title">Independence Day, Year 2014</div></div>
-<div class="mini-slide" style="background-image:url('old-documents.jpg')"><div class="mini-title">JJES, Old-Documents</div></div>
-<div class="mini-dots"><div class="mini-dot"></div><div class="mini-dot active"></div><div class="mini-dot"></div></div>
 </div>
-</div>
-
 <div class="timeline">
 <h3><span class="icon">🕰️</span> Our Journey - Timeline</h3>
 <div class="timeline-list">
@@ -153,59 +163,40 @@ header{display:flex;align-items:center;gap:12px;padding:10px 16px;background:#ff
 </div>
 </div>
 </div>
+<div class="jjes-cards">
+<div class="jjes-card-row">
+<div class="text-side">
 
-<footer class="jjes-footer">
-<div class="jjes-footer-top">
-<div class="jjes-footer-about">
-<div class="jjes-footer-about-head"><img src="logo.jpg" alt="JJES Logo"><h4>JEHOVA JIRE ENGLISH SCHOOL<br>PANGBALKAWN</h4></div>
-<p style="text-align:justify">Jehova Jire English School - JJES Pangbalkawn is a Private Institution established on 10th Jan 2011 at Near Community Hall, Pangbalkawn. We focus on character building, academic excellence and brightening up the future of every child. Motto: Brighten up your future.</p>
-<div class="jjes-footer-social">
-<a href="https://facebook.com/@pbkjjes"><i class="fab fa-facebook-f"></i></a>
-<a href="https://instagram.com/pbkjjes"><i class="fab fa-instagram"></i></a>
-<a href="https://youtube.com/@pbkjjes"><i class="fab fa-youtube"></i></a>
-<a href="https://wa.me/9612356076"><i class="fab fa-whatsapp"></i></a>
-</div>
-</div>
-<div class="jjes-footer-links">
-<div class="jjes-footer-col"><h4>Quick Links</h4><ul><li><a href="index.html">Home</a></li><li><a href="about-school.html">Our History</a></li><li><a href="about.html">Curriculum</a></li><li><a href="admission-form.html">Admissions</a></li><li><a href="photo-gallery.html">Photo Gallery</a></li><li><a href="admission-form.html">Admission Enquiry</a></li></ul></div>
-<div class="jjes-footer-col"><h4>&nbsp;</h4><ul><li><a href="infrastructure.html">Infrastructure</a></li><li><a href="terms-conditions.html">Fee Structure</a></li><li><a href="index.html">News & Events</a></li><li><a href="privacy-policy.html">Privacy Policy</a></li><li><a href="terms-conditions.html">Terms & Conditions</a></li><li><a href="contact.html">Contact Us</a></li></ul></div>
-</div>
-<div class="jjes-footer-contact">
-<h3>Contact Information</h3>
-<p>Near Community Hall,<br>Pangbalkawn, Bilkhawthlir Block,<br>Kolasib - 796081, Mizoram, India</p>
-<div>✉️ <a style="color:#fff; font-size:11px;" href="mailto:info@pbkjjes.online">info@pbkjjes.online</a><br>✉️ <a style="color:#fff; font-size:11px;" href="mailto:englishschooljehovajire@gmail.com">englishschooljehovajire@gmail.com</a></div>
-<a class="jjes-footer-call" href="tel:+919612356076">📞 +91 9612356076</a>
-<a class="jjes-footer-call" href="tel:+918731996242">📞 +91 8731996242</a>
-<div id="footerTime" style="margin-top:10px;font-size:10px;opacity:.7"></div>
-</div>
-</div>
-<div class="jjes-footer-bottom">
-<span>Last Update : <b>19-10-2026</b></span>
-<span>© Copyright 2026 Jehova Jire English School | Powered By <b>JJES</b></span>
-<div>JJES Official Website</div>
-</div>
-</footer>
+<p><strong>Jehova Jire English School</strong> is situated at a prime spot in Pangbalkawn village, 100 metres from the nearby Community Hall, Pangbalkawn, Bilkhawthlir Block, Kolasib, Mizoram - 796081. A branch of JJES, the school's foundation was laid on 10th January 2011, with the motto "Brighten Up Your Future." The school is Govt. Recognised, Co-educational English Medium School.</p><p>All subjects are taught in English, Mizo and Hindi. We also teach Music, Public Speaking and Computer. Our school campus is in a quiet place, with clean air, safe drinking water and easy wheelchair access.</p>
 
+
+</div>
+</div>
+<div class="map-wrap"><div class="map-frame"><iframe loading="lazy" src="https://www.google.com/maps?q=JehovaJireEnglishSchool+Pangbalkawn&z=16&output=embed"></iframe></div><div class="map-foot"><div style="font-size:12px;flex:1;min-width:200px;"><b>Jehova Jire English School</b><br>Pangbalkawn, Bilkhawthlir Block, Kolasib - 796081</div><a href="https://maps.app.goo.gl/QXnjQvgaNTT5x4NdA" target="_blank">🗺️ Open in Google Maps</a></div></div>
+<footer class="jjes-footer"><div class="jjes-footer-top"><div><h3>JJES PANGBALKAWN</h3><div class="jjes-footer-contact"><p>Near Community Hall, Pangbalkawn,<br>Bilkhawthlir Block, Kolasib - 796081,<br>Mizoram, India</p><p>📞 <a href="tel:+919612356076">+91 96123 56076</a></p><p>📞 <a href="tel:+918731996242">+91 87319 96242</a></p><p>✉️ <a href="mailto:info@pbkjjes.online">info@pbkjjes.online</a></p><p>✉️ <a href="mailto:englishschooljehovajire@gmail.com">englishschooljehovajire@gmail.com</a></p></div><div class="jjes-footer-social"><a href="https://facebook.com/@pbkjjes"><i class="fab fa-facebook-f"></i></a><a href="https://instagram.com/pbkjjes"><i class="fab fa-instagram"></i></a><a href="https://youtube.com/@pbkjjes"><i class="fab fa-youtube"></i></a><a href="https://wa.me/9612356076"><i class="fab fa-whatsapp"></i></a></div></div><div><h3>About Us</h3><ul><li><a href="about-school.html">History</a></li><li><a href="infrastructure.html">Infrastructure</a></li><li><a href="admission-form.html">Admissions</a></li><li><a href="our-academics.html">Academics</a></li><li><a href="principal-message.html">Principal Message</a></li></ul></div><div><h3>Important Links</h3><ul><li><a href="our-academics.html">MBSE Corner</a></li><li><a href="curricular.html">Activities</a></li><li><a href="terms-conditions.html">School Regulations</a></li><li><a href="notification.html">News & Announcements</a></li><li><a href="terms-conditions.html">Fee Structure</a></li></ul></div><div><h3>Quick Links</h3><ul><li><a href="curricular.html">Sports</a></li><li><a href="photo-gallery.html">Photo Gallery</a></li><li><a href="photo-gallery.html">Videos</a></li><li><a href="contact.html">Contact Us</a></li><li><a href="privacy-policy.html">Privacy Policy</a></li></ul></div></div><div class="jjes-footer-bottom"><span>© JJES PANGBALKAWN, All Right Reserved.</span><span class="jjes-visitor" id="visitCountFooter">000000</span><span>Designed By <b>JJES</b> | Motto: Brighten Up Your Future</span><a href="admin-login.html" target="_blank" style="color:#ffc107;font-weight:800;font-size:11px">School LOGIN</a></div></footer>
+<a class="whatsapp-float" href="https://wa.me/9612356076" target="_blank"><i class="fab fa-whatsapp"></i></a>
+<a class="back-top" href="#" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">↑</a>
 <script>
-function toggleMenu(){document.getElementById('drawer').classList.toggle('open');document.getElementById('overlay').classList.toggle('show');}
-function initMiniSlider(id){
-const box=document.getElementById(id); if(!box) return;
-let mIdx=0; const mSlides=box.querySelectorAll('.mini-slide'); const mDots=box.querySelectorAll('.mini-dot');
-function showM(i){mSlides.forEach(s=>s.classList.remove('active'));mDots.forEach(d=>d.classList.remove('active'));mSlides[i].classList.add('active');mDots[i].classList.add('active');mIdx=i;}
-mDots.forEach((d,i)=>d.addEventListener('click',()=>showM(i)));
-setInterval(()=>{mIdx=(mIdx+1)%mSlides.length;showM(mIdx);},3500);
-}
-initMiniSlider('miniSlider1');
-function updateTime(){
-const now=new Date();
-const str=now.toLocaleString('en-IN',{timeZone:'Asia/Kolkata',weekday:'short',day:'2-digit',month:'short',year:'numeric',hour:'2-digit',minute:'2-digit',second:'2-digit',hour12:true});
-const lt=document.getElementById('liveTime'); if(lt) lt.innerText='⏰ '+str+' IST';
-const ft=document.getElementById('footerTime'); if(ft) ft.innerText=str+' IST';
-}
+function toggleMenu(){var n=document.getElementById('mainNav');var b=document.getElementById('hamburgerBtn');if(n)n.classList.toggle('open');if(b)b.classList.toggle('active');}
+document.querySelectorAll('.nav-item').forEach(function(item){
+  var link=item.querySelector(':scope > a');var drop=item.querySelector('.nav-drop');
+  if(link&&drop){link.addEventListener('click',function(e){
+    if(window.innerWidth<=900 && !item.classList.contains('open')){e.preventDefault();document.querySelectorAll('.nav-item.open').forEach(function(o){if(o!==item)o.classList.remove('open')});item.classList.add('open');}
+  });}
+});
+function updateTime(){var el=document.getElementById('liveTime');if(!el)return;var now=new Date();el.innerText=' '+now.toLocaleString('en-IN',{timeZone:'Asia/Kolkata',weekday:'short',day:'2-digit',month:'short',year:'numeric',hour:'2-digit',minute:'2-digit',second:'2-digit',hour12:true})+' IST';}
 setInterval(updateTime,1000);updateTime();
-let c=localStorage.getItem('jjes_visits');if(!c)c=1285;else c=parseInt(c)+1;
-localStorage.setItem('jjes_visits',c);
-const vc=document.getElementById('visitCount'); if(vc) vc.innerText='Visitor Count : '+c.toLocaleString('en-IN');
+try{var c=localStorage.getItem('jjes_visits');if(!c)c=1285;else c=parseInt(c)+1;localStorage.setItem('jjes_visits',c);var vc=document.getElementById('visitCountFooter');if(vc)vc.innerText=String(c).padStart(6,'0');}catch(e){}
+var SEARCH_DATA=[
+ {t:'History - JJES',d:'Founded 2011, Revived 2025',u:'about-school.html',k:'history about founded'},
+ {t:'Admissions Open 2027',d:'Admission Form, Class 1 to 8',u:'admission-form.html',k:'admission join form'},
+ {t:'Academics',d:'English Mizo Hindi, Computer, Music',u:'our-academics.html',k:'academics class subject'},
+ {t:'Contact Us',d:'Phone 96123 56076, Pangbalkawn',u:'contact.html',k:'contact phone address'}
+];
+var sInput=document.getElementById('siteSearch');var sBox=document.getElementById('searchResults');
+function doSearch(){if(!sInput||!sBox)return;var q=sInput.value.trim().toLowerCase();if(!q){sBox.style.display='none';return;}var words=q.split(/\s+/);var res=SEARCH_DATA.filter(function(x){var all=(x.t+' '+x.d+' '+x.k).toLowerCase();return words.every(function(w){return all.includes(w)});});if(!res.length){sBox.innerHTML='<div style="padding:14px;color:#666;font-size:12px;text-align:center">Not found. Try: history / admission / academics</div>';}else{sBox.innerHTML=res.map(function(x){return '<a href="'+x.u+'"><b>'+x.t+'</b>'+x.d+'</a>'}).join('');}sBox.style.display='block';}
+if(sInput){sInput.addEventListener('input',doSearch);sInput.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();var f=sBox.querySelector('a');if(f)window.location.href=f.getAttribute('href');}});}
+document.addEventListener('click',function(e){if(sBox&&!e.target.closest('.search-box'))sBox.style.display='none';if(window.innerWidth<=900&&!e.target.closest('.nav-item')){document.querySelectorAll('.nav-item.open').forEach(function(o){o.classList.remove('open')});}});
 </script>
 </body>
 </html>
