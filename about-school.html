@@ -13,14 +13,12 @@ body{background:#fff;color:#333;overflow-x:hidden}
 a{text-decoration:none;color:inherit}
 img{max-width:100%;height:auto;display:block}
 h1{font-family:'Poppins',sans-serif}
-/* TOPBAR */
 .topbar{background:#E63A1E;color:#fff;display:flex;justify-content:space-between;align-items:center;padding:7px 4%;font-size:12.5px;gap:8px}
 .topbar a{color:#fff}
 .topbar-left{display:flex;gap:20px;align-items:center}
 .topbar-social{display:flex}
 .topbar-social a{width:32px;height:28px;display:flex;align-items:center;justify-content:center;border-left:1px solid rgba(255,255,255,.35);font-size:13px}
 .topbar-social a:last-child{border-right:1px solid rgba(255,255,255,.35)}
-/* HEADER */
 .header{background:#fff;display:flex;justify-content:space-between;align-items:center;padding:0 4%;gap:16px;box-shadow:0 2px 8px rgba(0,0,0,.06);border-bottom:3px solid #E63A1E}
 .logo-wrap{display:flex;align-items:center;gap:12px;padding:12px 16px 12px 0;border-right:1px solid #eee}
 .logo-wrap img{width:56px;height:56px;border-radius:50%;object-fit:cover}
@@ -42,7 +40,6 @@ h1{font-family:'Poppins',sans-serif}
 .search-results{position:absolute;top:38px;right:0;width:320px;background:#fff;box-shadow:0 10px 30px rgba(0,0,0,.2);display:none;z-index:9999;max-height:380px;overflow-y:auto}
 .search-results a{display:block;padding:10px 14px;color:#333;border-bottom:1px solid #eee;font-size:12px}
 .search-results a b{display:block;color:#E63A1E}
-/* NAV */
 nav{background:#fff;display:flex;justify-content:center;flex-wrap:wrap;padding:0 4%;position:sticky;top:0;z-index:1000;box-shadow:0 2px 8px rgba(0,0,0,.05)}
 .nav-item{position:relative}
 .nav-item > a{color:#222;padding:14px 13px;font-size:13.5px;font-weight:600;white-space:nowrap;display:block}
@@ -52,7 +49,6 @@ nav{background:#fff;display:flex;justify-content:center;flex-wrap:wrap;padding:0
 .nav-item:hover .nav-drop{display:block}
 .nav-drop a{display:block;padding:11px 16px;color:#333!important;font-size:13px;border-bottom:1px solid #f0f0f0}
 .nav-drop a:hover{background:#E63A1E!important;color:#fff!important}
-/* HISTORY - CARDS PAIH, THUZIAK JUSTIFY CHAUH */
 .jjes-cards{padding:0}
 .jjes-card-row{padding:24px 4%}
 .text-side{max-width:1080px;margin:0 auto}
@@ -72,12 +68,10 @@ nav{background:#fff;display:flex;justify-content:center;flex-wrap:wrap;padding:0
 .timeline-item h4{font-size:13.5px;color:#0e3d6b;margin-bottom:4px}
 .timeline-item p{font-size:13px;color:#555;line-height:1.9;text-align:justify}
 .timeline-item.revived b{background:#2e9e4a}
-/* MAP */
 .map-wrap{margin:14px 0 0;width:100%;background:#fff;overflow:hidden}
 .map-frame{width:100%;height:480px;line-height:0}.map-frame iframe{width:100%;height:100%;border:0}
 .map-foot{padding:16px 4%;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;align-items:center;background:#0a2a4a;color:#fff}
 .map-foot a{background:#E63A1E;color:#fff;padding:11px 22px;font-weight:700;font-size:13px;border-radius:4px}
-/* FOOTER */
 .jjes-footer{background:#0a2a4a;color:#e8eef7}
 .jjes-footer-top{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:28px;padding:36px 4% 28px;max-width:1280px;margin:0 auto}
 .jjes-footer h3{color:#fff;font-size:15px;font-weight:700;margin-bottom:16px;padding-left:10px;border-left:4px solid #E63A1E}
@@ -94,9 +88,10 @@ html,body{font-size:13px}
 .topbar{flex-wrap:nowrap;padding:6px 4%}.topbar-left a{display:none!important}#liveTime{font-size:10px;white-space:nowrap}
 .header{flex-wrap:nowrap;gap:8px;padding:8px 3%;align-items:center}
 .logo-wrap{border:0;padding:0;gap:8px}.logo-wrap img{width:42px;height:42px}.logo-wrap h1{font-size:13px}.gold-line{font-size:9px}
-.hamburger{display:flex;order:3;padding:8px 7px}.hamburger span{width:20px;height:2.5px}
-.header-right{flex:1;order:2;align-items:stretch;padding:0;min-width:0}.header-btns{display:none!important}
-.search-box{width:100%}.search-box input{flex:1;width:auto;font-size:12px;padding:7px 8px}.search-box button{font-size:12px;padding:7px 10px}.search-results{width:100%;left:0;right:auto}
+/* MOBILE AH SEARCH TIBO */
+.header-right{display:none!important}
+.search-box{display:none!important}
+.hamburger{display:flex;padding:8px 7px}.hamburger span{width:20px;height:2.5px}
 nav{display:none;flex-direction:column}nav.open{display:flex}
 .nav-item > a{padding:11px 14px;font-size:12.5px}
 .nav-item:hover .nav-drop{display:none!important}
@@ -108,7 +103,7 @@ nav{display:none;flex-direction:column}nav.open{display:flex}
 @media(max-width:480px){
 html,body{font-size:12px}
 .logo-wrap h1{font-size:11.5px}.gold-line{font-size:8.5px}.logo-wrap img{width:38px;height:38px}
-.search-box input{font-size:11px;padding:6px 7px}.search-box button{font-size:11px;padding:6px 8px}.hamburger{padding:7px 6px}.hamburger span{width:18px}
+.hamburger{padding:7px 6px}.hamburger span{width:18px}
 .jjes-footer-top{grid-template-columns:1fr}.jjes-footer-bottom{justify-content:center;text-align:center}.map-frame{height:340px}.map-foot a{width:100%;text-align:center}
 }
 </style>
@@ -161,15 +156,6 @@ html,body{font-size:12px}
 <div class="timeline-item"><b>2014</b><h4>A Difficult Season</h4><p>Economic condition of Pangbalkawn declined. JJES faced severe challenges and had to close at the end of the session. But it remained in the hearts of the people.</p></div>
 <div class="timeline-item revived"><b>2025 - TODAY</b><h4>Reformed & Revived</h4><p>With strong requests and support from parents and well-wishers, JJES was reformed and revived. A new chapter of Brighten Up Your Future begins.</p></div>
 </div>
-</div>
-</div>
-<div class="jjes-cards">
-<div class="jjes-card-row">
-<div class="text-side">
-
-<p><strong>Jehova Jire English School</strong> is situated at a prime spot in Pangbalkawn village, 100 metres from the nearby Community Hall, Pangbalkawn, Bilkhawthlir Block, Kolasib, Mizoram - 796081. A branch of JJES, the school's foundation was laid on 10th January 2011, with the motto "Brighten Up Your Future." The school is Govt. Recognised, Co-educational English Medium School.</p><p>All subjects are taught in English, Mizo and Hindi. We also teach Music, Public Speaking and Computer. Our school campus is in a quiet place, with clean air, safe drinking water and easy wheelchair access.</p>
-
-
 </div>
 </div>
 <div class="map-wrap"><div class="map-frame"><iframe loading="lazy" src="https://www.google.com/maps?q=JehovaJireEnglishSchool+Pangbalkawn&z=16&output=embed"></iframe></div><div class="map-foot"><div style="font-size:12px;flex:1;min-width:200px;"><b>Jehova Jire English School</b><br>Pangbalkawn, Bilkhawthlir Block, Kolasib - 796081</div><a href="https://maps.app.goo.gl/QXnjQvgaNTT5x4NdA" target="_blank">🗺️ Open in Google Maps</a></div></div>
