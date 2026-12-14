@@ -38,6 +38,7 @@ nav{background:#fff;display:flex;justify-content:center;flex-wrap:wrap;gap:0;pad
 .page-head h2{font-size:28px;color:#0a2a4a;line-height:1.15;margin:8px 0 8px;text-align:justify}
 .page-head p{font-size:13.5px;line-height:1.85;color:#444;text-align:justify;max-width:900px}
 .page-head .total{display:inline-block;margin-top:12px;background:#fff3e0;color:#e65100;font-size:12px;font-weight:700;padding:8px 14px;border-radius:50px;border:1px solid #ffcc80}
+.mobile-title{display:none}
 .table-wrap{max-width:1280px;margin:0 auto;padding:20px 4% 32px;overflow-x:auto}
 table{width:100%;border-collapse:collapse;min-width:720px}
 th{background:#0a2a4a;color:#fff;padding:12px 10px;border:1px solid #ddd;font-size:12px;text-align:center}
@@ -60,14 +61,29 @@ tr:nth-child(even) td{background:#f8f8f8}
 .jjes-footer-call{display:inline-flex;background:#E63A1E;color:#fff;padding:8px 16px;border-radius:50px;font-weight:700;font-size:12px;text-decoration:none;margin-top:8px;margin-right:6px}
 .whatsapp-float{position:fixed;right:16px;bottom:66px;width:52px;height:52px;background:#25D366;display:flex;align-items:center;justify-content:center;color:#fff;font-size:28px;z-index:2000;border-radius:50%;box-shadow:0 4px 14px rgba(0,0,0,.3)}
 .back-top{position:fixed;right:16px;bottom:16px;width:38px;height:38px;background:#E63A1E;color:#fff;display:flex;align-items:center;justify-content:center;font-size:18px;z-index:2000;border-radius:50%;cursor:pointer}
+/* ===== MOBILE VIEW - MEMBER LIST CHAUH LANG ===== */
 @media(max-width:900px){
-.topbar{flex-wrap:nowrap!important;padding:6px 4%!important}.topbar-left a{display:none!important}#liveTime{font-size:10px!important;white-space:nowrap}
-.header{flex-wrap:nowrap!important;gap:8px!important;padding:8px 3%!important}.logo-wrap{border:0!important;padding:0!important;gap:8px!important}.logo-wrap img{width:42px!important;height:42px!important}.logo-wrap h1{font-size:13px!important}.gold-line{font-size:9px!important}.hamburger{display:flex!important;order:3!important}.header-right{display:none!important}
-nav{display:none;flex-direction:column}nav.open{display:flex}.nav-item > a{padding:11px 14px!important;font-size:12.5px!important}.nav-item:hover .nav-drop{display:none!important}.nav-item.open .nav-drop{display:block!important;position:static!important;box-shadow:none!important;min-width:100%!important}.nav-drop a{font-size:12px!important;padding:10px 16px 10px 28px!important}
-.page-head h2{font-size:22px!important}.cta-banner{justify-content:center;text-align:center}.jjes-footer-top{grid-template-columns:1fr 1fr}
+.topbar,.header,nav,.breadcrumb,.page-head,.cta-banner,.jjes-footer,.whatsapp-float,.back-top{display:none!important}
+.mobile-title{display:block!important;text-align:center;padding:16px 4% 4px;background:#fff}
+.mobile-title span{font-size:10px;font-weight:800;letter-spacing:1.5px;color:#E63A1E;text-transform:uppercase}
+.mobile-title h2{font-size:19px;color:#0a2a4a;line-height:1.25;margin:6px 0 2px}
+.mobile-title p{font-size:11px;color:#888}
+.table-wrap{padding:8px 4% 20px!important;overflow:visible!important}
+table{min-width:0!important;display:block!important}
+table thead{display:none!important}
+table tbody{display:block!important}
+table tr{display:flex!important;gap:12px!important;align-items:flex-start!important;padding:12px 0!important;border-bottom:1px solid #eee!important;background:#fff!important}
+table tr td{border:0!important;padding:0!important;text-align:left!important;background:transparent!important}
+table tr td:first-child{flex:0 0 60px!important}
+table tr td.name{flex:1!important}
+table tr td:nth-child(3),table tr td:nth-child(4),table tr td:nth-child(5){display:none!important}
+.photo{width:60px!important;height:75px!important;margin:0!important}
+td.name{font-size:13.5px!important;line-height:1.4!important}
+td.name small{display:block!important;font-size:11.5px!important;color:#666!important;font-weight:500!important;margin-top:3px!important;line-height:1.5!important}
 }
 @media(max-width:480px){
-.logo-wrap h1{font-size:11.5px!important}.gold-line{font-size:8.5px!important}.logo-wrap img{width:38px!important;height:38px!important}.jjes-footer-top{grid-template-columns:1fr}.jjes-footer-bottom{justify-content:center;text-align:center}
+.mobile-title h2{font-size:17px!important}
+.logo-wrap h1{font-size:11.5px!important}.gold-line{font-size:8.5px!important}.logo-wrap img{width:38px!important;height:38px!important}
 }
 </style>
 </head>
@@ -103,22 +119,26 @@ nav{display:none;flex-direction:column}nav.open{display:flex}.nav-item > a{paddi
   <span>MANAGING BOARD COMMITTEE</span>
   <h2>Jehova Jire English School, Pangbalkawn</h2>
   <p>The Managing Board Committee that continued the growth, discipline and development of JJES Pangbalkawn in 2013-2014.</p>
-  <span class="total">👥 Total: 10 Members • Year 2013 - 2014</span>
 </div>
+
+<!-- MOBILE CHAUH AH LANG -->
+<div class="mobile-title"><span>MANAGING BOARD • 2013 - 2014</span><h2>Jehova Jire English School, Pangbalkawn</h2><p>10 Members</p></div>
 
 <div class="table-wrap">
 <table>
-<tr><th>PHOTO</th><th>NAME</th><th>DESIGNATION</th><th>QUALIFICATION / SKILL</th><th>DURATION</th></tr>
-<tr><td><img src="vanlalnghaka.jpg" class="photo" alt="Sir Vanlalnghaka"></td><td class="name">SIR VANLALNGHAKA</td><td>Chairman</td><td>N/A</td><td>2013 - 2014</td></tr>
-<tr><td><img src="sonkhopau.jpg" class="photo" alt="Mr. H. Sonkhopau"></td><td class="name">MR. H. SONKHOPAU</td><td>Secretary / Head Teacher</td><td>B.A. (Pol. Sc.)</td><td>2013 - 2014</td></tr>
-<tr><td><img src="lalchhanhimi.jpg" class="photo" alt="Madam Lalchhanhimi Changsan"></td><td class="name">MADAM LALCHHANHIMI CHANGSAN</td><td>Member / School Representative</td><td>H.S.S.L.C.</td><td>2013 - 2014</td></tr>
-<tr><td><img src="vanlalthangzela.jpg" class="photo" alt="Sir Vanlalthangzela"></td><td class="name">SIR VANLALTHANGZELA</td><td>Member</td><td>Secondary</td><td>2013 - 2014</td></tr>
-<tr><td><img src="thakimi.jpg" class="photo" alt="Madam CV. Lalthakimi"></td><td class="name">MADAM CV. LALTHAKIMI</td><td>Member</td><td>B.Sc. (Chem.)</td><td>2013 - 2014</td></tr>
-<tr><td><img src="jonathan.jpg" class="photo" alt="Sir Jonathan"></td><td class="name">SIR JONATHAN</td><td>Member</td><td>B.A.</td><td>2013 - 2014</td></tr>
-<tr><td><img src="lalthlamuana.jpg" class="photo" alt="Sir Lalthlamuana"></td><td class="name">SIR LALTHLAMUANA</td><td>Member</td><td>P.U. (Com.)</td><td>2013 - 2014</td></tr>
-<tr><td><img src="lalhunmawia.jpg" class="photo" alt="Sir Lalhummawia"></td><td class="name">SIR LALHUNMAWIA</td><td>Member</td><td>Secondary</td><td>2013 - 2014</td></tr>
-<tr><td><img src="s-manga.jpg" class="photo" alt="Sir S. Manga"></td><td class="name">SIR S. MANGA</td><td>Member / School Staff</td><td>Secondary</td><td>2013 - 2014</td></tr>
-<tr><td><img src="lalhriatpuia.jpg" class="photo" alt="Sir Lalhriatpuia"></td><td class="name">SIR LALHRIATPUIA</td><td>Member</td><td>Secondary</td><td>2013 - 2014</td></tr>
+<thead><tr><th>PHOTO</th><th>NAME</th><th>DESIGNATION</th><th>QUALIFICATION / SKILL</th><th>DURATION</th></tr></thead>
+<tbody>
+<tr><td><img src="vanlalnghaka.jpg" class="photo" alt="Sir Vanlalnghaka"></td><td class="name">SIR VANLALNGHAKA<small> [Chairman • N/A]</small></td><td>Chairman</td><td>N/A</td><td>2013 - 2014</td></tr>
+<tr><td><img src="sonkhopau.jpg" class="photo" alt="Mr. H. Sonkhopau"></td><td class="name">MR. H. SONKHOPAU<small> [Secretary / Head Teacher • B.A. (Pol. Sc.)]</small></td><td>Secretary / Head Teacher</td><td>B.A. (Pol. Sc.)</td><td>2013 - 2014</td></tr>
+<tr><td><img src="lalchhanhimi.jpg" class="photo" alt="Madam Lalchhanhimi Changsan"></td><td class="name">MADAM LALCHHANHIMI CHANGSAN<small> [Member / School Representative • H.S.S.L.C.]</small></td><td>Member / School Representative</td><td>H.S.S.L.C.</td><td>2013 - 2014</td></tr>
+<tr><td><img src="vanlalthangzela.jpg" class="photo" alt="Sir Vanlalthangzela"></td><td class="name">SIR VANLALTHANGZELA<small> [Member • Secondary]</small></td><td>Member</td><td>Secondary</td><td>2013 - 2014</td></tr>
+<tr><td><img src="thakimi.jpg" class="photo" alt="Madam CV. Lalthakimi"></td><td class="name">MADAM CV. LALTHAKIMI<small> [Member • B.Sc. (Chem.)]</small></td><td>Member</td><td>B.Sc. (Chem.)</td><td>2013 - 2014</td></tr>
+<tr><td><img src="jonathan.jpg" class="photo" alt="Sir Jonathan"></td><td class="name">SIR JONATHAN<small> [Member • B.A.]</small></td><td>Member</td><td>B.A.</td><td>2013 - 2014</td></tr>
+<tr><td><img src="lalthlamuana.jpg" class="photo" alt="Sir Lalthlamuana"></td><td class="name">SIR LALTHLAMUANA<small> [Member • P.U. (Com.)]</small></td><td>Member</td><td>P.U. (Com.)</td><td>2013 - 2014</td></tr>
+<tr><td><img src="lalhunmawia.jpg" class="photo" alt="Sir Lalhummawia"></td><td class="name">SIR LALHUNMAWIA<small> [Member • Secondary]</small></td><td>Member</td><td>Secondary</td><td>2013 - 2014</td></tr>
+<tr><td><img src="s-manga.jpg" class="photo" alt="Sir S. Manga"></td><td class="name">SIR S. MANGA<small> [Member / School Staff • Secondary]</small></td><td>Member / School Staff</td><td>Secondary</td><td>2013 - 2014</td></tr>
+<tr><td><img src="lalhriatpuia.jpg" class="photo" alt="Sir Lalhriatpuia"></td><td class="name">SIR LALHRIATPUIA<small> [Member • Secondary]</small></td><td>Member</td><td>Secondary</td><td>2013 - 2014</td></tr>
+</tbody>
 </table>
 </div>
 
@@ -129,7 +149,7 @@ nav{display:none;flex-direction:column}nav.open{display:flex}.nav-item > a{paddi
 <div class="back-top" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</div>
 <script>
 function toggleMenu(){var nav=document.getElementById('mainNav');var btn=document.getElementById('hamburgerBtn');nav.classList.toggle('open');btn.classList.toggle('active');document.querySelectorAll('.nav-item > a').forEach(function(a){a.onclick=function(e){if(window.innerWidth<=900 && a.parentElement.querySelector('.nav-drop')){e.preventDefault();a.parentElement.classList.toggle('open');}};});}
-function updateTime(){try{var now=new Date();var str=now.toLocaleString('en-IN',{timeZone:'Asia/Kolkata',weekday:'short',day:'2-digit',month:'short',year:'numeric',hour:'2-digit',minute:'2-digit',second:'2-digit',hour12:true});var el=document.getElementById('liveTime');if(el)el.innerText='⏰ '+str+' IST';}catch(e){}}
+function updateTime(){try{var now=new Date();var str=now.toLocaleString('en-IN',{timeZone:'Asia/Kolkata',weekday:'short',day:'2-digit',month:'short',year:'numeric',hour:'2-digit',minute:'2-digit',second:'2-digit',hour12:true});var el=document.getElementById('liveTime');if(el)el.innerText=' '+str+' IST';}catch(e){}}
 setInterval(updateTime,1000);updateTime();
 function doSearch(){var q=document.getElementById('siteSearch').value.toLowerCase();var box=document.getElementById('searchResults');if(!q){box.style.display='none';return;}var pages=[['Managing Board 2011-2012','managing1.html'],['Managing Board 2013-2014','managing2.html'],['Managing Board 2025-2026','managing3.html'],['Managing Board','administration-management.html'],['Contact Us','contact.html']];var html='';pages.forEach(function(p){if(p[0].toLowerCase().indexOf(q)>-1)html+='<a href="'+p[1]+'"><b>'+p[0]+'</b>Open page →</a>';});box.innerHTML=html||'<a>Nothing found</a>';box.style.display='block';}
 document.addEventListener('click',function(e){var box=document.getElementById('searchResults');if(box && !e.target.closest('.search-box'))box.style.display='none';});
