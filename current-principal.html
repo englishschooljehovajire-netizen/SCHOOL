@@ -33,35 +33,40 @@ nav{background:#fff;display:flex;justify-content:center;flex-wrap:wrap;gap:0;pad
 .nav-item{position:relative}.nav-item > a{color:#222;padding:14px 13px;font-size:13.5px;font-weight:600;white-space:nowrap;display:block}.nav-item > a:hover,.nav-item:hover > a{color:#E63A1E!important}.nav-item > a.active{color:#E63A1E}
 .nav-drop{display:none;position:absolute;top:100%;left:0;min-width:260px;background:#fff;box-shadow:0 10px 30px rgba(0,0,0,.15);z-index:9999;text-align:left}.nav-item:hover .nav-drop{display:block}.nav-drop a{display:block;padding:11px 16px;color:#333!important;font-size:13px;border-bottom:1px solid #f0f0f0}.nav-drop a:hover{background:#E63A1E!important;color:#fff!important;padding-left:22px}
 .breadcrumb{width:100%;background:#f8f8f8;padding:10px 4%;font-size:12px;color:#666;border-bottom:1px solid #eee}.breadcrumb b{color:#E63A1E}.breadcrumb a{color:#666}
-.landscape{width:100%;padding:32px 4%;display:flex;gap:32px;align-items:center;max-width:1280px;margin:0 auto}
+/* PASSPORT PHOTO - HMING SIR AH TEREUH TE */
+.landscape{width:100%;padding:32px 4%;display:flex;gap:24px;align-items:flex-start;max-width:1280px;margin:0 auto}
 .landscape:nth-child(even){background:#f8f8f8}
-.landscape.reverse{flex-direction:row-reverse}
-.landscape-left{flex:1.2;min-width:0}.landscape-right{flex:0.8;min-width:0}.landscape-right img{width:100%;height:320px;object-fit:cover;border-radius:8px}
+.landscape-left{flex:1;min-width:0}
 .landscape-label{font-size:11px;font-weight:800;letter-spacing:1.5px;color:#E63A1E;text-transform:uppercase}
-.landscape h2{font-size:28px;color:#0a2a4a;line-height:1.15;margin:8px 0 12px}
+.landscape h2{font-size:28px;color:#0a2a4a;line-height:1.15;margin:8px 0 12px;text-align:justify}
 .landscape p{font-size:13.5px;line-height:1.85;color:#444;text-align:justify;margin-bottom:10px}
+.passport-wrap{flex:0 0 140px;text-align:center}
+.passport-wrap img{width:140px;height:175px;object-fit:cover;border-radius:6px;border:2px solid #E63A1E;margin:0 auto}
+.passport-wrap b{font-size:12px;color:#0a2a4a;display:block;margin-top:8px;line-height:1.4}
+.passport-wrap span{font-size:11px;color:#666;display:block;margin-top:2px}
+/* HNUAI ZAWK - THLALAK AWM LO, THUZIAK CHAUH, JUSTIFY */
+.full-text{width:100%;padding:32px 4%;max-width:1280px;margin:0 auto;background:#f8f8f8}
+.full-text h2{font-size:26px;color:#0a2a4a;line-height:1.15;margin:8px 0 12px;text-align:justify}
+.full-text p{font-size:13.5px;line-height:1.85;color:#444;text-align:justify;margin-bottom:10px}
 .pill-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
 .pill-row span{background:#fff;border:1px solid #e5e9f0;padding:8px 14px;border-radius:50px;font-size:12px;font-weight:600;color:#0a2a4a}
-.principal-name-under{margin-top:12px;text-align:center}
-.principal-name-under b{font-size:15px;color:#0a2a4a;display:block}
-.principal-name-under span{font-size:12px;color:#666}
 .list-strip{max-width:1280px;margin:0 auto;padding:36px 4%}
-.list-strip h2{font-size:26px;color:#0a2a4a;margin-bottom:6px}
-.list-strip > p{font-size:13px;line-height:1.7;color:#555;margin-bottom:20px}
+.list-strip h2{font-size:26px;color:#0a2a4a;margin-bottom:6px;text-align:justify}
+.list-strip > p{font-size:13px;line-height:1.7;color:#555;margin-bottom:20px;text-align:justify}
 .list-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 32px}
 .list-row{display:flex;gap:14px;padding:16px 0;border-bottom:1px solid #eee;align-items:flex-start}
 .list-num{width:36px;height:36px;min-width:36px;border-radius:50%;background:#0a2a4a;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:14px}
-.list-row h4{font-size:13.5px;color:#0a2a4a;margin-bottom:4px}
-.list-row p{font-size:12.5px;line-height:1.7;color:#555}
+.list-row h4{font-size:13.5px;color:#0a2a4a;margin-bottom:4px;text-align:justify}
+.list-row p{font-size:12.5px;line-height:1.7;color:#555;text-align:justify}
 .cta-banner{background:#E63A1E;padding:32px 4%;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;max-width:1280px;margin:0 auto 20px;border-radius:8px}
-.cta-banner h3{color:#fff;font-size:20px;font-family:'Playfair Display',serif}
-.cta-banner p{color:#fff;font-size:13px;opacity:.9;margin-top:4px}
+.cta-banner h3{color:#fff;font-size:20px;font-family:'Playfair Display',serif;text-align:justify}
+.cta-banner p{color:#fff;font-size:13px;opacity:.9;margin-top:4px;text-align:justify}
 .cta-banner a{background:#fff;color:#0a2a4a;font-weight:700;font-size:13px;padding:11px 22px;border-radius:4px}
 .cta-banner a.outline{background:transparent;color:#fff;border:1px solid #fff}
 .jjes-footer{background:#0a2a4a;color:#e8eef7}
 .jjes-footer-top{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:28px;padding:36px 4% 28px;max-width:1280px;margin:0 auto}
 .jjes-footer h3{color:#fff;font-size:15px;font-weight:700;margin-bottom:16px;padding-left:10px;border-left:4px solid #E63A1E;font-family:'Poppins',sans-serif}
-.jjes-footer-contact p{font-size:13px;line-height:1.9;color:#d6e0ec}
+.jjes-footer-contact p{font-size:13px;line-height:1.9;color:#d6e0ec;text-align:justify}
 .jjes-footer-social{display:flex;gap:8px;margin-top:14px}.jjes-footer-social a{width:32px;height:32px;border:1px solid #E63A1E;display:flex;align-items:center;justify-content:center;color:#fff;font-size:14px;border-radius:50%}.jjes-footer-social a:hover{background:#E63A1E}
 .jjes-footer ul{list-style:none}.jjes-footer ul li{margin:8px 0}.jjes-footer ul li a{color:#d6e0ec;font-size:12px}.jjes-footer ul li a::before{content:"› ";color:#E63A1E;font-weight:800}
 .jjes-footer-bottom{padding:14px 4%;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;max-width:1280px;margin:0 auto;font-size:12.5px;color:#b7c5d6;background:#071f38}
@@ -72,11 +77,13 @@ nav{background:#fff;display:flex;justify-content:center;flex-wrap:wrap;gap:0;pad
 .topbar{flex-wrap:nowrap!important;padding:6px 4%!important}.topbar-left a{display:none!important}#liveTime{font-size:10px!important;white-space:nowrap}
 .header{flex-wrap:nowrap!important;gap:8px!important;padding:8px 3%!important}.logo-wrap{border:0!important;padding:0!important;gap:8px!important}.logo-wrap img{width:42px!important;height:42px!important}.logo-wrap h1{font-size:13px!important}.gold-line{font-size:9px!important}.hamburger{display:flex!important;order:3!important}.header-right{display:none!important}
 nav{display:none;flex-direction:column}nav.open{display:flex}.nav-item > a{padding:11px 14px!important;font-size:12.5px!important}.nav-item:hover .nav-drop{display:none!important}.nav-item.open .nav-drop{display:block!important;position:static!important;box-shadow:none!important;min-width:100%!important}.nav-drop a{font-size:12px!important;padding:10px 16px 10px 28px!important}
-.landscape{flex-direction:column;padding:24px 4%;gap:16px}.landscape.reverse{flex-direction:column}.landscape-right img{height:300px}.landscape h2{font-size:22px!important}
+.landscape{flex-direction:column;padding:24px 4%;gap:16px}.landscape h2{font-size:22px!important}
+.passport-wrap{flex:none;margin:0 auto}
 .list-grid{grid-template-columns:1fr}.cta-banner{justify-content:center;text-align:center}.jjes-footer-top{grid-template-columns:1fr 1fr}
 }
 @media(max-width:480px){
 .logo-wrap h1{font-size:11.5px!important}.gold-line{font-size:8.5px!important}.logo-wrap img{width:38px!important;height:38px!important}.jjes-footer-top{grid-template-columns:1fr}.jjes-footer-bottom{justify-content:center;text-align:center}
+.passport-wrap img{width:120px;height:150px}
 }
 </style>
 </head>
@@ -106,33 +113,29 @@ nav{display:none;flex-direction:column}nav.open{display:flex}.nav-item > a{paddi
   <div class="nav-item"><a href="notification.html">NOTICE</a></div>
 </nav>
 
-<div class="breadcrumb"><a href="index.html">Home</a> / <a href="principals.html">Tribute to Our Principals</a> / <b>Current Principal</b></div>
 
-<!-- CURRENT PRINCIPAL - LANDSCAPE, NO CARDS, NO HERO -->
+<!-- 1. PASSPORT PHOTO - HMING SIR AH TEREUH TE, JUSTIFY -->
 <section class="landscape">
+  <div class="passport-wrap"><img src="timothy.jpg" alt="Mr. Timothy Ngente"><span>Principal • 2025 - Present</span></div>
   <div class="landscape-left">
     <span class="landscape-label">CURRENT PRINCIPAL • 2025 - PRESENT</span>
-    <h2>Mr. Timothy<br>Vanlaltluanga Ngente</h2>
-    <p><strong>Mr. Timothy</strong> is the eldest son of our School Founder, Mr. Laltlanthanga Ngente. He is the backbone and the driving force behind the successful management and steady growth of JJES, Pangbalkawn.</p>
+    <h2>Mr. Timothy Vanlaltluanga Ngente</h2>
+    <p>The eldest son of our School Founder, Mr. Laltlanthanga Ngente. He is the backbone and the driving force behind the successful management and steady growth of JJES, Pangbalkawn.</p>
     <p>A man with a profound passion for learning, he holds <strong>B.C.A. in Programming &amp; System.</strong></p>
     <div class="pill-row"><span>🎓 BCA - Programming &amp; System</span><span>📊 Tally Expert</span><span>🏫 School Administration</span></div>
   </div>
-  <div class="landscape-right"><img src="timothy.jpg" alt="Mr. Timothy Ngente"><div class="principal-name-under"><b>Mr. Timothy Vanlaltluanga Ngente</b><span>Principal, JJES Pangbalkawn • 2025 - Present</span></div></div>
 </section>
 
-<!-- SKILLS -->
-<section class="landscape reverse">
-  <div class="landscape-left">
-    <span class="landscape-label">MULTI-SKILLED LEADER</span>
-    <h2>Technology, Music<br>&amp; Lifelong Learning</h2>
-    <p>Beyond his degree, he is a multi-skilled professional. He is a certified <strong>Tally Expert,</strong> well-versed in <strong>School Administration and Management, Cyber Security, AI Teacher Skills,</strong> <strong>Intermediate in Music (Tonic Sol-fa &amp; Staff Notation)</strong> and 15 Skill certificate.</p>
-    <p>He is a lifelong learner who constantly strives to acquire new knowledge and skills. Apart from the degrees and certificates mentioned above, he possesses many other professional qualifications that make him a versatile leader.</p>
-    <p>With his unique blend of technical expertise, administrative acumen, and artistic talent, he has brought modern and innovative methods into our school system. His vision is to <strong>provide quality education combined with technology and moral values.</strong> Under his able leadership, JJES continues to march forward towards excellence.</p>
-  </div>
-  <div class="landscape-right"><img src="timothy-large.jpg" alt="Mr. Timothy Ngente"></div>
+<!-- 2. HNUAI ZAWK - THLALAK PAIH, THUZIAK CHAUH, JUSTIFY -->
+<section class="full-text">
+  <span class="landscape-label">MULTI-SKILLED LEADER</span>
+  <h2>Technology, Music &amp; Lifelong Learning</h2>
+  <p>Beyond his degree, he is a multi-skilled professional. He is a certified <strong>Tally Expert,</strong> well-versed in <strong>School Administration and Management, Cyber Security, AI Teacher Skills,</strong> <strong>Intermediate in Music (Tonic Sol-fa &amp; Staff Notation)</strong> and 15 Skill certificate.</p>
+  <p>He is a lifelong learner who constantly strives to acquire new knowledge and skills. Apart from the degrees and certificates mentioned above, he possesses many other professional qualifications that make him a versatile leader.</p>
+  <p>With his unique blend of technical expertise, administrative acumen, and artistic talent, he has brought modern and innovative methods into our school system. His vision is to <strong>provide quality education combined with technology and moral values.</strong> Under his able leadership, JJES continues to march forward towards excellence.</p>
 </section>
 
-<!-- QUALIFICATIONS LIST -->
+<!-- QUALIFICATIONS LIST - JUSTIFY -->
 <section class="list-strip">
   <h2>Qualifications &amp; Expertise</h2>
   <p>What makes our Principal a versatile and modern leader.</p>
