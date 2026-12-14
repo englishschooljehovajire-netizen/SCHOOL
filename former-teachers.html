@@ -35,44 +35,55 @@ nav{background:#fff;display:flex;justify-content:center;flex-wrap:wrap;gap:0;pad
 .breadcrumb{width:100%;background:#f8f8f8;padding:10px 4%;font-size:12px;color:#666;border-bottom:1px solid #eee}.breadcrumb b{color:#E63A1E}.breadcrumb a{color:#666}
 .page-head{max-width:1280px;margin:0 auto;padding:32px 4% 10px}
 .page-head span{font-size:11px;font-weight:800;letter-spacing:1.5px;color:#E63A1E;text-transform:uppercase}
-.page-head h2{font-size:28px;color:#0a2a4a;line-height:1.15;margin:8px 0 8px}
+.page-head h2{font-size:28px;color:#0a2a4a;line-height:1.15;margin:8px 0 8px;text-align:justify}
 .page-head p{font-size:13.5px;line-height:1.85;color:#444;text-align:justify;max-width:900px}
+.page-head .total{display:inline-block;margin-top:12px;background:#fff3e0;color:#e65100;font-size:12px;font-weight:700;padding:8px 14px;border-radius:50px;border:1px solid #ffcc80}
+.mobile-title{display:none}
 .teachers-list{max-width:1280px;margin:0 auto;padding:20px 4% 32px;display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
 .teacher{border-bottom:1px solid #eee;padding:16px 8px;text-align:center}
 .teacher img{width:90px;height:90px;border-radius:50%;object-fit:cover;margin:0 auto 10px;border:2px solid #E63A1E}
-.teacher h4{font-size:13px;color:#0a2a4a;font-weight:700;line-height:1.4;margin-bottom:4px}
-.teacher p{font-size:12px;color:#666;line-height:1.5;margin:2px 0}
+.teacher h4{font-size:13px;color:#0a2a4a;font-weight:700;line-height:1.4;margin-bottom:4px;text-align:center}
+.teacher p{font-size:12px;color:#666;line-height:1.5;margin:2px 0;text-align:center}
 .teacher p:first-of-type{color:#E63A1E;font-weight:600}
 .cta-banner{background:#E63A1E;padding:32px 4%;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;max-width:1280px;margin:0 auto 20px;border-radius:8px}
-.cta-banner h3{color:#fff;font-size:20px;font-family:'Playfair Display',serif}
-.cta-banner p{color:#fff;font-size:13px;opacity:.9;margin-top:4px}
+.cta-banner h3{color:#fff;font-size:20px;font-family:'Playfair Display',serif;text-align:justify}
+.cta-banner p{color:#fff;font-size:13px;opacity:.9;margin-top:4px;text-align:justify}
 .cta-banner a{background:#fff;color:#0a2a4a;font-weight:700;font-size:13px;padding:11px 22px;border-radius:4px}
 .cta-banner a.outline{background:transparent;color:#fff;border:1px solid #fff}
 .jjes-footer{background:#0a2a4a;color:#e8eef7}
 .jjes-footer-top{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:28px;padding:36px 4% 28px;max-width:1280px;margin:0 auto}
 .jjes-footer h3{color:#fff;font-size:15px;font-weight:700;margin-bottom:16px;padding-left:10px;border-left:4px solid #E63A1E;font-family:'Poppins',sans-serif}
-.jjes-footer-contact p{font-size:13px;line-height:1.9;color:#d6e0ec}
+.jjes-footer-contact p{font-size:13px;line-height:1.9;color:#d6e0ec;text-align:justify}
 .jjes-footer-social{display:flex;gap:8px;margin-top:14px}.jjes-footer-social a{width:32px;height:32px;border:1px solid #E63A1E;display:flex;align-items:center;justify-content:center;color:#fff;font-size:14px;border-radius:50%}.jjes-footer-social a:hover{background:#E63A1E}
 .jjes-footer ul{list-style:none}.jjes-footer ul li{margin:8px 0}.jjes-footer ul li a{color:#d6e0ec;font-size:12px}.jjes-footer ul li a::before{content:"› ";color:#E63A1E;font-weight:800}
 .jjes-footer-bottom{padding:14px 4%;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;max-width:1280px;margin:0 auto;font-size:12.5px;color:#b7c5d6;background:#071f38}
 .jjes-footer-call{display:inline-flex;background:#E63A1E;color:#fff;padding:8px 16px;border-radius:50px;font-weight:700;font-size:12px;text-decoration:none;margin-top:8px;margin-right:6px}
 .whatsapp-float{position:fixed;right:16px;bottom:66px;width:52px;height:52px;background:#25D366;display:flex;align-items:center;justify-content:center;color:#fff;font-size:28px;z-index:2000;border-radius:50%;box-shadow:0 4px 14px rgba(0,0,0,.3)}
 .back-top{position:fixed;right:16px;bottom:16px;width:38px;height:38px;background:#E63A1E;color:#fff;display:flex;align-items:center;justify-content:center;font-size:18px;z-index:2000;border-radius:50%;cursor:pointer}
+/* ===== MOBILE VIEW - MEMBER LIST CHAUH LANG (managing ami ang) ===== */
 @media(max-width:900px){
-.topbar{flex-wrap:nowrap!important;padding:6px 4%!important}.topbar-left a{display:none!important}#liveTime{font-size:10px!important;white-space:nowrap}
-.header{flex-wrap:nowrap!important;gap:8px!important;padding:8px 3%!important}.logo-wrap{border:0!important;padding:0!important;gap:8px!important}.logo-wrap img{width:42px!important;height:42px!important}.logo-wrap h1{font-size:13px!important}.gold-line{font-size:9px!important}.hamburger{display:flex!important;order:3!important}.header-right{display:none!important}
-nav{display:none;flex-direction:column}nav.open{display:flex}.nav-item > a{padding:11px 14px!important;font-size:12.5px!important}.nav-item:hover .nav-drop{display:none!important}.nav-item.open .nav-drop{display:block!important;position:static!important;box-shadow:none!important;min-width:100%!important}.nav-drop a{font-size:12px!important;padding:10px 16px 10px 28px!important}
-.teachers-list{grid-template-columns:1fr 1fr}.page-head h2{font-size:22px!important}.cta-banner{justify-content:center;text-align:center}.jjes-footer-top{grid-template-columns:1fr 1fr}
+.topbar,.header,nav,.breadcrumb,.page-head,.cta-banner,.jjes-footer,.whatsapp-float,.back-top{display:none!important}
+.mobile-title{display:block!important;text-align:center;padding:16px 4% 4px;background:#fff}
+.mobile-title span{font-size:10px;font-weight:800;letter-spacing:1.5px;color:#E63A1E;text-transform:uppercase}
+.mobile-title h2{font-size:19px;color:#0a2a4a;line-height:1.25;margin:6px 0 2px}
+.mobile-title p{font-size:11px;color:#888}
+.teachers-list{grid-template-columns:1fr!important;padding:8px 4% 20px!important;gap:0!important}
+.teacher{display:flex!important;gap:12px!important;align-items:flex-start!important;padding:12px 0!important;text-align:left!important;border-bottom:1px solid #eee!important}
+.teacher img{width:60px!important;height:75px!important;min-width:60px!important;border-radius:4px!important;margin:0!important}
+.teacher .info{flex:1!important;text-align:left!important}
+.teacher h4{font-size:13.5px!important;text-align:left!important;margin-bottom:3px!important}
+.teacher p{font-size:11.5px!important;text-align:left!important;margin:1px 0!important}
 }
 @media(max-width:480px){
-.logo-wrap h1{font-size:11.5px!important}.gold-line{font-size:8.5px!important}.logo-wrap img{width:38px!important;height:38px!important}.teachers-list{grid-template-columns:1fr}.jjes-footer-top{grid-template-columns:1fr}.jjes-footer-bottom{justify-content:center;text-align:center}
+.mobile-title h2{font-size:17px!important}
+.logo-wrap h1{font-size:11.5px!important}.gold-line{font-size:8.5px!important}.logo-wrap img{width:38px!important;height:38px!important}
 }
 </style>
 </head>
 <body>
 <div class="topbar">
   <div class="topbar-left"><a href="mailto:info@pbkjjes.online">✉️ info@pbkjjes.online</a><a href="tel:+919612356076">📞 +91 96123 56076</a><span id="liveTime" style="color:#fff;font-weight:600">Loading...</span></div>
-  <div class="topbar-social"><a href="https://facebook.com/@pbkjjes"><i class="fab fa-facebook-f"></i></a><a href="#"><i class="fab fa-google"></i></a><a href="https://youtube.com/@pbkjjes"><i class="fab fa-twitter"></i></a><a href="https://instagram.com/pbkjjes"><i class="fab fa-instagram"></i></a></div>
+ <div class="topbar-social"><a href="https://facebook.com/@pbkjjes"><i class="fab fa-facebook-f"></i></a><a href="#"><i class="fab fa-google"></i></a><a href="https://youtube.com/@pbkjjes"><i class="fab fa-twitter"></i></a><a href="https://instagram.com/pbkjjes"><i class="fab fa-instagram"></i></a></div>
 </div>
 <div class="header">
   <div class="logo-wrap"><img src="logo.jpg" alt="JJES Logo"><div><h1>JEHOVA JIRE <span>ENGLISH SCHOOL</span></h1><p class="gold-line">Govt. Recognised | Pangbalkawn, Kolasib - 796081</p></div></div>
@@ -95,7 +106,7 @@ nav{display:none;flex-direction:column}nav.open{display:flex}.nav-item > a{paddi
   <div class="nav-item"><a href="notification.html">NOTICE</a></div>
 </nav>
 
-
+<div class="breadcrumb"><a href="index.html">Home</a> / <a href="teachers.html">Tribute to Our Teachers</a> / <b>Former Teachers</b></div>
 
 <div class="page-head">
   <span>OUR FORMER FACULTY</span>
@@ -103,25 +114,28 @@ nav{display:none;flex-direction:column}nav.open{display:flex}.nav-item > a{paddi
   <p>We honour our Former Teachers with gratitude. Their love, sacrifice and dedication built JJES Pangbalkawn. Their legacy lives on through every student they nurtured.</p>
 </div>
 
+<!-- MOBILE CHAUH AH LANG -->
+<div class="mobile-title"><span>OUR FORMER FACULTY</span><h2>Jehova Jire English School, Pangbalkawn</h2><p>18 Former Teachers</p></div>
+
 <div class="teachers-list">
-  <div class="teacher"><img src="letminthanga.jpg" alt="Mr. Letminthang Guite"><h4>Mr. Letminthang Guite</h4><p>Vice Principal / Teacher</p><p>H.S.S.L.C. / Professional Experience</p></div>
-  <div class="teacher"><img src="lalchhanhimi.jpg" alt="Mrs. Lalchhanhimi Changsan"><h4>Mrs. Lalchhanhimi Changsan</h4><p>General Teacher</p><p>H.S.S.L.C.</p></div>
-  <div class="teacher"><img src="nancy.jpg" alt="Ms. Nancy Hmingthansangi"><h4>Ms. Nancy Hmingthansangi</h4><p>General Teacher</p><p>H.S.S.L.C.</p></div>
-  <div class="teacher"><img src="lalthanpuii.jpg" alt="Ms. H. Lalthanpuii"><h4>Ms. H. Lalthanpuii</h4><p>General Teacher</p><p>B.A. (General)</p></div>
-  <div class="teacher"><img src="zoramsanga.jpg" alt="Mr. H. Zoramsanga"><h4>Mr. H. Zoramsanga</h4><p>General Teacher</p><p>B.A. (General)</p></div>
-  <div class="teacher"><img src="lalremsanga.jpg" alt="Mr. Lalremsanga"><h4>Mr. Lalremsanga</h4><p>General Teacher</p><p>H.S.S.L.C.</p></div>
-  <div class="teacher"><img src="lalhumhim.jpg" alt="Mr. Lalhumhim Pakhuongte"><h4>Mr. Lalhumhim Pakhuongte</h4><p>General Teacher</p><p>H.S.S.L.C.</p></div>
-  <div class="teacher"><img src="prasenjit.jpg" alt="Mr. Prasenjit Apeto"><h4>Mr. Prasenjit Apeto</h4><p>General Teacher</p><p>H.S.S.L.C.</p></div>
-  <div class="teacher"><img src="zarzoliana.jpg" alt="Mr. Zarzoliana"><h4>Mr. Zarzoliana</h4><p>General Teacher</p><p>H.S.S.L.C. / D.El.Ed / D.C.A.</p></div>
-  <div class="teacher"><img src="ruthy1.jpg" alt="Ms. Ruthi Lalramluahpuii"><h4>Ms. Ruthi Lalramluahpuii</h4><p>General Teacher</p><p>B.A. (General) / D.C.A.</p></div>
-  <div class="teacher"><img src="robert-keivom.jpg" alt="Mr. Robert C. Keivom"><h4>Mr. Robert C. Keivom</h4><p>General Teacher</p><p>H.S.S.L.C. / D.C.A.</p></div>
-  <div class="teacher"><img src="laltluongzo.jpg" alt="Mrs. Laltluongzo Vankal"><h4>Mrs. Laltluongzo Vankal</h4><p>Child Care</p><p>H.S.S.L.C.</p></div>
-  <div class="teacher"><img src="lalawmpuii.jpg" alt="Ms. Lalawmpuii"><h4>Ms. Lalawmpuii</h4><p>General Teacher</p><p>H.S.S.L.C.</p></div>
-  <div class="teacher"><img src="docy.jpg" alt="Ms. Docy Vanlaleni"><h4>Ms. Docy Vanlaleni</h4><p>Child Care</p><p>Secondary</p></div>
-  <div class="teacher"><img src="horen.jpg" alt="Mr. MSB. Horen"><h4>Mr. MSB. Horen</h4><p>General Teacher</p><p>B.A. (Eco.) / D.El.Ed</p></div>
-  <div class="teacher"><img src="lalnunsang.jpg" alt="Mr. Lalnunsang Keivom"><h4>Mr. Lalnunsang Keivom</h4><p>General Teacher</p><p>H.S.S.L.C. / D.El.Ed</p></div>
-  <div class="teacher"><img src="vanlaltlani.jpg" alt="Ms. Vanlaltlani"><h4>Ms. Vanlaltlani</h4><p>Child Care</p><p>Secondary</p></div>
-  <div class="teacher"><img src="kimneihsang.jpg" alt="Ms. Kimneihsang"><h4>Ms. Kimneihsang</h4><p>Sub-Teacher</p><p>H.S.S.L.C.</p></div>
+  <div class="teacher"><img src="letminthanga.jpg" alt="Mr. Letminthang Guite"><div class="info"><h4>Mr. Letminthang Guite</h4><p>Vice Principal / Teacher</p><p>H.S.S.L.C. / Professional Experience</p></div></div>
+  <div class="teacher"><img src="lalchhanhimi.jpg" alt="Mrs. Lalchhanhimi Changsan"><div class="info"><h4>Mrs. Lalchhanhimi Changsan</h4><p>General Teacher</p><p>H.S.S.L.C.</p></div></div>
+  <div class="teacher"><img src="nancy.jpg" alt="Ms. Nancy Hmingthansangi"><div class="info"><h4>Ms. Nancy Hmingthansangi</h4><p>General Teacher</p><p>H.S.S.L.C.</p></div></div>
+  <div class="teacher"><img src="lalthanpuii.jpg" alt="Ms. H. Lalthanpuii"><div class="info"><h4>Ms. H. Lalthanpuii</h4><p>General Teacher</p><p>B.A. (General)</p></div></div>
+  <div class="teacher"><img src="zoramsanga.jpg" alt="Mr. H. Zoramsanga"><div class="info"><h4>Mr. H. Zoramsanga</h4><p>General Teacher</p><p>B.A. (General)</p></div></div>
+  <div class="teacher"><img src="lalremsanga.jpg" alt="Mr. Lalremsanga"><div class="info"><h4>Mr. Lalremsanga</h4><p>General Teacher</p><p>H.S.S.L.C.</p></div></div>
+  <div class="teacher"><img src="lalhumhim.jpg" alt="Mr. Lalhumhim Pakhuongte"><div class="info"><h4>Mr. Lalhumhim Pakhuongte</h4><p>General Teacher</p><p>H.S.S.L.C.</p></div></div>
+  <div class="teacher"><img src="prasenjit.jpg" alt="Mr. Prasenjit Apeto"><div class="info"><h4>Mr. Prasenjit Apeto</h4><p>General Teacher</p><p>H.S.S.L.C.</p></div></div>
+  <div class="teacher"><img src="zarzoliana.jpg" alt="Mr. Zarzoliana"><div class="info"><h4>Mr. Zarzoliana</h4><p>General Teacher</p><p>H.S.S.L.C. / D.El.Ed / D.C.A.</p></div></div>
+  <div class="teacher"><img src="ruthy1.jpg" alt="Ms. Ruthi Lalramluahpuii"><div class="info"><h4>Ms. Ruthi Lalramluahpuii</h4><p>General Teacher</p><p>B.A. (General) / D.C.A.</p></div></div>
+  <div class="teacher"><img src="robert-keivom.jpg" alt="Mr. Robert C. Keivom"><div class="info"><h4>Mr. Robert C. Keivom</h4><p>General Teacher</p><p>H.S.S.L.C. / D.C.A.</p></div></div>
+  <div class="teacher"><img src="laltluongzo.jpg" alt="Mrs. Laltluongzo Vankal"><div class="info"><h4>Mrs. Laltluongzo Vankal</h4><p>Child Care</p><p>H.S.S.L.C.</p></div></div>
+  <div class="teacher"><img src="lalawmpuii.jpg" alt="Ms. Lalawmpuii"><div class="info"><h4>Ms. Lalawmpuii</h4><p>General Teacher</p><p>H.S.S.L.C.</p></div></div>
+  <div class="teacher"><img src="docy.jpg" alt="Ms. Docy Vanlaleni"><div class="info"><h4>Ms. Docy Vanlaleni</h4><p>Child Care</p><p>Secondary</p></div></div>
+  <div class="teacher"><img src="horen.jpg" alt="Mr. MSB. Horen"><div class="info"><h4>Mr. MSB. Horen</h4><p>General Teacher</p><p>B.A. (Eco.) / D.El.Ed</p></div></div>
+  <div class="teacher"><img src="lalnunsang.jpg" alt="Mr. Lalnunsang Keivom"><div class="info"><h4>Mr. Lalnunsang Keivom</h4><p>General Teacher</p><p>H.S.S.L.C. / D.El.Ed</p></div></div>
+  <div class="teacher"><img src="vanlaltlani.jpg" alt="Ms. Vanlaltlani"><div class="info"><h4>Ms. Vanlaltlani</h4><p>Child Care</p><p>Secondary</p></div></div>
+  <div class="teacher"><img src="kimneihsang.jpg" alt="Ms. Kimneihsang"><div class="info"><h4>Ms. Kimneihsang</h4><p>Sub-Teacher</p><p>H.S.S.L.C.</p></div></div>
 </div>
 
 <div class="cta-banner"><div><h3>Thank You, Our Former Teachers</h3><p>Your service will never be forgotten at JJES Pangbalkawn.</p></div><div style="display:flex;gap:10px;flex-wrap:wrap"><a href="current-teachers.html">Current Teachers →</a><a class="outline" href="teachers.html">Tribute Page →</a></div></div>
