@@ -35,37 +35,48 @@ nav{background:#fff;display:flex;justify-content:center;flex-wrap:wrap;gap:0;pad
 .breadcrumb{width:100%;background:#f8f8f8;padding:10px 4%;font-size:12px;color:#666;border-bottom:1px solid #eee}.breadcrumb b{color:#E63A1E}.breadcrumb a{color:#666}
 .page-head{max-width:1280px;margin:0 auto;padding:32px 4% 10px}
 .page-head span{font-size:11px;font-weight:800;letter-spacing:1.5px;color:#E63A1E;text-transform:uppercase}
-.page-head h2{font-size:28px;color:#0a2a4a;line-height:1.15;margin:8px 0 8px}
+.page-head h2{font-size:28px;color:#0a2a4a;line-height:1.15;margin:8px 0 8px;text-align:justify}
 .page-head p{font-size:13.5px;line-height:1.85;color:#444;text-align:justify;max-width:900px}
+.page-head .total{display:inline-block;margin-top:12px;background:#fff3e0;color:#e65100;font-size:12px;font-weight:700;padding:8px 14px;border-radius:50px;border:1px solid #ffcc80}
+.mobile-title{display:none}
 .teachers-list{max-width:1280px;margin:0 auto;padding:20px 4% 32px;display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
 .teacher{border-bottom:1px solid #eee;padding:16px 8px;text-align:center}
 .teacher img{width:90px;height:90px;border-radius:50%;object-fit:cover;margin:0 auto 10px;border:2px solid #E63A1E}
-.teacher h4{font-size:13px;color:#0a2a4a;font-weight:700;line-height:1.4;margin-bottom:4px}
-.teacher p{font-size:12px;color:#666;line-height:1.5;margin:2px 0}
+.teacher h4{font-size:13px;color:#0a2a4a;font-weight:700;line-height:1.4;margin-bottom:4px;text-align:center}
+.teacher p{font-size:12px;color:#666;line-height:1.5;margin:2px 0;text-align:center}
 .teacher p:first-of-type{color:#E63A1E;font-weight:600}
 .cta-banner{background:#E63A1E;padding:32px 4%;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;max-width:1280px;margin:0 auto 20px;border-radius:8px}
-.cta-banner h3{color:#fff;font-size:20px;font-family:'Playfair Display',serif}
-.cta-banner p{color:#fff;font-size:13px;opacity:.9;margin-top:4px}
+.cta-banner h3{color:#fff;font-size:20px;font-family:'Playfair Display',serif;text-align:justify}
+.cta-banner p{color:#fff;font-size:13px;opacity:.9;margin-top:4px;text-align:justify}
 .cta-banner a{background:#fff;color:#0a2a4a;font-weight:700;font-size:13px;padding:11px 22px;border-radius:4px}
 .cta-banner a.outline{background:transparent;color:#fff;border:1px solid #fff}
 .jjes-footer{background:#0a2a4a;color:#e8eef7}
 .jjes-footer-top{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:28px;padding:36px 4% 28px;max-width:1280px;margin:0 auto}
 .jjes-footer h3{color:#fff;font-size:15px;font-weight:700;margin-bottom:16px;padding-left:10px;border-left:4px solid #E63A1E;font-family:'Poppins',sans-serif}
-.jjes-footer-contact p{font-size:13px;line-height:1.9;color:#d6e0ec}
+.jjes-footer-contact p{font-size:13px;line-height:1.9;color:#d6e0ec;text-align:justify}
 .jjes-footer-social{display:flex;gap:8px;margin-top:14px}.jjes-footer-social a{width:32px;height:32px;border:1px solid #E63A1E;display:flex;align-items:center;justify-content:center;color:#fff;font-size:14px;border-radius:50%}.jjes-footer-social a:hover{background:#E63A1E}
 .jjes-footer ul{list-style:none}.jjes-footer ul li{margin:8px 0}.jjes-footer ul li a{color:#d6e0ec;font-size:12px}.jjes-footer ul li a::before{content:"› ";color:#E63A1E;font-weight:800}
 .jjes-footer-bottom{padding:14px 4%;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;max-width:1280px;margin:0 auto;font-size:12.5px;color:#b7c5d6;background:#071f38}
 .jjes-footer-call{display:inline-flex;background:#E63A1E;color:#fff;padding:8px 16px;border-radius:50px;font-weight:700;font-size:12px;text-decoration:none;margin-top:8px;margin-right:6px}
 .whatsapp-float{position:fixed;right:16px;bottom:66px;width:52px;height:52px;background:#25D366;display:flex;align-items:center;justify-content:center;color:#fff;font-size:28px;z-index:2000;border-radius:50%;box-shadow:0 4px 14px rgba(0,0,0,.3)}
 .back-top{position:fixed;right:16px;bottom:16px;width:38px;height:38px;background:#E63A1E;color:#fff;display:flex;align-items:center;justify-content:center;font-size:18px;z-index:2000;border-radius:50%;cursor:pointer}
+/* ===== MOBILE VIEW - MEMBER LIST CHAUH LANG (managing ami ang) ===== */
 @media(max-width:900px){
-.topbar{flex-wrap:nowrap!important;padding:6px 4%!important}.topbar-left a{display:none!important}#liveTime{font-size:10px!important;white-space:nowrap}
-.header{flex-wrap:nowrap!important;gap:8px!important;padding:8px 3%!important}.logo-wrap{border:0!important;padding:0!important;gap:8px!important}.logo-wrap img{width:42px!important;height:42px!important}.logo-wrap h1{font-size:13px!important}.gold-line{font-size:9px!important}.hamburger{display:flex!important;order:3!important}.header-right{display:none!important}
-nav{display:none;flex-direction:column}nav.open{display:flex}.nav-item > a{padding:11px 14px!important;font-size:12.5px!important}.nav-item:hover .nav-drop{display:none!important}.nav-item.open .nav-drop{display:block!important;position:static!important;box-shadow:none!important;min-width:100%!important}.nav-drop a{font-size:12px!important;padding:10px 16px 10px 28px!important}
-.teachers-list{grid-template-columns:1fr 1fr}.page-head h2{font-size:22px!important}.cta-banner{justify-content:center;text-align:center}.jjes-footer-top{grid-template-columns:1fr 1fr}
+.topbar,.header,nav,.breadcrumb,.page-head,.cta-banner,.jjes-footer,.whatsapp-float,.back-top{display:none!important}
+.mobile-title{display:block!important;text-align:center;padding:16px 4% 4px;background:#fff}
+.mobile-title span{font-size:10px;font-weight:800;letter-spacing:1.5px;color:#E63A1E;text-transform:uppercase}
+.mobile-title h2{font-size:19px;color:#0a2a4a;line-height:1.25;margin:6px 0 2px}
+.mobile-title p{font-size:11px;color:#888}
+.teachers-list{grid-template-columns:1fr!important;padding:8px 4% 20px!important;gap:0!important}
+.teacher{display:flex!important;gap:12px!important;align-items:flex-start!important;padding:12px 0!important;text-align:left!important;border-bottom:1px solid #eee!important}
+.teacher img{width:60px!important;height:75px!important;min-width:60px!important;border-radius:4px!important;margin:0!important}
+.teacher .info{flex:1!important;text-align:left!important}
+.teacher h4{font-size:13.5px!important;text-align:left!important;margin-bottom:3px!important}
+.teacher p{font-size:11.5px!important;text-align:left!important;margin:1px 0!important}
 }
 @media(max-width:480px){
-.logo-wrap h1{font-size:11.5px!important}.gold-line{font-size:8.5px!important}.logo-wrap img{width:38px!important;height:38px!important}.teachers-list{grid-template-columns:1fr}.jjes-footer-top{grid-template-columns:1fr}.jjes-footer-bottom{justify-content:center;text-align:center}
+.mobile-title h2{font-size:17px!important}
+.logo-wrap h1{font-size:11.5px!important}.gold-line{font-size:8.5px!important}.logo-wrap img{width:38px!important;height:38px!important}
 }
 </style>
 </head>
@@ -95,22 +106,26 @@ nav{display:none;flex-direction:column}nav.open{display:flex}.nav-item > a{paddi
   <div class="nav-item"><a href="notification.html">NOTICE</a></div>
 </nav>
 
-
+<div class="breadcrumb"><a href="index.html">Home</a> / <a href="teachers.html">Tribute to Our Teachers</a> / <b>Current Teachers</b></div>
 
 <div class="page-head">
   <span>OUR DEDICATED FACULTY • 2026-27</span>
   <h2>Jehova Jire English School, Pangbalkawn</h2>
   <p>Meet our current teachers who nurture JJES students every day with love, patience and dedication. They are the heart of our school.</p>
+
 </div>
 
+<!-- MOBILE CHAUH AH LANG -->
+<div class="mobile-title"><span>OUR DEDICATED FACULTY • 2026-27</span><h2>Jehova Jire English School, Pangbalkawn</h2><p>7 Current Teachers</p></div>
+
 <div class="teachers-list">
-  <div class="teacher"><img src="ronald.jpg" alt="Mr. Ronald Lallungmuana"><h4>Mr. Ronald Lallungmuana</h4><p>General Teacher</p><p>B.A. (Pol. Sc.) / D.C.A.</p></div>
-  <div class="teacher"><img src="gospel.jpg" alt="Ms. Gospel Lalnunrem Khawbung"><h4>Ms. Gospel Lalnunrem Khawbung</h4><p>General Teacher</p><p>B.A. (Pol. Sc.) / D.El.Ed</p></div>
-  <div class="teacher"><img src="lalnunpuii.jpg" alt="Ms. Lalnunpuii"><h4>Ms. Lalnunpuii</h4><p>General Teacher</p><p>H.S.S.L.C. / D.El.Ed</p></div>
-  <div class="teacher"><img src="jenny.jpg" alt="Mrs. Jenny Lalhmachhuani"><h4>Mrs. Jenny Lalhmachhuani</h4><p>Hindi Teacher</p><p>H.S.L.C.</p></div>
-  <div class="teacher"><img src="ruthy2.jpg" alt="Ms. Ruthi Lalramliani"><h4>Ms. Ruthi Lalramliani</h4><p>General Teacher</p><p>H.S.L.C. / D.C.A.</p></div>
-  <div class="teacher"><img src="vanlalhmudika.jpg" alt="Mr. Vanlalhmudika"><h4>Mr. Vanlalhmudika</h4><p>W.E. / Sport Teacher</p><p>Secondary / Sport Certified</p></div>
-  <div class="teacher"><img src="lalruatfeli.jpg" alt="Ms. Lalruatfeli"><h4>Ms. Lalruatfeli</h4><p>Sub-Teacher</p><p>H.S.S.L.C.</p></div>
+  <div class="teacher"><img src="ronald.jpg" alt="Mr. Ronald Lallungmuana"><div class="info"><h4>Mr. Ronald Lallungmuana</h4><p>General Teacher</p><p>B.A. (Pol. Sc.) / D.C.A.</p></div></div>
+  <div class="teacher"><img src="gospel.jpg" alt="Ms. Gospel Lalnunrem Khawbung"><div class="info"><h4>Ms. Gospel Lalnunrem Khawbung</h4><p>General Teacher</p><p>B.A. (Pol. Sc.) / D.El.Ed</p></div></div>
+  <div class="teacher"><img src="lalnunpuii.jpg" alt="Ms. Lalnunpuii"><div class="info"><h4>Ms. Lalnunpuii</h4><p>General Teacher</p><p>H.S.S.L.C. / D.El.Ed</p></div></div>
+  <div class="teacher"><img src="jenny.jpg" alt="Mrs. Jenny Lalhmachhuani"><div class="info"><h4>Mrs. Jenny Lalhmachhuani</h4><p>Hindi Teacher</p><p>H.S.L.C.</p></div></div>
+  <div class="teacher"><img src="ruthy2.jpg" alt="Ms. Ruthi Lalramliani"><div class="info"><h4>Ms. Ruthi Lalramliani</h4><p>General Teacher</p><p>H.S.L.C. / D.C.A.</p></div></div>
+  <div class="teacher"><img src="vanlalhmudika.jpg" alt="Mr. Vanlalhmudika"><div class="info"><h4>Mr. Vanlalhmudika</h4><p>W.E. / Sport Teacher</p><p>Secondary / Sport Certified</p></div></div>
+  <div class="teacher"><img src="lalruatfeli.jpg" alt="Ms. Lalruatfeli"><div class="info"><h4>Ms. Lalruatfeli</h4><p>Sub-Teacher</p><p>H.S.S.L.C.</p></div></div>
 </div>
 
 <div class="cta-banner"><div><h3>Thank You, Our Teachers</h3><p>Your dedication shapes every JJES child.</p></div><div style="display:flex;gap:10px;flex-wrap:wrap"><a href="former-teachers.html">Former Teachers →</a><a class="outline" href="teachers.html">Tribute Page →</a></div></div>
@@ -120,7 +135,7 @@ nav{display:none;flex-direction:column}nav.open{display:flex}.nav-item > a{paddi
 <div class="back-top" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</div>
 <script>
 function toggleMenu(){var nav=document.getElementById('mainNav');var btn=document.getElementById('hamburgerBtn');nav.classList.toggle('open');btn.classList.toggle('active');document.querySelectorAll('.nav-item > a').forEach(function(a){a.onclick=function(e){if(window.innerWidth<=900 && a.parentElement.querySelector('.nav-drop')){e.preventDefault();a.parentElement.classList.toggle('open');}};});}
-function updateTime(){try{var now=new Date();var str=now.toLocaleString('en-IN',{timeZone:'Asia/Kolkata',weekday:'short',day:'2-digit',month:'short',year:'numeric',hour:'2-digit',minute:'2-digit',second:'2-digit',hour12:true});var el=document.getElementById('liveTime');if(el)el.innerText='⏰ '+str+' IST';}catch(e){}}
+function updateTime(){try{var now=new Date();var str=now.toLocaleString('en-IN',{timeZone:'Asia/Kolkata',weekday:'short',day:'2-digit',month:'short',year:'numeric',hour:'2-digit',minute:'2-digit',second:'2-digit',hour12:true});var el=document.getElementById('liveTime');if(el)el.innerText=' '+str+' IST';}catch(e){}}
 setInterval(updateTime,1000);updateTime();
 function doSearch(){var q=document.getElementById('siteSearch').value.toLowerCase();var box=document.getElementById('searchResults');if(!q){box.style.display='none';return;}var pages=[['Current Teachers','current-teachers.html'],['Former Teachers','former-teachers.html'],['Tribute to Our Teachers','teachers.html'],['Principal Message','principal-message.html'],['Contact Us','contact.html']];var html='';pages.forEach(function(p){if(p[0].toLowerCase().indexOf(q)>-1)html+='<a href="'+p[1]+'"><b>'+p[0]+'</b>Open page →</a>';});box.innerHTML=html||'<a>Nothing found</a>';box.style.display='block';}
 document.addEventListener('click',function(e){var box=document.getElementById('searchResults');if(box && !e.target.closest('.search-box'))box.style.display='none';});
