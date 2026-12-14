@@ -38,6 +38,7 @@ nav{background:#fff;display:flex;justify-content:center;flex-wrap:wrap;gap:0;pad
 .page-head h2{font-size:28px;color:#0a2a4a;line-height:1.15;margin:8px 0 8px;text-align:justify}
 .page-head p{font-size:13.5px;line-height:1.85;color:#444;text-align:justify;max-width:900px}
 .page-head .total{display:inline-block;margin-top:12px;background:#fff3e0;color:#e65100;font-size:12px;font-weight:700;padding:8px 14px;border-radius:50px;border:1px solid #ffcc80}
+.mobile-title{display:none}
 .search-wrap{max-width:1280px;margin:16px auto 0;padding:0 4%;display:flex;gap:10px;align-items:center}
 .search-wrap i{color:#E63A1E}
 .search-wrap input{flex:1;border:1px solid #ddd;outline:none;font-size:13px;padding:10px 12px;border-radius:4px}
@@ -68,15 +69,25 @@ nav{background:#fff;display:flex;justify-content:center;flex-wrap:wrap;gap:0;pad
 .whatsapp-float{position:fixed;right:16px;bottom:66px;width:52px;height:52px;background:#25D366;display:flex;align-items:center;justify-content:center;color:#fff;font-size:28px;z-index:2000;border-radius:50%;box-shadow:0 4px 14px rgba(0,0,0,.3)}
 .back-top{position:fixed;right:16px;bottom:16px;width:38px;height:38px;background:#E63A1E;color:#fff;display:flex;align-items:center;justify-content:center;font-size:18px;z-index:2000;border-radius:50%;cursor:pointer}
 @media(max-width:1000px){.faculty-grid{grid-template-columns:repeat(3,1fr)}}
+/* ===== MOBILE VIEW - MEMBER LIST CHAUH LANG (managing ami ang) ===== */
 @media(max-width:900px){
-.topbar{flex-wrap:nowrap!important;padding:6px 4%!important}.topbar-left a{display:none!important}#liveTime{font-size:10px!important;white-space:nowrap}
-.header{flex-wrap:nowrap!important;gap:8px!important;padding:8px 3%!important}.logo-wrap{border:0!important;padding:0!important;gap:8px!important}.logo-wrap img{width:42px!important;height:42px!important}.logo-wrap h1{font-size:13px!important}.gold-line{font-size:9px!important}.hamburger{display:flex!important;order:3!important}.header-right{display:none!important}
-nav{display:none;flex-direction:column}nav.open{display:flex}.nav-item > a{padding:11px 14px!important;font-size:12.5px!important}.nav-item:hover .nav-drop{display:none!important}.nav-item.open .nav-drop{display:block!important;position:static!important;box-shadow:none!important;min-width:100%!important}.nav-drop a{font-size:12px!important;padding:10px 16px 10px 28px!important}
-.page-head h2{font-size:22px!important}.cta-banner{justify-content:center;text-align:center}.jjes-footer-top{grid-template-columns:1fr 1fr}
+.topbar,.header,nav,.breadcrumb,.page-head,.search-wrap,.no-result,.thank-box,.cta-banner,.jjes-footer,.whatsapp-float,.back-top{display:none!important}
+.mobile-title{display:block!important;text-align:center;padding:16px 4% 4px;background:#fff}
+.mobile-title span{font-size:10px;font-weight:800;letter-spacing:1.5px;color:#E63A1E;text-transform:uppercase}
+.mobile-title h2{font-size:19px;color:#0a2a4a;line-height:1.25;margin:6px 0 2px}
+.mobile-title p{font-size:11px;color:#888}
+.faculty-grid{grid-template-columns:1fr!important;padding:8px 4% 20px!important;gap:0!important}
+.faculty-card{display:flex!important;gap:12px!important;align-items:flex-start!important;padding:12px 0!important;text-align:left!important;border-bottom:1px solid #eee!important}
+.faculty-card img{width:60px!important;height:75px!important;min-width:60px!important;border-radius:4px!important;margin:0!important}
+.faculty-card .info{flex:1!important;text-align:left!important}
+.faculty-card h3{font-size:13.5px!important;text-align:left!important;min-height:0!important;margin-bottom:3px!important}
+.faculty-card .role{font-size:11.5px!important;text-align:left!important;margin-top:0!important}
+.faculty-card .qual{font-size:11.5px!important;text-align:left!important}
+.faculty-card .year{margin-top:6px!important;font-size:11px!important;padding:5px 10px!important}
 }
-@media(max-width:700px){.faculty-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:480px){
-.logo-wrap h1{font-size:11.5px!important}.gold-line{font-size:8.5px!important}.logo-wrap img{width:38px!important;height:38px!important}.faculty-grid{grid-template-columns:1fr}.jjes-footer-top{grid-template-columns:1fr}.jjes-footer-bottom{justify-content:center;text-align:center}
+.mobile-title h2{font-size:17px!important}
+.logo-wrap h1{font-size:11.5px!important}.gold-line{font-size:8.5px!important}.logo-wrap img{width:38px!important;height:38px!important}
 }
 </style>
 </head>
@@ -106,6 +117,7 @@ nav{display:none;flex-direction:column}nav.open{display:flex}.nav-item > a{paddi
   <div class="nav-item"><a href="notification.html">NOTICE</a></div>
 </nav>
 
+<div class="breadcrumb"><a href="index.html">Home</a> / <a href="head-teachers.html">Tribute to Our Head Teachers</a> / <b>Former Head Teachers</b></div>
 
 <div class="page-head">
   <span>OUR FORMER HEAD TEACHERS • 2012 - 2014</span>
@@ -113,22 +125,25 @@ nav{display:none;flex-direction:column}nav.open{display:flex}.nav-item > a{paddi
   <p>We will always remember those who served JJES with dedication and love. Because of their hard work and sacrifice, JJES stands strong today. We honour their contribution to the growth of our school and our children.</p>
 </div>
 
+<!-- MOBILE CHAUH AH LANG -->
+<div class="mobile-title"><span>OUR FORMER HEAD TEACHERS • 2012 - 2014</span><h2>Jehova Jire English School, Pangbalkawn</h2><p>5 Former Head Teachers</p></div>
+
 <div class="search-wrap"><i class="fas fa-search"></i><input type="text" id="searchInput" placeholder="Search by name, designation, qualification or year... e.g. Lalramthliri, B.A., 2013" onkeyup="filterAll()"></div>
 <div class="no-result" id="noResult">No teacher found. Please try another name.</div>
 
 <div class="faculty-grid" id="headGrid">
-  <div class="faculty-card"><img src="lalramthliri.jpg" alt="Miss Lalramthliri Changsan"><h3>MISS LALRAMTHLIRI CHANGSAN</h3><div class="role">HEAD TEACHER</div><div class="qual">Qualification: H.S.S.L.C.</div><span class="year">Duration: 2012 - 2013</span></div>
-  <div class="faculty-card"><img src="sonkhopau.jpg" alt="Sir H. Sonkhopao"><h3>SIR H. SONKHOPAO</h3><div class="role">HEAD TEACHER</div><div class="qual">Qualification: B.A. (Pol. Sc.)</div><span class="year">Duration: 2013 - 2013</span></div>
-  <div class="faculty-card"><img src="lalhmangaihzuali.jpg" alt="Miss Lalhmangaihzuali"><h3>MISS LALHMANGAIHZUALI</h3><div class="role">SECRETARY / ASST. HEAD</div><div class="qual">Qualification: B.A. (General)</div><span class="year">Duration: 2013 - 2013</span></div>
-  <div class="faculty-card"><img src="lalbiakthanga.jpg" alt="Sir Lalbiakthanga"><h3>SIR LALBIAKTHANGA</h3><div class="role">HEAD TEACHER</div><div class="qual">Qualification: B.A. (Social Work)</div><span class="year">Duration: 2014 - 2014</span></div>
-  <div class="faculty-card"><img src="alphonsa.jpg" alt="Miss Alphonsa Lalrindiki"><h3>MISS ALPHONSA LALRINDIKI</h3><div class="role">SECRETARY / ASST. HEAD</div><div class="qual">Qualification: B.A. (General)</div><span class="year">Duration: 2014 - 2014</span></div>
+  <div class="faculty-card"><img src="lalramthliri.jpg" alt="Miss Lalramthliri Changsan"><div class="info"><h3>MISS LALRAMTHLIRI CHANGSAN</h3><div class="role">HEAD TEACHER</div><div class="qual">Qualification: H.S.S.L.C.</div><span class="year">Duration: 2012 - 2013</span></div></div>
+  <div class="faculty-card"><img src="sonkhopau.jpg" alt="Sir H. Sonkhopao"><div class="info"><h3>SIR H. SONKHOPAO</h3><div class="role">HEAD TEACHER</div><div class="qual">Qualification: B.A. (Pol. Sc.)</div><span class="year">Duration: 2013 - 2013</span></div></div>
+  <div class="faculty-card"><img src="lalhmangaihzuali.jpg" alt="Miss Lalhmangaihzuali"><div class="info"><h3>MISS LALHMANGAIHZUALI</h3><div class="role">SECRETARY / ASST. HEAD</div><div class="qual">Qualification: B.A. (General)</div><span class="year">Duration: 2013 - 2013</span></div></div>
+  <div class="faculty-card"><img src="lalbiakthanga.jpg" alt="Sir Lalbiakthanga"><div class="info"><h3>SIR LALBIAKTHANGA</h3><div class="role">HEAD TEACHER</div><div class="qual">Qualification: B.A. (Social Work)</div><span class="year">Duration: 2014 - 2014</span></div></div>
+  <div class="faculty-card"><img src="alphonsa.jpg" alt="Miss Alphonsa Lalrindiki"><div class="info"><h3>MISS ALPHONSA LALRINDIKI</h3><div class="role">SECRETARY / ASST. HEAD</div><div class="qual">Qualification: B.A. (General)</div><span class="year">Duration: 2014 - 2014</span></div></div>
 </div>
 
 <div class="thank-box"><h3>🙏 Thank You - Our Former Leaders &amp; Teachers</h3><p>Your dedication, discipline and love for the students laid the foundation for JJES. We will forever cherish your service in our hearts. Once a part of JJES, always a part of JJES family.</p></div>
 
 <div class="cta-banner"><div><h3>Thank You, Our Former Head Teachers</h3><p>Your leadership built the foundation of JJES Pangbalkawn.</p></div><div style="display:flex;gap:10px;flex-wrap:wrap"><a href="present-heads.html">Present Head Teacher →</a><a class="outline" href="head-teachers.html">Tribute Page →</a></div></div>
 
-<footer class="jjes-footer"><div class="jjes-footer-top"><div class="jjes-footer-contact"><h3>JEHOVA JIRE ENGLISH SCHOOL</h3><p>Near Community Hall,<br>Pangbalkawn, Bilkhawthlir Block,<br>Kolasib - 796081, Mizoram, India<br>✉️ info@pbkjjes.online<br>✉️ englishschooljehovajire@gmail.com</p><a class="jjes-footer-call" href="tel:+919612356076">📞 +91 9612356076</a><a class="jjes-footer-call" href="tel:+918731996242">📞 +91 8731996242</a><div class="jjes-footer-social"><a href="https://facebook.com/@jjespangbalkawn" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a><a href="https://instagram.com/jjespangbalkawn" aria-label="Instagram"><i class="fab fa-instagram"></i></a><a href="https://youtube.com/@JJESpangbalkawn" aria-label="YouTube"><i class="fab fa-youtube"></i></a><a href="https://wa.me/9612356076" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a></div></div><div><h3>Quick Links</h3><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="admission-form.html">Admissions</a></li><li><a href="photo-gallery.html">Photo Gallery</a></li><li><a href="our-academics.html">Our Academics</a></li><li><a href="notification.html">Notifications</a></li></ul></div><div><h3>Policies</h3><ul><li><a href="policy.html">Policy &amp; School Rules</a></li><li><a href="terms-conditions.html">Fee Structure</a></li><li><a href="terms-conditions.html">Terms &amp; Conditions</a></li><li><a href="privacy-policy.html">Privacy Policy</a></li><li><a href="contact.html">Contact Us</a></li></ul></div><div><h3>School Hours</h3><ul><li><a href="policy.html">Mon - Fri: 9:00 AM - 2:00 PM</a></li><li><a href="policy.html">Entry: After 8:30 AM</a></li><li><a href="policy.html">Attendance: 80% Required</a></li></ul></div></div><div class="jjes-footer-bottom"><span>Last Update : <b>14-12-2026</b></span><span>© Copyright 2026 Jehova Jire English School | Powered By <b>JJES</b></span><div>School Official Website</div></div></footer>
+<footer class="jjes-footer"><div class="jjes-footer-top"><div class="jjes-footer-contact"><h3>JEHOVA JIRE ENGLISH SCHOOL</h3><p>Near Community Hall,<br>Pangbalkawn, Bilkhawthlir Block,<br>Kolasib - 796081, Mizoram, India<br>✉️ info@pbkjjes.online<br>✉️ englishschooljehovajire@gmail.com</p><a class="jjes-footer-call" href="tel:+919612356076">📞 +91 9612356076</a><a class="jjes-footer-call" href="tel:+918731996242">📞 +91 8731996242</a><div class="jjes-footer-social"><a href="https://facebook.com/@jjespangbalkawn" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a><a href="https://instagram.com/jjespangbalkawn" aria-label="Instagram"><i class="fab fa-instagram"></i></a><a href="https://youtube.com/@JJESpangbalkawn" aria-label="YouTube"><i class="fab fa-youtube"></i></a><a href="https://wa.me/9612356076" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a></div></div><div><h3>Quick Links</h3><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="admission-form.html">Admissions</a></li><li><a href="photo-gallery.html">Photo Gallery</a></li><li><a href="our-academics.html">Our Academics</a></li><li><a href="notification.html">Notifications</a></li></ul></div><div><h3>Policies</h3><ul><li><a href="policy.html">Policy &amp; School Rules</a></li><li><a href="terms-conditions.html">Fee Structure</a></li><li><a href="terms-conditions.html">Terms &amp; Conditions</a></li><li><a href="privacy-policy.html">Privacy Policy</a></li><li><a href="contact.html">Contact Us</a></li></ul></div><div><h3>School Hours</h3><ul><li><a href="policy.html">Mon - Fri: 9:00 AM - 2:00 PM</a></li><li><a href="policy.html">Entry: After 8:30 AM</a></li><li><a href="policy.html">Attendance: 80% Required</a></li></ul></div></div><div class="jjes-footer-bottom"><span>Last Update : <b>14-12-2026</b></span><span>© Copyright 2026 Jehova Jire English School | Designed By <b>JJES</b></span><div>School Official Website</div></div></footer>
 <a class="whatsapp-float" href="https://wa.me/9612356076" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
 <div class="back-top" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</div>
 <script>
